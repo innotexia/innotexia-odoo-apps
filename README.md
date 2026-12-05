@@ -1,4 +1,4 @@
-# Innotexia Free Suite for Odoo Community — 18.0
+# Innotexia Free Suite for Odoo Community — 17.0
 
 Free, LGPL-3 modules that bring advanced features to Odoo Community.
 
