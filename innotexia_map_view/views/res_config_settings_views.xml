@@ -14,11 +14,11 @@
                             <div class="content-group">
                                 <div class="row mt-2">
                                     <label for="inx_map_tile_url" string="URL" class="col-lg-3 o_light_label"/>
-                                    <field name="inx_map_tile_url" class="col-lg-9"/>
+                                    <div class="col-lg-9"><field name="inx_map_tile_url" class="w-100"/></div>
                                 </div>
                                 <div class="row">
                                     <label for="inx_map_tile_attribution" string="Attribution" class="col-lg-3 o_light_label"/>
-                                    <field name="inx_map_tile_attribution" class="col-lg-9"/>
+                                    <div class="col-lg-9"><field name="inx_map_tile_attribution" class="w-100"/></div>
                                 </div>
                             </div>
                         </setting>
@@ -29,11 +29,11 @@
                             <div class="content-group">
                                 <div class="row mt-2">
                                     <label for="inx_map_nominatim_url" string="URL" class="col-lg-3 o_light_label"/>
-                                    <field name="inx_map_nominatim_url" class="col-lg-9"/>
+                                    <div class="col-lg-9"><field name="inx_map_nominatim_url" class="w-100"/></div>
                                 </div>
                                 <div class="row">
                                     <label for="inx_map_contact_email" string="Contact e-mail" class="col-lg-3 o_light_label"/>
-                                    <field name="inx_map_contact_email" class="col-lg-9" placeholder="it@yourcompany.com"/>
+                                    <div class="col-lg-9"><field name="inx_map_contact_email" class="w-100" placeholder="it@yourcompany.com"/></div>
                                 </div>
                             </div>
                         </setting>
