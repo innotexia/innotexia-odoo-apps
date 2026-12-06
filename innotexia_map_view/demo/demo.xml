@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Fictitious companies with coordinates (no geocoding call needed for the demo). -->
+    <record id="demo_partner_lyon" model="res.partner">
+        <field name="name">Bellecour Bakery</field>
+        <field name="is_company" eval="True"/>
+        <field name="street">12 Rue de la République</field>
+        <field name="zip">69002</field>
+        <field name="city">Lyon</field>
+        <field name="country_id" ref="base.fr"/>
+        <field name="phone">+33 4 78 00 10 01</field>
+        <field name="email">contact@bellecourbakery.example.com</field>
+        <field name="function">Bakery</field>
+        <field name="partner_latitude">45.7597</field>
+        <field name="partner_longitude">4.8357</field>
+    </record>
+    <record id="demo_partner_paris" model="res.partner">
+        <field name="name">Seine Office Supplies</field>
+        <field name="is_company" eval="True"/>
+        <field name="street">8 Rue de Rivoli</field>
+        <field name="zip">75004</field>
+        <field name="city">Paris</field>
+        <field name="country_id" ref="base.fr"/>
+        <field name="phone">+33 1 40 00 20 02</field>
+        <field name="email">contact@seineofficesupplies.example.com</field>
+        <field name="function">Wholesaler</field>
+        <field name="partner_latitude">48.8556</field>
+        <field name="partner_longitude">2.357</field>
+    </record>
+    <record id="demo_partner_marseille" model="res.partner">
+        <field name="name">Vieux-Port Marine</field>
+        <field name="is_company" eval="True"/>
+        <field name="street">3 Quai du Port</field>
+        <field name="zip">13002</field>
+        <field name="city">Marseille</field>
+        <field name="country_id" ref="base.fr"/>
+        <field name="phone">+33 4 91 00 30 03</field>
+        <field name="email">contact@vieuxportmarine.example.com</field>
+        <field name="function">Boat repair</field>
+        <field name="partner_latitude">43.2965</field>
+        <field name="partner_longitude">5.3698</field>
+    </record>
+    <record id="demo_partner_bordeaux" model="res.partner">
+        <field name="name">Garonne Wine Cellar</field>
+        <field name="is_company" eval="True"/>
+        <field name="street">21 Quai des Chartrons</field>
+        <field name="zip">33000</field>
+        <field name="city">Bordeaux</field>
+        <field name="country_id" ref="base.fr"/>
+        <field name="phone">+33 5 56 00 40 04</field>
+        <field name="email">contact@garonnewinecellar.example.com</field>
+        <field name="function">Wine merchant</field>
+        <field name="partner_latitude">44.853</field>
+        <field name="partner_longitude">-0.569</field>
+    </record>
+    <record id="demo_partner_lille" model="res.partner">
+        <field name="name">Flanders Textiles</field>
+        <field name="is_company" eval="True"/>
+        <field name="street">5 Rue Nationale</field>
+        <field name="zip">59000</field>
+        <field name="city">Lille</field>
+        <field name="country_id" ref="base.fr"/>
+        <field name="phone">+33 3 20 00 50 05</field>
+        <field name="email">contact@flanderstextiles.example.com</field>
+        <field name="function">Textiles</field>
+        <field name="partner_latitude">50.6365</field>
+        <field name="partner_longitude">3.0635</field>
+    </record>
+    <record id="demo_partner_brussels" model="res.partner">
+        <field name="name">Atomium Print Shop</field>
+        <field name="is_company" eval="True"/>
+        <field name="street">40 Rue Neuve</field>
+        <field name="zip">1000</field>
+        <field name="city">Brussels</field>
+        <field name="country_id" ref="base.be"/>
+        <field name="phone">+32 2 000 60 06</field>
+        <field name="email">contact@atomiumprintshop.example.com</field>
+        <field name="function">Printing</field>
+        <field name="partner_latitude">50.8503</field>
+        <field name="partner_longitude">4.3517</field>
+    </record>
+    <record id="demo_partner_amsterdam" model="res.partner">
+        <field name="name">Canal Bikes Rental</field>
+        <field name="is_company" eval="True"/>
+        <field name="street">15 Prinsengracht</field>
+        <field name="zip">1015 DK</field>
+        <field name="city">Amsterdam</field>
+        <field name="country_id" ref="base.nl"/>
+        <field name="phone">+31 20 000 7007</field>
+        <field name="email">contact@canalbikesrental.example.com</field>
+        <field name="function">Bike rental</field>
+        <field name="partner_latitude">52.374</field>
+        <field name="partner_longitude">4.8897</field>
+    </record>
+    <record id="demo_partner_berlin" model="res.partner">
+        <field name="name">Spree Electronics</field>
+        <field name="is_company" eval="True"/>
+        <field name="street">22 Friedrichstraße</field>
+        <field name="zip">10117</field>
+        <field name="city">Berlin</field>
+        <field name="country_id" ref="base.de"/>
+        <field name="phone">+49 30 0000 8008</field>
+        <field name="email">contact@spreeelectronics.example.com</field>
+        <field name="function">Electronics</field>
+        <field name="partner_latitude">52.52</field>
+        <field name="partner_longitude">13.388</field>
+    </record>
+    <record id="demo_partner_munich" model="res.partner">
+        <field name="name">Isar Engineering</field>
+        <field name="is_company" eval="True"/>
+        <field name="street">9 Marienplatz</field>
+        <field name="zip">80331</field>
+        <field name="city">Munich</field>
+        <field name="country_id" ref="base.de"/>
+        <field name="phone">+49 89 0000 9009</field>
+        <field name="email">contact@isarengineering.example.com</field>
+        <field name="function">Engineering</field>
+        <field name="partner_latitude">48.1374</field>
+        <field name="partner_longitude">11.5755</field>
+    </record>
+    <record id="demo_partner_madrid" model="res.partner">
+        <field name="name">Retiro Furniture</field>
+        <field name="is_company" eval="True"/>
+        <field name="street">18 Calle de Alcalá</field>
+        <field name="zip">28014</field>
+        <field name="city">Madrid</field>
+        <field name="country_id" ref="base.es"/>
+        <field name="phone">+34 91 000 1010</field>
+        <field name="email">contact@retirofurniture.example.com</field>
+        <field name="function">Furniture</field>
+        <field name="partner_latitude">40.42</field>
+        <field name="partner_longitude">-3.688</field>
+    </record>
+    <record id="demo_partner_barcelona" model="res.partner">
+        <field name="name">Rambla Ceramics</field>
+        <field name="is_company" eval="True"/>
+        <field name="street">27 La Rambla</field>
+        <field name="zip">08002</field>
+        <field name="city">Barcelona</field>
+        <field name="country_id" ref="base.es"/>
+        <field name="phone">+34 93 000 1111</field>
+        <field name="email">contact@ramblaceramics.example.com</field>
+        <field name="function">Ceramics</field>
+        <field name="partner_latitude">41.3809</field>
+        <field name="partner_longitude">2.1734</field>
+    </record>
+    <record id="demo_partner_lisbon" model="res.partner">
+        <field name="name">Tagus Coffee Roasters</field>
+        <field name="is_company" eval="True"/>
+        <field name="street">11 Rua Augusta</field>
+        <field name="zip">1100-048</field>
+        <field name="city">Lisbon</field>
+        <field name="country_id" ref="base.pt"/>
+        <field name="phone">+351 21 000 1212</field>
+        <field name="email">contact@taguscoffeeroasters.example.com</field>
+        <field name="function">Coffee roaster</field>
+        <field name="partner_latitude">38.7104</field>
+        <field name="partner_longitude">-9.1366</field>
+    </record>
+    <record id="demo_partner_rome" model="res.partner">
+        <field name="name">Tiber Leather Goods</field>
+        <field name="is_company" eval="True"/>
+        <field name="street">6 Via del Corso</field>
+        <field name="zip">00186</field>
+        <field name="city">Rome</field>
+        <field name="country_id" ref="base.it"/>
+        <field name="phone">+39 06 0000 1313</field>
+        <field name="email">contact@tiberleathergoods.example.com</field>
+        <field name="function">Leather goods</field>
+        <field name="partner_latitude">41.9009</field>
+        <field name="partner_longitude">12.4801</field>
+    </record>
+    <record id="demo_partner_milan" model="res.partner">
+        <field name="name">Navigli Design Studio</field>
+        <field name="is_company" eval="True"/>
+        <field name="street">30 Alzaia Naviglio Grande</field>
+        <field name="zip">20144</field>
+        <field name="city">Milan</field>
+        <field name="country_id" ref="base.it"/>
+        <field name="phone">+39 02 0000 1414</field>
+        <field name="email">contact@naviglidesignstudio.example.com</field>
+        <field name="function">Design studio</field>
+        <field name="partner_latitude">45.452</field>
+        <field name="partner_longitude">9.176</field>
+    </record>
+    <record id="demo_partner_geneva" model="res.partner">
+        <field name="name">Lakeside Watches</field>
+        <field name="is_company" eval="True"/>
+        <field name="street">2 Quai du Mont-Blanc</field>
+        <field name="zip">1201</field>
+        <field name="city">Geneva</field>
+        <field name="country_id" ref="base.ch"/>
+        <field name="phone">+41 22 000 15 15</field>
+        <field name="email">contact@lakesidewatches.example.com</field>
+        <field name="function">Watchmaker</field>
+        <field name="partner_latitude">46.209</field>
+        <field name="partner_longitude">6.148</field>
+    </record>
+    <record id="demo_partner_london" model="res.partner">
+        <field name="name">Thames Books</field>
+        <field name="is_company" eval="True"/>
+        <field name="street">45 Fleet Street</field>
+        <field name="zip">EC4Y 1AA</field>
+        <field name="city">London</field>
+        <field name="country_id" ref="base.uk"/>
+        <field name="phone">+44 20 0000 1616</field>
+        <field name="email">contact@thamesbooks.example.com</field>
+        <field name="function">Bookshop</field>
+        <field name="partner_latitude">51.5141</field>
+        <field name="partner_longitude">-0.108</field>
+    </record>
+    <record id="demo_partner_dublin" model="res.partner">
+        <field name="name">Liffey Software</field>
+        <field name="is_company" eval="True"/>
+        <field name="street">7 Grafton Street</field>
+        <field name="zip">D02</field>
+        <field name="city">Dublin</field>
+        <field name="country_id" ref="base.ie"/>
+        <field name="phone">+353 1 000 1717</field>
+        <field name="email">contact@liffeysoftware.example.com</field>
+        <field name="function">Software</field>
+        <field name="partner_latitude">53.3418</field>
+        <field name="partner_longitude">-6.26</field>
+    </record>
+    <record id="demo_partner_casablanca" model="res.partner">
+        <field name="name">Atlas Spices</field>
+        <field name="is_company" eval="True"/>
+        <field name="street">14 Boulevard Mohammed V</field>
+        <field name="zip">20000</field>
+        <field name="city">Casablanca</field>
+        <field name="country_id" ref="base.ma"/>
+        <field name="phone">+212 522 00 1818</field>
+        <field name="email">contact@atlasspices.example.com</field>
+        <field name="function">Spices</field>
+        <field name="partner_latitude">33.595</field>
+        <field name="partner_longitude">-7.618</field>
+    </record>
+    <record id="demo_partner_nouakchott" model="res.partner">
+        <field name="name">Sahel Logistics</field>
+        <field name="is_company" eval="True"/>
+        <field name="street">Avenue Gamal Abdel Nasser</field>
+        <field name="city">Nouakchott</field>
+        <field name="country_id" ref="base.mr"/>
+        <field name="phone">+222 45 00 1919</field>
+        <field name="email">contact@sahellogistics.example.com</field>
+        <field name="function">Logistics</field>
+        <field name="partner_latitude">18.086</field>
+        <field name="partner_longitude">-15.975</field>
+    </record>
+    <record id="demo_partner_dakar" model="res.partner">
+        <field name="name">Cap-Vert Fisheries</field>
+        <field name="is_company" eval="True"/>
+        <field name="street">9 Avenue Pompidou</field>
+        <field name="city">Dakar</field>
+        <field name="country_id" ref="base.sn"/>
+        <field name="phone">+221 33 000 2020</field>
+        <field name="email">contact@capvertfisheries.example.com</field>
+        <field name="function">Fisheries</field>
+        <field name="partner_latitude">14.67</field>
+        <field name="partner_longitude">-17.438</field>
+    </record>
+    <!-- A few contacts without coordinates, to show the "Locate now" banner. -->
+    <record id="demo_partner_toulouse" model="res.partner">
+        <field name="name">Pink City Garden Centre</field>
+        <field name="is_company" eval="True"/>
+        <field name="street">4 Place du Capitole</field>
+        <field name="zip">31000</field>
+        <field name="city">Toulouse</field>
+        <field name="country_id" ref="base.fr"/>
+        <field name="email">contact@pinkcitygardencentre.example.com</field>
+        <field name="function">Garden centre</field>
+    </record>
+    <record id="demo_partner_nice" model="res.partner">
+        <field name="name">Riviera Surf Shop</field>
+        <field name="is_company" eval="True"/>
+        <field name="street">10 Promenade des Anglais</field>
+        <field name="zip">06000</field>
+        <field name="city">Nice</field>
+        <field name="country_id" ref="base.fr"/>
+        <field name="email">contact@rivierasurfshop.example.com</field>
+        <field name="function">Surf shop</field>
+    </record>
+    <record id="demo_partner_porto" model="res.partner">
+        <field name="name">Douro Tiles</field>
+        <field name="is_company" eval="True"/>
+        <field name="street">3 Rua das Flores</field>
+        <field name="zip">4050-262</field>
+        <field name="city">Porto</field>
+        <field name="country_id" ref="base.pt"/>
+        <field name="email">contact@dourotiles.example.com</field>
+        <field name="function">Tiles</field>
+    </record>
+</odoo>

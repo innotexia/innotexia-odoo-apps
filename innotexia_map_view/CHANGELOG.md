@@ -1,0 +1,13 @@
+# Changelog
+
+All notable changes to this module are documented here.
+
+## [19.0.1.0.0] - 2026-12-06
+
+### Added
+- New `osm_map` view type (Leaflet + OpenStreetMap) with clustered markers, popups and search integration.
+- Map view on Contacts; works on any model through `latitude`/`longitude` or `res_partner` attributes.
+- Nominatim geocoding: rate-limited (1 request/second), address fingerprint cache, "Locate now" banner,
+  "Locate from address" button, optional scheduled action.
+- Settings: tile server, attribution, geocoding URL, contact e-mail, automatic geolocation.
+- User / Manager groups, demo data, Python and JavaScript (Hoot) tests, French translation.

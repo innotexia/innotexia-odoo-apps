@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="innotexia_map_view.OsmMapView">
+        <div t-att-class="'o_inx_map_view ' + (props.className or '')" t-ref="root">
+            <Layout className="'d-flex flex-column'" display="props.display">
+                <t t-set-slot="control-panel-additional-actions">
+                    <CogMenu/>
+                </t>
+                <t t-set-slot="layout-actions">
+                    <SearchBar toggler="searchBarToggler"/>
+                </t>
+                <t t-set-slot="control-panel-navigation-additional">
+                    <t t-component="searchBarToggler.component" t-props="searchBarToggler.props"/>
+                </t>
+                <t t-set-slot="default">
+                    <t t-if="displayNoContent">
+                        <ActionHelper noContentHelp="props.info.noContentHelp"/>
+                    </t>
+                    <div t-if="data.missing or data.shown lt data.total"
+                         class="o_inx_map_banner alert alert-info d-flex flex-wrap align-items-center gap-2 rounded-0 mb-0 py-2">
+                        <i class="fa fa-info-circle" role="img" aria-label="Info"/>
+                        <span t-if="data.missing" class="o_inx_map_missing" t-esc="missingMessage"/>
+                        <button t-if="data.missing and data.can_geocode" type="button"
+                                class="btn btn-sm btn-primary o_inx_map_geocode"
+                                t-att-disabled="state.geocoding" t-on-click="onGeocode">
+                            <i t-if="state.geocoding" class="fa fa-spinner fa-spin me-1"/>
+                            Locate now
+                        </button>
+                        <span t-if="data.shown lt data.total" class="o_inx_map_truncated" t-esc="truncatedMessage"/>
+                    </div>
+                    <t t-component="props.Renderer" data="data" openRecord.bind="openRecord"/>
+                </t>
+            </Layout>
+        </div>
+    </t>
+</templates>

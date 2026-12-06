@@ -1,0 +1,39 @@
+.o_inx_map_view {
+    height: 100%;
+
+    .o_content {
+        display: flex;
+        flex-direction: column;
+        position: relative;
+    }
+
+    .o_inx_map_renderer {
+        min-height: 300px;
+    }
+
+    .o_inx_map_container {
+        z-index: 0; // keep Leaflet panes below Odoo dropdowns and dialogs
+    }
+}
+
+.o_inx_map_marker {
+    background: transparent;
+    border: 0;
+
+    .o_inx_map_pin {
+        display: block;
+        width: 26px;
+        height: 26px;
+        border-radius: 50% 50% 50% 0;
+        background: #00897b;
+        border: 3px solid #fff;
+        transform: rotate(-45deg);
+        box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+    }
+}
+
+.o_inx_map_popup {
+    .o_inx_map_popup_row {
+        line-height: 1.4;
+    }
+}

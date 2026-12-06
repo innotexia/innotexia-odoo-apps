@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- The map lives inside the Contacts app (view switcher); settings are reachable from it. -->
+    <menuitem id="menu_inx_map_settings"
+              name="Map View"
+              parent="contacts.res_partner_menu_config"
+              action="action_inx_map_settings"
+              groups="innotexia_map_view.group_map_view_manager"
+              sequence="90"/>
+</odoo>
