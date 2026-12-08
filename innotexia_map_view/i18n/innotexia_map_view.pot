@@ -1,0 +1,376 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* innotexia_map_view
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-05 22:06+0000\n"
+"PO-Revision-Date: 2026-12-05 22:06+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: innotexia_map_view
+#. odoo-python
+#: code:addons/innotexia_map_view/models/res_partner.py:0
+msgid "%s address(es) located."
+msgstr ""
+
+#. module: innotexia_map_view
+#. odoo-javascript
+#: code:addons/innotexia_map_view/static/src/osm_map_controller.js:0
+msgid "%s located"
+msgstr ""
+
+#. module: innotexia_map_view
+#. odoo-javascript
+#: code:addons/innotexia_map_view/static/src/osm_map_controller.js:0
+msgid "%s not found"
+msgstr ""
+
+#. module: innotexia_map_view
+#. odoo-javascript
+#: code:addons/innotexia_map_view/static/src/osm_map_controller.js:0
+msgid "%s queued for the scheduled action"
+msgstr ""
+
+#. module: innotexia_map_view
+#. odoo-javascript
+#: code:addons/innotexia_map_view/static/src/osm_map_controller.js:0
+msgid "%s record(s) have no location yet."
+msgstr ""
+
+#. module: innotexia_map_view
+#. odoo-python
+#: code:addons/innotexia_map_view/models/base.py:0
+msgid "'%s' is not a many2one field to res.partner."
+msgstr ""
+
+#. module: innotexia_map_view
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_config_settings_view_form
+msgid ""
+"A scheduled action locates new or changed contact addresses in small "
+"batches."
+msgstr ""
+
+#. module: innotexia_map_view
+#: model:ir.model,name:innotexia_map_view.model_ir_actions_act_window_view
+msgid "Action Window View"
+msgstr ""
+
+#. module: innotexia_map_view
+#: model:ir.model.fields.selection,name:innotexia_map_view.selection__res_partner__inx_geo_state__not_found
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_partner_view_search_inx_map
+msgid "Address not found"
+msgstr ""
+
+#. module: innotexia_map_view
+#: model:ir.model.fields,field_description:innotexia_map_view.field_res_config_settings__inx_map_batch_size
+msgid "Addresses per run"
+msgstr ""
+
+#. module: innotexia_map_view
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_config_settings_view_form
+msgid "Attribution"
+msgstr ""
+
+#. module: innotexia_map_view
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_config_settings_view_form
+msgid ""
+"Background map tiles, loaded by the browser. Respect the tile provider's "
+"usage policy."
+msgstr ""
+
+#. module: innotexia_map_view
+#: model:ir.model,name:innotexia_map_view.model_base
+msgid "Base"
+msgstr ""
+
+#. module: innotexia_map_view
+#: model:ir.model,name:innotexia_map_view.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: innotexia_map_view
+#: model:ir.model,name:innotexia_map_view.model_res_partner
+msgid "Contact"
+msgstr ""
+
+#. module: innotexia_map_view
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_config_settings_view_form
+msgid "Contact e-mail"
+msgstr ""
+
+#. module: innotexia_map_view
+#: model:ir.model.fields,field_description:innotexia_map_view.field_res_config_settings__inx_map_contact_email
+msgid "Contact e-mail for the geocoding service"
+msgstr ""
+
+#. module: innotexia_map_view
+#: model:ir.model.fields.selection,name:innotexia_map_view.selection__res_partner__inx_geo_state__error
+msgid "Error"
+msgstr ""
+
+#. module: innotexia_map_view
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_config_settings_view_form
+msgid "Geocoding"
+msgstr ""
+
+#. module: innotexia_map_view
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_config_settings_view_form
+msgid "Geocoding service"
+msgstr ""
+
+#. module: innotexia_map_view
+#: model:ir.model.fields,field_description:innotexia_map_view.field_res_config_settings__inx_map_nominatim_url
+msgid "Geocoding service URL"
+msgstr ""
+
+#. module: innotexia_map_view
+#: model:ir.model.fields,field_description:innotexia_map_view.field_res_partner__inx_geo_hash
+#: model:ir.model.fields,field_description:innotexia_map_view.field_res_users__inx_geo_hash
+msgid "Geolocated address fingerprint"
+msgstr ""
+
+#. module: innotexia_map_view
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_partner_view_form_inx_map
+msgid "Geolocation"
+msgstr ""
+
+#. module: innotexia_map_view
+#: model:ir.model.fields,field_description:innotexia_map_view.field_res_partner__inx_geo_state
+#: model:ir.model.fields,field_description:innotexia_map_view.field_res_users__inx_geo_state
+msgid "Geolocation status"
+msgstr ""
+
+#. module: innotexia_map_view
+#. odoo-javascript
+#: code:addons/innotexia_map_view/static/src/osm_map_controller.xml:0
+msgid "Info"
+msgstr ""
+
+#. module: innotexia_map_view
+#. odoo-python
+#: code:addons/innotexia_map_view/models/ir_ui_view.py:0
+msgid "Invalid attributes in map view: %s"
+msgstr ""
+
+#. module: innotexia_map_view
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_partner_view_form_inx_map
+msgid "Latitude"
+msgstr ""
+
+#. module: innotexia_map_view
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_partner_view_form_inx_map
+msgid "Locate from address"
+msgstr ""
+
+#. module: innotexia_map_view
+#: model:ir.model.fields,field_description:innotexia_map_view.field_res_config_settings__inx_map_auto_geocode
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_config_settings_view_form
+msgid "Locate new addresses automatically"
+msgstr ""
+
+#. module: innotexia_map_view
+#. odoo-javascript
+#: code:addons/innotexia_map_view/static/src/osm_map_controller.xml:0
+msgid "Locate now"
+msgstr ""
+
+#. module: innotexia_map_view
+#: model:ir.model.fields.selection,name:innotexia_map_view.selection__res_partner__inx_geo_state__done
+msgid "Located"
+msgstr ""
+
+#. module: innotexia_map_view
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_partner_view_form_inx_map
+msgid "Longitude"
+msgstr ""
+
+#. module: innotexia_map_view
+#: model:res.groups,name:innotexia_map_view.group_map_view_manager
+msgid "Manager"
+msgstr ""
+
+#. module: innotexia_map_view
+#. odoo-javascript
+#: code:addons/innotexia_map_view/static/src/osm_map_view.js:0
+#: model:ir.model.fields.selection,name:innotexia_map_view.selection__ir_actions_act_window_view__view_mode__osm_map
+#: model:ir.model.fields.selection,name:innotexia_map_view.selection__ir_ui_view__type__osm_map
+msgid "Map"
+msgstr ""
+
+#. module: innotexia_map_view
+#: model:ir.module.category,name:innotexia_map_view.module_category_map_view
+#: model:ir.ui.menu,name:innotexia_map_view.menu_inx_map_settings
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_config_settings_view_form
+msgid "Map View"
+msgstr ""
+
+#. module: innotexia_map_view
+#: model:ir.model,name:innotexia_map_view.model_innotexia_geocoder
+msgid "Map View Geocoder (Nominatim)"
+msgstr ""
+
+#. module: innotexia_map_view
+#: model:ir.actions.server,name:innotexia_map_view.ir_cron_inx_geocode_ir_actions_server
+msgid "Map View: locate contact addresses"
+msgstr ""
+
+#. module: innotexia_map_view
+#: model:ir.model.fields,field_description:innotexia_map_view.field_res_config_settings__inx_map_tile_attribution
+msgid "Map attribution"
+msgstr ""
+
+#. module: innotexia_map_view
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_config_settings_view_form
+msgid "Map display"
+msgstr ""
+
+#. module: innotexia_map_view
+#. odoo-python
+#: code:addons/innotexia_map_view/models/ir_ui_view.py:0
+msgid "Map view children can only be <field> elements, got <%s>."
+msgstr ""
+
+#. module: innotexia_map_view
+#. odoo-python
+#: code:addons/innotexia_map_view/models/ir_ui_view.py:0
+msgid ""
+"Map view needs either a 'res_partner' attribute or both 'latitude' and "
+"'longitude'."
+msgstr ""
+
+#. module: innotexia_map_view
+#. odoo-python
+#: code:addons/innotexia_map_view/models/ir_ui_view.py:0
+msgid "Map view: '%s' must be a float field."
+msgstr ""
+
+#. module: innotexia_map_view
+#. odoo-python
+#: code:addons/innotexia_map_view/models/ir_ui_view.py:0
+msgid "Map view: '%s' must be a many2one field to res.partner."
+msgstr ""
+
+#. module: innotexia_map_view
+#. odoo-python
+#: code:addons/innotexia_map_view/models/ir_ui_view.py:0
+msgid "Map view: 'limit' must be a positive integer."
+msgstr ""
+
+#. module: innotexia_map_view
+#. odoo-python
+#: code:addons/innotexia_map_view/models/ir_ui_view.py:0
+msgid ""
+"Map view: use either 'res_partner' or 'latitude'/'longitude', not both."
+msgstr ""
+
+#. module: innotexia_map_view
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_partner_view_search_inx_map
+msgid "Not on the map"
+msgstr ""
+
+#. module: innotexia_map_view
+#. odoo-python
+#: code:addons/innotexia_map_view/models/base.py:0
+#: code:addons/innotexia_map_view/models/res_partner.py:0
+msgid "Only Map View managers can geocode addresses."
+msgstr ""
+
+#. module: innotexia_map_view
+#. odoo-javascript
+#: code:addons/innotexia_map_view/static/src/osm_map_renderer.js:0
+msgid "Open"
+msgstr ""
+
+#. module: innotexia_map_view
+#: model:ir.actions.act_window,name:innotexia_map_view.action_inx_map_settings
+msgid "Settings"
+msgstr ""
+
+#. module: innotexia_map_view
+#. odoo-javascript
+#: code:addons/innotexia_map_view/static/src/osm_map_controller.js:0
+msgid ""
+"Showing the first %(shown)s of %(total)s records. Refine your search to see "
+"the others."
+msgstr ""
+
+#. module: innotexia_map_view
+#. odoo-python
+#: code:addons/innotexia_map_view/models/res_partner.py:0
+msgid "The address could not be located."
+msgstr ""
+
+#. module: innotexia_map_view
+#. odoo-python
+#: code:addons/innotexia_map_view/models/base.py:0
+msgid "This map is not based on contacts: nothing to geocode."
+msgstr ""
+
+#. module: innotexia_map_view
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_config_settings_view_form
+msgid "Tile server"
+msgstr ""
+
+#. module: innotexia_map_view
+#: model:ir.model.fields,field_description:innotexia_map_view.field_res_config_settings__inx_map_tile_url
+msgid "Tile server URL"
+msgstr ""
+
+#. module: innotexia_map_view
+#: model:ir.model.fields.selection,name:innotexia_map_view.selection__res_partner__inx_geo_state__todo
+msgid "To locate"
+msgstr ""
+
+#. module: innotexia_map_view
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_config_settings_view_form
+msgid ""
+"Turns addresses into coordinates. Called by the server only, at most once "
+"per second."
+msgstr ""
+
+#. module: innotexia_map_view
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_config_settings_view_form
+msgid "URL"
+msgstr ""
+
+#. module: innotexia_map_view
+#. odoo-python
+#: code:addons/innotexia_map_view/models/base.py:0
+msgid "Unknown coordinate field '%s'."
+msgstr ""
+
+#. module: innotexia_map_view
+#: model:res.groups,name:innotexia_map_view.group_map_view_user
+msgid "User"
+msgstr ""
+
+#. module: innotexia_map_view
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_partner_view_form_inx_map
+msgid ""
+"Uses the geocoding service set in Settings (OpenStreetMap Nominatim by "
+"default)."
+msgstr ""
+
+#. module: innotexia_map_view
+#: model:ir.model,name:innotexia_map_view.model_ir_ui_view
+msgid "View"
+msgstr ""
+
+#. module: innotexia_map_view
+#: model:ir.model.fields,field_description:innotexia_map_view.field_ir_actions_act_window_view__view_mode
+#: model:ir.model.fields,field_description:innotexia_map_view.field_ir_ui_view__type
+msgid "View Type"
+msgstr ""
+
+#. module: innotexia_map_view
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_config_settings_view_form
+msgid "it@yourcompany.com"
+msgstr ""

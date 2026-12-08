@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_partner_view_osm_map" model="ir.ui.view">
+        <field name="name">res.partner.view.osm_map</field>
+        <field name="model">res.partner</field>
+        <field name="arch" type="xml">
+            <osm_map latitude="partner_latitude" longitude="partner_longitude">
+                <field name="function"/>
+                <field name="phone"/>
+                <field name="email"/>
+                <field name="city"/>
+                <field name="country_id"/>
+            </osm_map>
+        </field>
+    </record>
+
+    <record id="res_partner_view_form_inx_map" model="ir.ui.view">
+        <field name="name">res.partner.view.form.inx.map</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook[last()]" position="inside">
+                <page string="Geolocation" name="inx_geolocation" groups="innotexia_map_view.group_map_view_user">
+                    <group>
+                        <group>
+                            <field name="partner_latitude" string="Latitude"/>
+                            <field name="partner_longitude" string="Longitude"/>
+                            <field name="inx_geo_state" readonly="1"/>
+                        </group>
+                        <group groups="innotexia_map_view.group_map_view_manager">
+                            <div colspan="2">
+                                <button name="action_inx_geocode" type="object" class="btn-secondary"
+                                        icon="location_on" string="Locate from address"/>
+                                <div class="text-muted small mt-2">
+                                    Uses the geocoding service set in Settings (OpenStreetMap Nominatim by default).
+                                </div>
+                            </div>
+                        </group>
+                    </group>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="res_partner_view_search_inx_map" model="ir.ui.view">
+        <field name="name">res.partner.view.search.inx.map</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_res_partner_filter"/>
+        <field name="arch" type="xml">
+            <xpath expr="//search" position="inside">
+                <separator/>
+                <filter name="inx_not_located" string="Not on the map"
+                        domain="[('partner_latitude', '=', 0), ('partner_longitude', '=', 0)]"/>
+                <filter name="inx_geo_issue" string="Address not found"
+                        domain="[('inx_geo_state', 'in', ('not_found', 'error'))]"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

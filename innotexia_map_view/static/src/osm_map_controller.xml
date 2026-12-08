@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="innotexia_map_view.OsmMapView">
+        <div t-att-class="'o_inx_map_view ' + (this.props.className or '')" t-ref="this.rootRef">
+            <Layout className="'d-flex flex-column'" display="this.props.display">
+                <t t-set-slot="control-panel-additional-actions">
+                    <CogMenu/>
+                </t>
+                <t t-set-slot="control-panel-actions">
+                    <SearchBar toggler="this.searchBarToggler"/>
+                </t>
+                <t t-set-slot="control-panel-navigation-additional">
+                    <t t-component="this.searchBarToggler.component" t-props="this.searchBarToggler.props"/>
+                </t>
+                <t t-set-slot="default">
+                    <t t-if="this.displayNoContent">
+                        <ActionHelper noContentHelp="this.props.info.noContentHelp"/>
+                    </t>
+                    <div t-if="this.data.missing or this.data.shown lt this.data.total"
+                         class="o_inx_map_banner alert alert-info d-flex flex-wrap align-items-center gap-2 rounded-0 mb-0 py-2">
+                        <i class="oi" data-icon="info" role="img" aria-label="Info"/>
+                        <span t-if="this.data.missing" class="o_inx_map_missing" t-out="this.missingMessage"/>
+                        <button t-if="this.data.missing and this.data.can_geocode" type="button"
+                                class="btn btn-sm btn-primary o_inx_map_geocode"
+                                t-att-disabled="this.geocoding()" t-on-click="this.onGeocode">
+                            <span t-if="this.geocoding()" class="spinner-border spinner-border-sm me-1" role="status"/>
+                            Locate now
+                        </button>
+                        <span t-if="this.data.shown lt this.data.total" class="o_inx_map_truncated" t-out="this.truncatedMessage"/>
+                    </div>
+                    <t t-component="this.props.Renderer" data="this.data" openRecord.bind="this.openRecord"/>
+                </t>
+            </Layout>
+        </div>
+    </t>
+</templates>

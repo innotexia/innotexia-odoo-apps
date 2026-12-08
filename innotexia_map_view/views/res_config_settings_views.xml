@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.innotexia.map.view</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app data-string="Map View" string="Map View" name="innotexia_map_view"
+                     groups="innotexia_map_view.group_map_view_manager">
+                    <block title="Map display" name="inx_map_display">
+                        <setting string="Tile server"
+                                 help="Background map tiles, loaded by the browser. Respect the tile provider's usage policy.">
+                            <div class="content-group">
+                                <div class="row mt-2">
+                                    <label for="inx_map_tile_url" string="URL" class="col-lg-3 o_light_label"/>
+                                    <div class="col-lg-9"><field name="inx_map_tile_url" class="w-100"/></div>
+                                </div>
+                                <div class="row">
+                                    <label for="inx_map_tile_attribution" string="Attribution" class="col-lg-3 o_light_label"/>
+                                    <div class="col-lg-9"><field name="inx_map_tile_attribution" class="w-100"/></div>
+                                </div>
+                            </div>
+                        </setting>
+                    </block>
+                    <block title="Geocoding" name="inx_map_geocoding">
+                        <setting string="Geocoding service"
+                                 help="Turns addresses into coordinates. Called by the server only, at most once per second.">
+                            <div class="content-group">
+                                <div class="row mt-2">
+                                    <label for="inx_map_nominatim_url" string="URL" class="col-lg-3 o_light_label"/>
+                                    <div class="col-lg-9"><field name="inx_map_nominatim_url" class="w-100"/></div>
+                                </div>
+                                <div class="row">
+                                    <label for="inx_map_contact_email" string="Contact e-mail" class="col-lg-3 o_light_label"/>
+                                    <div class="col-lg-9"><field name="inx_map_contact_email" class="w-100" placeholder="it@yourcompany.com"/></div>
+                                </div>
+                            </div>
+                        </setting>
+                        <setting string="Locate new addresses automatically"
+                                 help="A scheduled action locates new or changed contact addresses in small batches.">
+                            <field name="inx_map_auto_geocode"/>
+                            <div class="content-group" invisible="not inx_map_auto_geocode">
+                                <div class="row mt-2">
+                                    <label for="inx_map_batch_size" class="col-lg-3 o_light_label"/>
+                                    <field name="inx_map_batch_size" class="col-lg-2"/>
+                                </div>
+                            </div>
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="action_inx_map_settings" model="ir.actions.act_window">
+        <field name="name">Settings</field>
+        <field name="res_model">res.config.settings</field>
+        <field name="view_mode">form</field>
+        <field name="target">current</field>
+        <field name="context">{'module': 'innotexia_map_view', 'bin_size': False}</field>
+    </record>
+</odoo>
