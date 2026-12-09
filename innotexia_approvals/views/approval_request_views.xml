@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="approval_request_view_form" model="ir.ui.view">
+        <field name="name">innotexia.approval.request.form</field>
+        <field name="model">innotexia.approval.request</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_submit" type="object" string="Submit" class="btn-primary"
+                            invisible="state != 'draft' or not is_owner"/>
+                    <button name="action_approve" type="object" string="Approve" class="btn-primary"
+                            invisible="not user_can_approve"/>
+                    <button name="action_open_refuse_wizard" type="object" string="Refuse"
+                            invisible="not user_can_approve"/>
+                    <button name="action_withdraw" type="object" string="Withdraw"
+                            invisible="state != 'pending' or not is_owner"/>
+                    <button name="action_draft" type="object" string="Back to draft"
+                            invisible="state not in ('refused', 'cancel') or not is_owner"/>
+                    <button name="action_cancel" type="object" string="Cancel"
+                            invisible="state not in ('draft', 'pending') or not is_owner"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,pending,approved"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_open_attachments" type="object" class="oe_stat_button" icon="fa-paperclip">
+                            <field name="attachment_count" widget="statinfo" string="Documents"/>
+                        </button>
+                    </div>
+                    <widget name="web_ribbon" title="Approved" bg_color="text-bg-success" invisible="state != 'approved'"/>
+                    <widget name="web_ribbon" title="Refused" bg_color="text-bg-danger" invisible="state != 'refused'"/>
+                    <div class="oe_title">
+                        <field name="name" class="text-muted"/>
+                        <h1><field name="title" placeholder="e.g. New laptop for the sales team" readonly="state != 'draft'"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="category_id" options="{'no_create': True, 'no_open': True}" readonly="state != 'draft'"/>
+                            <field name="request_owner_id" readonly="1" widget="many2one_avatar_user"/>
+                            <field name="approval_type"/>
+                            <field name="is_owner" invisible="1"/>
+                            <field name="user_can_approve" invisible="1"/>
+                            <field name="has_amount" invisible="1"/>
+                            <field name="has_date" invisible="1"/>
+                            <field name="has_period" invisible="1"/>
+                            <field name="has_document" invisible="1"/>
+                        </group>
+                        <group>
+                            <field name="amount" invisible="has_amount == 'no'" required="has_amount == 'required'" readonly="state != 'draft'"/>
+                            <field name="currency_id" invisible="has_amount == 'no'" groups="base.group_multi_currency" readonly="state != 'draft'"/>
+                            <field name="date" invisible="has_date == 'no'" required="has_date == 'required'" readonly="state != 'draft'"/>
+                            <label for="date_start" string="Period" invisible="has_period == 'no'"/>
+                            <div class="o_row" invisible="has_period == 'no'">
+                                <field name="date_start" required="has_period == 'required'" readonly="state != 'draft'"/>
+                                <span>→</span>
+                                <field name="date_end" required="has_period == 'required'" readonly="state != 'draft'"/>
+                            </div>
+                            <field name="date_submitted" invisible="not date_submitted"/>
+                            <field name="date_decided" invisible="not date_decided"/>
+                            <field name="company_id" groups="base.group_multi_company" readonly="state != 'draft'"/>
+                        </group>
+                    </group>
+                    <div class="alert alert-info" role="status" invisible="has_document != 'required' or attachment_count or state != 'draft'">
+                        This category requires a document: attach it with the paperclip in the chatter before submitting.
+                    </div>
+                    <notebook>
+                        <page string="Approvers" name="approvers">
+                            <field name="approver_ids" readonly="state != 'draft'">
+                                <list editable="bottom" decoration-success="status == 'approved'"
+                                      decoration-danger="status == 'refused'" decoration-warning="status == 'waiting'">
+                                    <field name="sequence" widget="handle"/>
+                                    <field name="user_id" widget="many2one_avatar_user" options="{'no_create': True}"/>
+                                    <field name="status" widget="badge" decoration-success="status == 'approved'"
+                                           decoration-danger="status == 'refused'" decoration-warning="status == 'waiting'"/>
+                                    <field name="decision_date"/>
+                                    <field name="comment"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Description" name="description">
+                            <field name="description" placeholder="Explain your request" readonly="state != 'draft'"/>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="approval_request_view_list" model="ir.ui.view">
+        <field name="name">innotexia.approval.request.list</field>
+        <field name="model">innotexia.approval.request</field>
+        <field name="arch" type="xml">
+            <list decoration-muted="state == 'cancel'" decoration-danger="state == 'refused'" decoration-success="state == 'approved'">
+                <field name="name"/>
+                <field name="title"/>
+                <field name="category_id"/>
+                <field name="request_owner_id" widget="many2one_avatar_user"/>
+                <field name="amount" optional="show" sum="Total"/>
+                <field name="currency_id" column_invisible="1"/>
+                <field name="date_submitted" optional="show"/>
+                <field name="activity_ids" widget="list_activity" optional="show"/>
+                <field name="state" widget="badge" decoration-info="state == 'pending'"
+                       decoration-success="state == 'approved'" decoration-danger="state == 'refused'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="approval_request_view_kanban" model="ir.ui.view">
+        <field name="name">innotexia.approval.request.kanban</field>
+        <field name="model">innotexia.approval.request</field>
+        <field name="arch" type="xml">
+            <kanban default_group_by="state" group_create="0" group_delete="0" group_edit="0"
+                    records_draggable="0" quick_create="0" sample="1">
+                <field name="currency_id"/>
+                <field name="has_amount"/>
+                <templates>
+                    <t t-name="card">
+                        <div class="d-flex justify-content-between">
+                            <field name="title" class="fw-bold"/>
+                            <field name="name" class="text-muted small"/>
+                        </div>
+                        <field name="category_id" class="text-muted"/>
+                        <field name="amount" widget="monetary" invisible="has_amount == 'no'"/>
+                        <footer class="pt-1">
+                            <div class="d-flex align-items-center gap-1">
+                                <field name="activity_ids" widget="kanban_activity"/>
+                            </div>
+                            <field name="request_owner_id" widget="many2one_avatar_user" class="ms-auto"/>
+                        </footer>
+                    </t>
+                </templates>
+            </kanban>
+        </field>
+    </record>
+
+    <record id="approval_request_view_search" model="ir.ui.view">
+        <field name="name">innotexia.approval.request.search</field>
+        <field name="model">innotexia.approval.request</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="title"/>
+                <field name="name"/>
+                <field name="category_id"/>
+                <field name="request_owner_id"/>
+                <filter name="my_requests" string="My Requests" domain="[('request_owner_id', '=', uid)]"/>
+                <filter name="to_review" string="To Review" domain="[('user_can_approve', '=', True)]"/>
+                <separator/>
+                <filter name="pending" string="Submitted" domain="[('state', '=', 'pending')]"/>
+                <filter name="approved" string="Approved" domain="[('state', '=', 'approved')]"/>
+                <filter name="refused" string="Refused" domain="[('state', '=', 'refused')]"/>
+                <separator/>
+                <filter name="date_submitted" string="Submission date" date="date_submitted"/>
+                <group expand="0" string="Group By">
+                    <filter name="group_category" string="Category" context="{'group_by': 'category_id'}"/>
+                    <filter name="group_owner" string="Requested by" context="{'group_by': 'request_owner_id'}"/>
+                    <filter name="group_state" string="Status" context="{'group_by': 'state'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_approval_request_mine" model="ir.actions.act_window">
+        <field name="name">My Requests</field>
+        <field name="res_model">innotexia.approval.request</field>
+        <field name="view_mode">kanban,list,form</field>
+        <field name="context">{'search_default_my_requests': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Create your first approval request</p>
+            <p>Expense, purchase, time off... choose a category, fill the request and submit it.</p>
+        </field>
+    </record>
+
+    <record id="action_approval_request_to_review" model="ir.actions.act_window">
+        <field name="name">To Review</field>
+        <field name="res_model">innotexia.approval.request</field>
+        <field name="view_mode">list,kanban,form</field>
+        <field name="context">{'search_default_to_review': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Nothing to approve</p>
+            <p>Requests waiting for your decision appear here.</p>
+        </field>
+    </record>
+
+    <record id="action_approval_request_all" model="ir.actions.act_window">
+        <field name="name">All Requests</field>
+        <field name="res_model">innotexia.approval.request</field>
+        <field name="view_mode">kanban,list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No approval request yet</p>
+        </field>
+    </record>
+
+    <record id="refuse_wizard_view_form" model="ir.ui.view">
+        <field name="name">innotexia.approval.refuse.wizard.form</field>
+        <field name="model">innotexia.approval.refuse.wizard</field>
+        <field name="arch" type="xml">
+            <form>
+                <field name="request_id" invisible="1"/>
+                <label for="reason"/>
+                <field name="reason" placeholder="Explain why the request is refused"/>
+                <footer>
+                    <button name="action_refuse" type="object" string="Refuse" class="btn-primary"/>
+                    <button special="cancel" string="Cancel" class="btn-secondary"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+</odoo>

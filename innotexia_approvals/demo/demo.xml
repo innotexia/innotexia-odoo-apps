@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Approvers of the default categories -->
+    <record id="category_approver_expense_admin" model="innotexia.approval.category.approver">
+        <field name="category_id" ref="category_expense"/>
+        <field name="user_id" ref="base.user_admin"/>
+    </record>
+    <record id="category_approver_purchase_demo" model="innotexia.approval.category.approver">
+        <field name="category_id" ref="category_purchase"/>
+        <field name="user_id" ref="base.user_demo"/>
+        <field name="sequence">1</field>
+    </record>
+    <record id="category_approver_purchase_admin" model="innotexia.approval.category.approver">
+        <field name="category_id" ref="category_purchase"/>
+        <field name="user_id" ref="base.user_admin"/>
+        <field name="sequence">2</field>
+    </record>
+    <record id="category_approver_time_off_admin" model="innotexia.approval.category.approver">
+        <field name="category_id" ref="category_time_off"/>
+        <field name="user_id" ref="base.user_admin"/>
+    </record>
+    <record id="category_approver_other_admin" model="innotexia.approval.category.approver">
+        <field name="category_id" ref="category_other"/>
+        <field name="user_id" ref="base.user_admin"/>
+    </record>
+    <record id="base.user_demo" model="res.users">
+        <field name="groups_id" eval="[(4, ref('group_approval_user'))]"/>
+    </record>
+
+    <!-- Requests -->
+    <record id="demo_request_laptop" model="innotexia.approval.request">
+        <field name="title">New laptop for the sales team</field>
+        <field name="category_id" ref="category_purchase"/>
+        <field name="request_owner_id" ref="base.user_demo"/>
+        <field name="amount">1450</field>
+        <field name="description"><![CDATA[<p>The current laptop is 6 years old and too slow for video calls.</p>]]></field>
+    </record>
+    <record id="demo_request_holidays" model="innotexia.approval.request">
+        <field name="title">Summer holidays</field>
+        <field name="category_id" ref="category_time_off"/>
+        <field name="request_owner_id" ref="base.user_demo"/>
+        <field name="date_start" eval="(DateTime.today() + relativedelta(days=30)).strftime('%Y-%m-%d')"/>
+        <field name="date_end" eval="(DateTime.today() + relativedelta(days=44)).strftime('%Y-%m-%d')"/>
+    </record>
+    <record id="demo_request_training" model="innotexia.approval.request">
+        <field name="title">Odoo training session</field>
+        <field name="category_id" ref="category_other"/>
+        <field name="request_owner_id" ref="base.user_demo"/>
+        <field name="description"><![CDATA[<p>Two-day functional training for the accounting team.</p>]]></field>
+    </record>
+    <record id="demo_request_chairs" model="innotexia.approval.request">
+        <field name="title">Ergonomic chairs</field>
+        <field name="category_id" ref="category_purchase"/>
+        <field name="request_owner_id" ref="base.user_admin"/>
+        <field name="amount">980</field>
+    </record>
+    <function model="innotexia.approval.request" name="action_submit"
+              eval="[[ref('demo_request_laptop'), ref('demo_request_holidays'), ref('demo_request_training')]]"/>
+</odoo>
