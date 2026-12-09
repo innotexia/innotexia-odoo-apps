@@ -1,0 +1,14 @@
+id,name,model_id,group_id/id,operation,domain
+access_category_user,Approval categories: users read,innotexia.approval.category,group_approval_user,r,
+access_category_manager,Approval categories: managers,innotexia.approval.category,group_approval_manager,crud,
+access_category_approver_user,Category approvers: users read,innotexia.approval.category.approver,group_approval_user,r,
+access_category_approver_manager,Category approvers: managers,innotexia.approval.category.approver,group_approval_manager,crud,
+access_request_user_read,Approval requests: own or to approve,innotexia.approval.request,group_approval_user,r,"['|', ('request_owner_id', '=', user.id), ('approver_ids.user_id', '=', user.id)]"
+access_request_user_write,Approval requests: own,innotexia.approval.request,group_approval_user,cud,"[('request_owner_id', '=', user.id)]"
+access_request_manager,Approval requests: managers,innotexia.approval.request,group_approval_manager,crud,
+access_approver_user_read,Approvers: of visible requests,innotexia.approval.approver,group_approval_user,r,"['|', ('request_id.request_owner_id', '=', user.id), ('request_id.approver_ids.user_id', '=', user.id)]"
+access_approver_user_write,Approvers: of own requests,innotexia.approval.approver,group_approval_user,cud,"[('request_id.request_owner_id', '=', user.id)]"
+access_approver_manager,Approvers: managers,innotexia.approval.approver,group_approval_manager,crud,
+access_refuse_wizard_user,Refuse wizard: users,innotexia.approval.refuse.wizard,group_approval_user,cru,
+restrict_category_company,Approval categories: multi-company,innotexia.approval.category,,crud,"['|', ('company_id', '=', False), ('company_id', 'in', company_ids)]"
+restrict_request_company,Approval requests: multi-company,innotexia.approval.request,,crud,"[('company_id', 'in', company_ids)]"

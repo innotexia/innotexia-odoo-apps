@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="seq_approval_request" model="ir.sequence">
+        <field name="name">Approval Request</field>
+        <field name="code">innotexia.approval.request</field>
+        <field name="prefix">APR/%(year)s/</field>
+        <field name="padding">5</field>
+        <field name="company_id" eval="False"/>
+    </record>
+
+    <record id="mail_activity_type_approval" model="mail.activity.type">
+        <field name="name">Approval</field>
+        <field name="icon">check</field>
+        <field name="res_model">innotexia.approval.request</field>
+        <field name="delay_count">2</field>
+        <field name="summary">To approve</field>
+    </record>
+
+    <record id="category_expense" model="innotexia.approval.category">
+        <field name="name">Expense</field>
+        <field name="icon">payments</field>
+        <field name="sequence">10</field>
+        <field name="has_amount">required</field>
+        <field name="has_date">optional</field>
+        <field name="has_document">required</field>
+        <field name="description">Reimbursement of a business expense (receipt required).</field>
+    </record>
+    <record id="category_purchase" model="innotexia.approval.category">
+        <field name="name">Purchase</field>
+        <field name="icon">shopping_cart</field>
+        <field name="sequence">20</field>
+        <field name="has_amount">required</field>
+        <field name="description">Approval before buying equipment, software or services.</field>
+    </record>
+    <record id="category_time_off" model="innotexia.approval.category">
+        <field name="name">Time Off</field>
+        <field name="icon">calendar_today</field>
+        <field name="sequence">30</field>
+        <field name="has_period">required</field>
+        <field name="has_document">no</field>
+        <field name="description">Leave, holidays or remote-work days.</field>
+    </record>
+    <record id="category_other" model="innotexia.approval.category">
+        <field name="name">Other</field>
+        <field name="icon">description</field>
+        <field name="sequence">90</field>
+        <field name="description">Any other request.</field>
+    </record>
+</odoo>
