@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="approval_category_view_kanban" model="ir.ui.view">
+        <field name="name">innotexia.approval.category.kanban</field>
+        <field name="model">innotexia.approval.category</field>
+        <field name="arch" type="xml">
+            <kanban create="0" class="o_inx_approval_dashboard">
+                <field name="icon"/>
+                <templates>
+                    <t t-name="kanban-box">
+                        <div class="oe_kanban_global_click d-flex flex-column">
+                        <div class="d-flex align-items-center mb-2">
+                            <i t-att-class="'fa fa-2x me-3 text-primary ' + (record.icon.raw_value or 'fa-check-square-o')" role="img" aria-label="Category"/>
+                            <field name="name" class="fw-bold fs-5"/>
+                        </div>
+                        <field name="description" class="text-muted small mb-3"/>
+                        <div class="d-flex flex-wrap gap-2 mt-auto">
+                            <button name="action_new_request" type="object" class="btn btn-primary btn-sm">New request</button>
+                            <button name="action_open_requests" type="object" class="btn btn-secondary btn-sm">
+                                My requests <span class="badge text-bg-light ms-1"><field name="request_count"/></span>
+                            </button>
+                            <span class="badge text-bg-warning align-self-center" invisible="not to_review_count">
+                                <field name="to_review_count"/> to review
+                            </span>
+                        </div>
+                        </div>
+                    </t>
+                </templates>
+            </kanban>
+        </field>
+    </record>
+
+    <record id="approval_category_view_list" model="ir.ui.view">
+        <field name="name">innotexia.approval.category.list</field>
+        <field name="model">innotexia.approval.category</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="approval_type"/>
+                <field name="approver_line_ids" string="Approvers" widget="many2many_tags" optional="hide"/>
+                <field name="company_id" groups="base.group_multi_company" optional="show"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="approval_category_view_form" model="ir.ui.view">
+        <field name="name">innotexia.approval.category.form</field>
+        <field name="model">innotexia.approval.category</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger" invisible="active"/>
+                    <div class="oe_title">
+                        <label for="name"/>
+                        <h1><field name="name" placeholder="e.g. Travel"/></h1>
+                    </div>
+                    <group>
+                        <group string="Approval">
+                            <field name="approval_type" widget="radio"/>
+                            <field name="icon" placeholder="fa-plane"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                            <field name="active" invisible="1"/>
+                        </group>
+                        <group string="Fields of the request">
+                            <field name="has_amount" widget="radio" options="{'horizontal': true}"/>
+                            <field name="has_date" widget="radio" options="{'horizontal': true}"/>
+                            <field name="has_period" widget="radio" options="{'horizontal': true}"/>
+                            <field name="has_document" widget="radio" options="{'horizontal': true}"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Approvers" name="approvers">
+                            <field name="approver_line_ids">
+                                <tree editable="bottom">
+                                    <field name="sequence" widget="handle"/>
+                                    <field name="user_id" options="{'no_create': True}"/>
+                                </tree>
+                            </field>
+                        </page>
+                        <page string="Description" name="description">
+                            <field name="description" placeholder="Shown on the dashboard card"/>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_approval_dashboard" model="ir.actions.act_window">
+        <field name="name">New Request</field>
+        <field name="res_model">innotexia.approval.category</field>
+        <field name="view_mode">kanban</field>
+        <field name="view_id" ref="approval_category_view_kanban"/>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No approval category yet</p>
+            <p>Ask your Approvals manager to create categories (Expense, Purchase, Time Off...).</p>
+        </field>
+    </record>
+
+    <record id="action_approval_category" model="ir.actions.act_window">
+        <field name="name">Categories</field>
+        <field name="res_model">innotexia.approval.category</field>
+        <field name="view_mode">tree,form</field>
+        <field name="view_ids" eval="[(5, 0, 0), (0, 0, {'view_mode': 'tree', 'view_id': ref('approval_category_view_list')}), (0, 0, {'view_mode': 'form', 'view_id': ref('approval_category_view_form')})]"/>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Create an approval category</p>
+            <p>Choose who approves, in which order, and which information the requester must give.</p>
+        </field>
+    </record>
+</odoo>
