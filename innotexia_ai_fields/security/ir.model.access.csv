@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_ai_provider_manager,innotexia.ai.provider manager,model_innotexia_ai_provider,group_ai_manager,1,1,1,1
+access_ai_template_user,innotexia.ai.template user,model_innotexia_ai_template,group_ai_user,1,0,0,0
+access_ai_template_manager,innotexia.ai.template manager,model_innotexia_ai_template,group_ai_manager,1,1,1,1
+access_ai_log_user,innotexia.ai.log user,model_innotexia_ai_log,group_ai_user,1,0,0,0
+access_ai_log_manager,innotexia.ai.log manager,model_innotexia_ai_log,group_ai_manager,1,0,0,1

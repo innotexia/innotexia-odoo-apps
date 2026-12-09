@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.innotexia.ai.fields</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app data-string="AI Fields" string="AI Fields" name="innotexia_ai_fields"
+                     groups="innotexia_ai_fields.group_ai_manager">
+                    <block title="Providers and templates" name="inx_ai_config">
+                        <setting string="AI providers" help="OpenAI, Gemini, Anthropic, Ollama or any OpenAI-compatible API, with your own keys.">
+                            <button name="%(innotexia_ai_fields.action_ai_provider)d" type="action"
+                                    string="Manage providers" class="btn-link" icon="oi-arrow-right"/>
+                        </setting>
+                        <setting string="Prompt templates" help="Which field gets a magic-wand button, and what the AI is asked.">
+                            <button name="%(innotexia_ai_fields.action_ai_template)d" type="action"
+                                    string="Manage templates" class="btn-link" icon="oi-arrow-right"/>
+                        </setting>
+                    </block>
+                    <block title="Limits and privacy" name="inx_ai_limits">
+                        <setting string="Daily limit" help="Maximum successful generations per user and per day (0 = unlimited).">
+                            <field name="inx_ai_daily_quota"/>
+                        </setting>
+                        <setting string="Log retention" help="Logs older than this are deleted every day (0 = keep forever).">
+                            <field name="inx_ai_log_retention_days"/>
+                        </setting>
+                        <setting help="Keep only metadata (user, document, tokens, duration, status).">
+                            <field name="inx_ai_log_no_content"/>
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="action_ai_settings" model="ir.actions.act_window">
+        <field name="name">Settings</field>
+        <field name="res_model">res.config.settings</field>
+        <field name="view_mode">form</field>
+        <field name="target">inline</field>
+        <field name="context">{'module': 'innotexia_ai_fields', 'bin_size': False}</field>
+    </record>
+</odoo>

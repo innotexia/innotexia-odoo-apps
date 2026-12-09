@@ -1,0 +1,13 @@
+# Changelog
+
+All notable changes to this module are documented here.
+
+## [18.0.1.0.0] - 2026-12-09
+
+### Added
+- Generate-with-AI button on Char, Text and HTML form fields configured in prompt templates.
+- Providers: OpenAI, Anthropic, Google Gemini, Ollama, OpenAI-compatible APIs, Demo.
+- Prompt templates with validated placeholders, per-template groups, output format and language rules.
+- Audit log (tokens, duration, status) with list, graph and pivot views, retention cron and content-free option.
+- Daily quota per user, multi-company rules, API keys restricted to AI managers.
+- User / Manager groups, demo data, Python and JavaScript (Hoot) tests, French translation.

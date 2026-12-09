@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="ai_template_view_list" model="ir.ui.view">
+        <field name="name">innotexia.ai.template.list</field>
+        <field name="model">innotexia.ai.template</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="model_id"/>
+                <field name="field_id"/>
+                <field name="provider_id" placeholder="Default provider"/>
+                <field name="output_format"/>
+                <field name="group_ids" widget="many2many_tags" optional="show"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="ai_template_view_form" model="ir.ui.view">
+        <field name="name">innotexia.ai.template.form</field>
+        <field name="model">innotexia.ai.template</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button class="oe_stat_button" type="object" name="action_view_logs" icon="fa-history">
+                            <field name="log_count" widget="statinfo" string="Generations"/>
+                        </button>
+                    </div>
+                    <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger" invisible="active"/>
+                    <div class="oe_title">
+                        <label for="name"/>
+                        <h1><field name="name" placeholder="e.g. Product description"/></h1>
+                    </div>
+                    <group>
+                        <group string="Where">
+                            <field name="model_id" options="{'no_create': True}"/>
+                            <field name="field_id" options="{'no_create': True}" invisible="not model_id"/>
+                            <field name="output_format"/>
+                        </group>
+                        <group string="Who">
+                            <field name="provider_id" placeholder="Default provider" options="{'no_create': True}"/>
+                            <field name="group_ids" widget="many2many_tags" placeholder="All AI users"/>
+                            <field name="answer_in_user_language"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                            <field name="active" invisible="1"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Prompt" name="prompt">
+                            <label for="prompt" string="Request"/>
+                            <field name="prompt" nolabel="1" placeholder="Write a short and attractive description for the product {{name}} (category: {{categ_id}})."/>
+                            <label for="system_prompt"/>
+                            <field name="system_prompt" nolabel="1"/>
+                            <div class="alert alert-light border mt-3 small" role="status">
+                                <strong>Placeholders</strong> — <code>{{name}}</code>, <code>{{partner_id.city}}</code>
+                                (follow relations with a dot), <code>{{user.name}}</code>, <code>{{company.name}}</code>,
+                                <code>{{today}}</code>. Values are read with the rights of the user who clicks
+                                <i>Generate</i>. Format and language rules are added automatically.
+                            </div>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="ai_template_view_search" model="ir.ui.view">
+        <field name="name">innotexia.ai.template.search</field>
+        <field name="model">innotexia.ai.template</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="model_id"/>
+                <field name="provider_id"/>
+                <filter name="archived" string="Archived" domain="[('active', '=', False)]"/>
+                <group expand="0" string="Group By">
+                    <filter name="group_model" string="Model" context="{'group_by': 'model_id'}"/>
+                    <filter name="group_provider" string="Provider" context="{'group_by': 'provider_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_ai_template" model="ir.actions.act_window">
+        <field name="name">Prompt Templates</field>
+        <field name="res_model">innotexia.ai.template</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Create your first prompt template</p>
+            <p>Choose a model and a text field: a magic-wand button will appear next to that field
+               to generate its content with AI.</p>
+        </field>
+    </record>
+</odoo>
