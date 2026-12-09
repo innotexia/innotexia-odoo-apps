@@ -40,7 +40,13 @@ export class OsmMapRenderer extends Component {
         );
         onWillUnmount(() => {
             this.resizeObserver?.disconnect();
-            this.map?.remove();
+            if (this.map) {
+                // A zoom animation may still be pending: Leaflet ends it from a timer that
+                // survives map.remove() and would then crash. Mark it as finished first.
+                this.map._animatingZoom = false;
+                this.map.off();
+                this.map.remove();
+            }
             this.map = null;
         });
     }
