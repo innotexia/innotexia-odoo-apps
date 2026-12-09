@@ -71,3 +71,19 @@ test("provider errors are shown in the dialog", async () => {
     expect(".o_inx_ai_error").toHaveText("Invalid key");
     expect(".o_inx_ai_replace").toHaveCount(0);
 });
+
+test("unsaved changes are saved before generating", async () => {
+    mockTemplates();
+    onRpc("inx.product", "web_save", () => {
+        expect.step("save");
+    });
+    onRpc("innotexia.ai.template", "innotexia_generate", () => {
+        expect.step("generate");
+        return { ok: true, value: "New text", log_id: 1 };
+    });
+    await mountView({ type: "form", resModel: "inx.product", resId: 1, arch: ARCH });
+    await contains(".o_field_widget[name=name] input").edit("Armchair");
+    await contains(".o_field_widget[name=description] .o_inx_ai_button").click();
+    await contains(".o_inx_ai_generate").click();
+    expect.verifySteps(["save", "generate"]);
+});

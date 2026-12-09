@@ -48,7 +48,7 @@ export class AiGenerateDialog extends Component {
         this.state.error = null;
         this.state.loading = true;
         try {
-            if (record.isNew || record.dirty) {
+            if (record.isNew || (await record.isDirty())) {
                 const saved = await record.save();
                 if (!saved || !record.resId) {
                     this.state.error = _t("Please fix the record so that it can be saved first.");
