@@ -1,0 +1,181 @@
+{
+  "viewport": [
+    1440,
+    900
+  ],
+  "steps": [
+    {
+      "goto": "/odoo/apps"
+    },
+    {
+      "wait": ".o_searchview_input"
+    },
+    {
+      "fill": [
+        ".o_searchview_input",
+        "Approvals for Community"
+      ]
+    },
+    {
+      "key": "Enter"
+    },
+    {
+      "sleep": 2
+    },
+    {
+      "highlight": ".o_kanban_record button[name='button_immediate_install']"
+    },
+    {
+      "shot": "install_01"
+    },
+    {
+      "click": ".o_kanban_record button[name='button_immediate_install']"
+    },
+    {
+      "sleep": 30
+    },
+    {
+      "goto": "/odoo"
+    },
+    {
+      "wait": ".o_main_navbar",
+      "timeout": 120
+    },
+    {
+      "goto": "/odoo/action-innotexia_approvals.action_approval_category"
+    },
+    {
+      "wait": ".o_data_row"
+    },
+    {
+      "click_text": [
+        ".o_data_row td",
+        "Purchase"
+      ]
+    },
+    {
+      "wait": ".o_form_view div[name='approval_type']"
+    },
+    {
+      "sleep": 1
+    },
+    {
+      "shot": "config_01"
+    },
+    {
+      "goto": "/odoo/action-innotexia_approvals.action_approval_dashboard"
+    },
+    {
+      "wait": ".o_kanban_record button[name='action_new_request']"
+    },
+    {
+      "sleep": 1
+    },
+    {
+      "shot": "usage_01"
+    },
+    {
+      "click_text": [
+        ".o_kanban_record",
+        "Purchase"
+      ]
+    },
+    {
+      "eval": "[...document.querySelectorAll('.o_kanban_record')].find(e => e.textContent.includes('Purchase')).querySelector(\"button[name='action_new_request']\").click()"
+    },
+    {
+      "wait": ".o_form_view div[name='title'] input"
+    },
+    {
+      "fill": [
+        ".o_form_view div[name='title'] input",
+        "Second monitor for accounting"
+      ]
+    },
+    {
+      "fill": [
+        ".o_form_view div[name='amount'] input",
+        "320"
+      ]
+    },
+    {
+      "sleep": 1
+    },
+    {
+      "shot": "usage_02"
+    },
+    {
+      "eval": "document.querySelector('.o_form_view div[name=title] input').dispatchEvent(new Event('blur'))"
+    },
+    {
+      "click": ".o_form_button_save"
+    },
+    {
+      "sleep": 2
+    },
+    {
+      "goto": "/odoo/action-innotexia_approvals.action_approval_request_to_review"
+    },
+    {
+      "wait": ".o_data_row"
+    },
+    {
+      "click_text": [
+        ".o_data_row td",
+        "Summer holidays"
+      ]
+    },
+    {
+      "wait": ".o_form_view button[name='action_approve']"
+    },
+    {
+      "sleep": 2
+    },
+    {
+      "shot": "usage_03"
+    },
+    {
+      "click": ".o_form_view button[name='action_approve']"
+    },
+    {
+      "wait": ".o_form_view .ribbon"
+    },
+    {
+      "sleep": 2
+    },
+    {
+      "shot": "usage_04"
+    },
+    {
+      "goto": "/odoo/action-innotexia_approvals.action_approval_request_all"
+    },
+    {
+      "wait": ".o_kanban_group, .o_data_row"
+    },
+    {
+      "sleep": 1
+    },
+    {
+      "shot": "usage_05"
+    },
+    {
+      "viewport": [
+        390,
+        844,
+        true
+      ]
+    },
+    {
+      "goto": "/odoo/action-innotexia_approvals.action_approval_dashboard"
+    },
+    {
+      "wait": ".o_kanban_record button[name='action_new_request']"
+    },
+    {
+      "sleep": 2
+    },
+    {
+      "shot": "mobile_01"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# Changelog
+
+All notable changes to this module are documented here.
+
+## [19.0.1.0.0] - 2026-12-09
+
+### Added
+- Approval categories (Expense, Purchase, Time Off, Other) with approvers and required fields.
+- Approval rules: one after another, all approvers, any approver.
+- Requests with reference sequence, workflow (submit, approve, refuse with reason, withdraw, cancel, back to draft),
+  activities, notifications, attachments and chatter history.
+- Dashboard, kanban by status, My Requests / To Review / All Requests menus.
+- User / Manager groups with record rules, multi-company, demo data, tests, French translation.

@@ -1,0 +1,28 @@
+{
+    "name": "Approvals for Community",
+    "version": "19.0.1.0.0",
+    "summary": "Approval requests with multi-level approvers, kanban, activities and full history",
+    "description": "See static/description/index.html",
+    "author": "Innotexia",
+    "website": "https://innotexia.com/support",
+    "support": "support@innotexia.com",
+    "license": "LGPL-3",
+    "category": "Productivity",
+    "price": 0,
+    "currency": "EUR",
+    "images": ["static/description/banner.png"],
+    "depends": ["mail"],
+    "data": [
+        "security/innotexia_approvals_security.xml",
+        "security/ir.model.access.csv",
+        "data/approval_data.xml",
+        "views/approval_request_views.xml",
+        "views/approval_category_views.xml",
+        "views/menus.xml",
+    ],
+    "demo": [
+        "demo/demo.xml",
+    ],
+    "installable": True,
+    "application": True,
+}

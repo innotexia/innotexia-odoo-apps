@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_approval_root" name="Approvals"
+              web_icon="innotexia_approvals,static/description/icon.png"
+              groups="group_approval_user" sequence="55"/>
+    <menuitem id="menu_approval_dashboard" name="New Request" parent="menu_approval_root"
+              action="action_approval_dashboard" sequence="10"/>
+    <menuitem id="menu_approval_mine" name="My Requests" parent="menu_approval_root"
+              action="action_approval_request_mine" sequence="20"/>
+    <menuitem id="menu_approval_review" name="To Review" parent="menu_approval_root"
+              action="action_approval_request_to_review" sequence="30"/>
+    <menuitem id="menu_approval_all" name="All Requests" parent="menu_approval_root"
+              action="action_approval_request_all" groups="group_approval_manager" sequence="40"/>
+    <menuitem id="menu_approval_config" name="Configuration" parent="menu_approval_root"
+              groups="group_approval_manager" sequence="90"/>
+    <menuitem id="menu_approval_categories" name="Categories" parent="menu_approval_config"
+              action="action_approval_category" sequence="10"/>
+</odoo>
