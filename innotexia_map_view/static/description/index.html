@@ -1,0 +1,190 @@
+<!-- App Store page: HTML + Bootstrap classes only. No JavaScript. Relative image paths. -->
+<section class="container mt-4">
+    <div class="row">
+        <div class="col-12 text-center">
+            <img src="banner.png" alt="Map View for Community" class="img-fluid mb-4"/>
+            <h1 style="color:#1F3A5F;">Map View for Community</h1>
+            <p class="lead">See your contacts — and any record with an address or coordinates — on an interactive OpenStreetMap map, right inside Odoo.</p>
+            <p><span class="badge bg-success">Free</span> <span class="badge bg-primary">LGPL-3</span> <span class="badge bg-secondary">Odoo 17.0</span> <span class="badge bg-info">No API key needed</span></p>
+        </div>
+    </div>
+</section>
+
+<section class="container mt-5">
+    <h2 class="text-center mb-4" style="color:#1F3A5F;">Key features</h2>
+    <div class="row">
+        <div class="col-md-4 mb-3"><div class="card h-100 p-3 border-0 shadow-sm"><h4 style="color:#1F3A5F;"><span style="color:#00897b;">&#9673;</span> New &quot;Map&quot; view</h4><p class="mb-0">A real view type (<code>osm_map</code>) next to Kanban and List, in the standard view switcher.</p></div></div>
+        <div class="col-md-4 mb-3"><div class="card h-100 p-3 border-0 shadow-sm"><h4 style="color:#1F3A5F;"><span style="color:#00897b;">&#9881;</span> Works with any model</h4><p class="mb-0">Use your own latitude/longitude fields, or point to a contact (<code>res_partner=&quot;partner_id&quot;</code>) for orders, leads, deliveries&hellip;</p></div></div>
+        <div class="col-md-4 mb-3"><div class="card h-100 p-3 border-0 shadow-sm"><h4 style="color:#1F3A5F;"><span style="color:#00897b;">&#9776;</span> Search, filters, favorites</h4><p class="mb-0">The map follows the search bar: filter, search and save favorites exactly like in other views.</p></div></div>
+        <div class="col-md-4 mb-3"><div class="card h-100 p-3 border-0 shadow-sm"><h4 style="color:#1F3A5F;"><span style="color:#00897b;">&#9737;</span> Clustered markers</h4><p class="mb-0">Thousands of records stay readable: nearby markers are grouped and split as you zoom.</p></div></div>
+        <div class="col-md-4 mb-3"><div class="card h-100 p-3 border-0 shadow-sm"><h4 style="color:#1F3A5F;"><span style="color:#00897b;">&#9654;</span> Popup &amp; open</h4><p class="mb-0">Click a marker to see the fields you chose, then open the record in one click.</p></div></div>
+        <div class="col-md-4 mb-3"><div class="card h-100 p-3 border-0 shadow-sm"><h4 style="color:#1F3A5F;"><span style="color:#00897b;">&#10003;</span> Polite geocoding</h4><p class="mb-0">Addresses are turned into coordinates with OpenStreetMap Nominatim: max 1 request/second, cached, only for new or changed addresses.</p></div></div>
+    </div>
+</section>
+
+<section class="container mt-5">
+    <h2 class="text-center mb-4" style="color:#1F3A5F;">Screenshots</h2>
+    <div class="row mb-5">
+        <div class="col-12">
+            <h4 style="color:#1F3A5F;">1. Install from Apps</h4>
+            <p>Search <b>Map View</b> in the Apps menu and click <b>Activate</b>.</p>
+            <img src="screenshots/install_01.png" alt="Install from Apps" class="img-fluid border shadow-sm"/>
+        </div>
+    </div>
+    <div class="row mb-5">
+        <div class="col-12">
+            <h4 style="color:#1F3A5F;">2. Settings</h4>
+            <p>Settings &rarr; Map View: tile server, geocoding service, contact e-mail and the optional automatic geolocation.</p>
+            <img src="screenshots/config_01.png" alt="Settings" class="img-fluid border shadow-sm"/>
+        </div>
+    </div>
+    <div class="row mb-5">
+        <div class="col-12">
+            <h4 style="color:#1F3A5F;">3. Contacts on the map</h4>
+            <p>Contacts &rarr; Map icon. Markers are clustered; the banner tells you how many contacts have no location yet and lets managers locate them now.</p>
+            <img src="screenshots/usage_01.png" alt="Contacts on the map" class="img-fluid border shadow-sm"/>
+        </div>
+    </div>
+    <div class="row mb-5">
+        <div class="col-12">
+            <h4 style="color:#1F3A5F;">4. Search and popup</h4>
+            <p>The map follows your search. Click a marker to see its details and open the record.</p>
+            <img src="screenshots/usage_02.png" alt="Search and popup" class="img-fluid border shadow-sm"/>
+        </div>
+    </div>
+    <div class="row mb-5">
+        <div class="col-12">
+            <h4 style="color:#1F3A5F;">5. Geolocation tab</h4>
+            <p>Each contact gets a Geolocation tab with its coordinates, its status and a <b>Locate from address</b> button.</p>
+            <img src="screenshots/usage_03.png" alt="Geolocation tab" class="img-fluid border shadow-sm"/>
+        </div>
+    </div>
+    <div class="row mb-5">
+        <div class="col-12">
+            <h4 style="color:#1F3A5F;">6. On your phone</h4>
+            <p>The map is fully responsive and touch-friendly.</p>
+            <img src="screenshots/mobile_01.png" alt="On your phone" class="img-fluid border shadow-sm"/>
+        </div>
+    </div>
+</section>
+
+<section class="container mt-5">
+    <h2 style="color:#1F3A5F;">Installation</h2>
+    <ol>
+        <li>Download the module and copy the <code>innotexia_map_view</code> folder into your addons path (it depends only on the standard <b>Contacts</b> app).</li>
+        <li>Restart the Odoo server.</li>
+        <li>Go to <b>Apps</b> and click <b>Update Apps List</b>.</li>
+        <li>Search for <b>Map View</b> and click <b>Activate</b>.</li>
+    </ol>
+</section>
+
+<section class="container mt-5">
+    <h2 style="color:#1F3A5F;">Configuration</h2>
+    <p>Go to <b>Settings &rarr; Map View</b> (or <b>Contacts &rarr; Configuration &rarr; Map View</b>):</p>
+    <ul>
+        <li><b>Tile server</b> &mdash; the background map. OpenStreetMap is used by default; you can set any XYZ tile URL (your own server or a commercial provider) and its attribution.</li>
+        <li><b>Geocoding service</b> &mdash; Nominatim URL (public OpenStreetMap service by default, or your own instance) and a <b>contact e-mail</b>, sent in the User-Agent as the OpenStreetMap policy requires.</li>
+        <li><b>Locate new addresses automatically</b> &mdash; enables a scheduled action that locates new or changed contact addresses in small batches (50 per hour by default).</li>
+    </ul>
+    <p><b>Access rights</b>: <i>Map View / User</i> can see maps; <i>Map View / Manager</i> can change the settings and run geocoding. Administrators are managers by default.</p>
+</section>
+
+<section class="container mt-5">
+    <h2 style="color:#1F3A5F;">User guide</h2>
+    <h5>See your contacts on a map</h5>
+    <p>Open <b>Contacts</b> and click the <b>map marker icon</b> in the view switcher. Use the search bar and filters as usual: the map updates instantly. Two new filters help you: <i>Not on the map</i> and <i>Address not found</i>.</p>
+    <h5>Locate addresses</h5>
+    <p>Contacts already having coordinates show up immediately. For the others, click <b>Locate now</b> in the banner (10 addresses at once, the rest is queued) or <b>Locate from address</b> on a contact. You can also type the latitude and longitude yourself in the <b>Geolocation</b> tab.</p>
+    <h5>Add a map to any model (developers)</h5>
+    <p>Create a view of type <code>osm_map</code>, then add <code>osm_map</code> to the action's <code>view_mode</code>:</p>
+    <pre class="bg-light p-3 border">&lt;record id="sale_order_view_osm_map" model="ir.ui.view"&gt;
+    &lt;field name="model"&gt;sale.order&lt;/field&gt;
+    &lt;field name="arch" type="xml"&gt;
+        &lt;osm_map res_partner="partner_shipping_id" limit="2000"&gt;
+            &lt;field name="partner_id"/&gt;
+            &lt;field name="amount_total"/&gt;
+        &lt;/osm_map&gt;
+    &lt;/field&gt;
+&lt;/record&gt;</pre>
+    <p>Attributes: <code>latitude</code> + <code>longitude</code> (float fields) <b>or</b> <code>res_partner</code> (many2one to a contact), and optional <code>limit</code> (default 1000, max 5000). Each <code>&lt;field&gt;</code> is shown in the popup.</p>
+</section>
+
+<section class="container mt-5">
+    <h2 style="color:#1F3A5F;">FAQ</h2>
+    <h5>Is it really free? Do I need an API key?</h5>
+    <p>Yes, it is free and open source (LGPL-3). No API key is needed: it uses OpenStreetMap data.</p>
+    <h5>Does it send data to external services?</h5>
+    <p>Two kinds of calls, both visible in the Settings and replaceable by your own servers: (1) the <b>browser</b> loads map images from the tile server; (2) the <b>Odoo server</b> sends contact addresses (street, zip, city, state, country &mdash; never names, e-mails or phones) to the geocoding service, only when you click <i>Locate</i> or enable automatic geolocation. Nothing else is sent, and no data is sent to Innotexia.</p>
+    <h5>Can I geocode thousands of contacts?</h5>
+    <p>Yes, but slowly on purpose: the public Nominatim service allows at most 1 request per second and forbids heavy bulk use. Enable automatic geolocation (batches of 50 per hour by default) or point the module to your own Nominatim instance for large volumes.</p>
+    <h5>An address is not found. What can I do?</h5>
+    <p>Check the city, zip and country, then click <i>Locate from address</i> again &mdash; or type the coordinates manually in the Geolocation tab. Use the <i>Address not found</i> filter to list them.</p>
+    <h5>Does it conflict with other map modules?</h5>
+    <p>No. The view type is named <code>osm_map</code>, and the module reuses the standard <code>partner_latitude</code>/<code>partner_longitude</code> fields, so it coexists with <i>base_geolocalize</i> and other map modules.</p>
+    <h5>Can I uninstall it safely?</h5>
+    <p>Yes. Uninstalling removes the map view and the module's settings; contact coordinates (standard fields) are kept.</p>
+    <h5>Can you adapt it to my needs?</h5>
+    <p>Yes &mdash; colored markers, routes, maps on other apps&hellip; see the support section below.</p>
+</section>
+
+<section class="container mt-5">
+    <h2 style="color:#1F3A5F;">Roadmap</h2>
+    <ul>
+        <li>Marker color by field (stage, salesperson&hellip;)</li>
+        <li>Ready-made maps for CRM, Sales and Deliveries</li>
+        <li>Itineraries and heatmap</li>
+    </ul>
+</section>
+
+<section class="container mt-5">
+    <h2 style="color:#1F3A5F;">Compatibility</h2>
+    <p>Odoo <b>17.0</b> Community (also installs on other editions). Other versions: see the version selector of this page.</p>
+    <p class="small text-muted">Map data &copy; OpenStreetMap contributors. Built with Leaflet (BSD-2-Clause) and Leaflet.markercluster (MIT).</p>
+</section>
+
+<!-- SUPPORT_BLOCK:START -->
+<section class="container mt-5 mb-5">
+    <div class="row">
+        <div class="col-12 text-center">
+            <h2 class="mb-3" style="color:#1F3A5F;">Support by Innotexia</h2>
+            <p class="lead">Free, open-source (LGPL-3) and maintained. Questions, bugs or ideas? We answer.</p>
+        </div>
+    </div>
+    <div class="row mt-3">
+        <div class="col-md-4 mb-3">
+            <div class="card h-100 text-center p-3">
+                <h4>Website</h4>
+                <p><a href="https://innotexia.com/support" target="_blank" rel="noopener">https://innotexia.com/support</a></p>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="card h-100 text-center p-3">
+                <h4>E-mail</h4>
+                <p><a href="mailto:support@innotexia.com">support@innotexia.com</a></p>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="card h-100 text-center p-3">
+                <h4>Need customization?</h4>
+                <p><a href="mailto:support@innotexia.com?subject=Customization%20request">Contact us</a> for integration, custom features and training.</p>
+            </div>
+        </div>
+    </div>
+    <div class="row mt-4">
+        <div class="col-12">
+            <h3 class="text-center mb-3" style="color:#1F3A5F;">More free apps from Innotexia</h3>
+        </div>
+        <div class="col-md-4 mb-3"><div class="card h-100 p-3"><h5><a href="https://apps.odoo.com/apps/modules/17.0/innotexia_ai_fields" target="_blank" rel="noopener">AI Fields for Community</a></h5><p class="small mb-0">Generate text with OpenAI, Gemini, Anthropic or Ollama</p></div></div>
+        <div class="col-md-4 mb-3"><div class="card h-100 p-3"><h5><a href="https://apps.odoo.com/apps/modules/17.0/innotexia_approvals" target="_blank" rel="noopener">Approvals for Community</a></h5><p class="small mb-0">Multi-level approval requests with kanban and activities</p></div></div>
+        <div class="col-md-4 mb-3"><div class="card h-100 p-3"><h5><a href="https://apps.odoo.com/apps/modules/17.0/innotexia_appointment" target="_blank" rel="noopener">Appointments for Community</a></h5><p class="small mb-0">Public online booking pages linked to the calendar</p></div></div>
+        <div class="col-md-4 mb-3"><div class="card h-100 p-3"><h5><a href="https://apps.odoo.com/apps/modules/17.0/innotexia_sign" target="_blank" rel="noopener">E-Signature for Community</a></h5><p class="small mb-0">Send PDFs for signature with a SHA-256 audit trail</p></div></div>
+        <div class="col-md-4 mb-3"><div class="card h-100 p-3"><h5><a href="https://apps.odoo.com/apps/modules/17.0/innotexia_barcode_mobile" target="_blank" rel="noopener">Mobile Barcode for Community</a></h5><p class="small mb-0">Camera barcode scanning for receipts, picking and inventory</p></div></div>
+        <div class="col-md-4 mb-3"><div class="card h-100 p-3"><h5><a href="https://apps.odoo.com/apps/modules/17.0/innotexia_planning" target="_blank" rel="noopener">Planning for Community</a></h5><p class="small mb-0">Drag-and-drop weekly shift planning with conflict detection</p></div></div>
+        <div class="col-md-4 mb-3"><div class="card h-100 p-3"><h5><a href="https://apps.odoo.com/apps/modules/17.0/innotexia_knowledge" target="_blank" rel="noopener">Knowledge for Community</a></h5><p class="small mb-0">Tree of rich articles with sharing and full-text search</p></div></div>
+        <div class="col-md-4 mb-3"><div class="card h-100 p-3"><h5><a href="https://apps.odoo.com/apps/modules/17.0/innotexia_rental" target="_blank" rel="noopener">Rental for Community</a></h5><p class="small mb-0">Rental orders, pricing per hour/day/week, deposits and late fees</p></div></div>
+        <div class="col-md-4 mb-3"><div class="card h-100 p-3"><h5><a href="https://apps.odoo.com/apps/modules/17.0/innotexia_subscription" target="_blank" rel="noopener">Subscriptions for Community</a></h5><p class="small mb-0">Recurring invoicing with MRR, ARR and churn dashboard</p></div></div>
+        <div class="col-md-4 mb-3"><div class="card h-100 p-3"><h5><a href="https://apps.odoo.com/apps/modules/17.0/innotexia_esg_carbon" target="_blank" rel="noopener">Carbon Footprint for Community</a></h5><p class="small mb-0">Scope 1/2/3 CO2e from bills, expenses and energy</p></div></div>
+        <div class="col-md-4 mb-3"><div class="card h-100 p-3"><h5><a href="https://apps.odoo.com/apps/modules/17.0/innotexia_spreadsheet_dashboard" target="_blank" rel="noopener">Dashboards for Community</a></h5><p class="small mb-0">Widget dashboards from any model, with XLSX export</p></div></div>
+    </div>
+</section>
+<!-- SUPPORT_BLOCK:END -->

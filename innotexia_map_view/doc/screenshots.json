@@ -1,0 +1,156 @@
+{
+  "home": "/web",
+  "viewport": [
+    1440,
+    900
+  ],
+  "steps": [
+    {
+      "goto": "/web#action=base.open_module_tree"
+    },
+    {
+      "wait": ".o_searchview_input"
+    },
+    {
+      "fill": [
+        ".o_searchview_input",
+        "Map View"
+      ]
+    },
+    {
+      "key": "Enter"
+    },
+    {
+      "sleep": 2
+    },
+    {
+      "highlight": ".o_kanban_record button[name='button_immediate_install']"
+    },
+    {
+      "shot": "install_01"
+    },
+    {
+      "click": ".o_kanban_record button[name='button_immediate_install']"
+    },
+    {
+      "sleep": 30
+    },
+    {
+      "goto": "/web"
+    },
+    {
+      "wait": ".o_main_navbar",
+      "timeout": 120
+    },
+    {
+      "goto": "/web#action=base_setup.action_general_configuration"
+    },
+    {
+      "wait": ".settings_tab",
+      "timeout": 60
+    },
+    {
+      "click_text": [
+        ".settings_tab .tab",
+        "Map View"
+      ]
+    },
+    {
+      "wait": "div[name='inx_map_tile_url']"
+    },
+    {
+      "sleep": 1
+    },
+    {
+      "shot": "config_01"
+    },
+    {
+      "goto": "/web#action=contacts.action_contacts"
+    },
+    {
+      "click": ".o_switch_view.o_osm_map"
+    },
+    {
+      "wait": ".o_inx_map_marker, .marker-cluster",
+      "timeout": 60
+    },
+    {
+      "sleep": 5
+    },
+    {
+      "shot": "usage_01"
+    },
+    {
+      "fill": [
+        ".o_searchview_input",
+        "Bellecour"
+      ]
+    },
+    {
+      "key": "Enter"
+    },
+    {
+      "wait": ".o_inx_map_marker[title='Bellecour Bakery']",
+      "timeout": 30
+    },
+    {
+      "sleep": 4
+    },
+    {
+      "click": ".o_inx_map_marker[title='Bellecour Bakery']"
+    },
+    {
+      "wait": ".o_inx_map_open"
+    },
+    {
+      "sleep": 1
+    },
+    {
+      "shot": "usage_02"
+    },
+    {
+      "click": ".o_inx_map_open"
+    },
+    {
+      "wait": ".o_form_view .o_notebook"
+    },
+    {
+      "click_text": [
+        ".o_notebook .nav-link",
+        "Geolocation"
+      ]
+    },
+    {
+      "wait": "div[name='inx_geo_state']"
+    },
+    {
+      "sleep": 1
+    },
+    {
+      "shot": "usage_03"
+    },
+    {
+      "goto": "/web#action=contacts.action_contacts"
+    },
+    {
+      "click": ".o_switch_view.o_osm_map"
+    },
+    {
+      "wait": ".o_inx_map_marker, .marker-cluster",
+      "timeout": 60
+    },
+    {
+      "viewport": [
+        390,
+        844,
+        true
+      ]
+    },
+    {
+      "sleep": 6
+    },
+    {
+      "shot": "mobile_01"
+    }
+  ]
+}
