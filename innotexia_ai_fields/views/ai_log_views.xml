@@ -6,7 +6,7 @@
         <field name="arch" type="xml">
             <list create="0" edit="0" decoration-danger="state == 'error'">
                 <field name="create_date" string="Date"/>
-                <field name="user_id" widget="many2one_avatar_user"/>
+                <field name="user_id"/>
                 <field name="template_id"/>
                 <field name="res_name"/>
                 <field name="provider_id" optional="show"/>
