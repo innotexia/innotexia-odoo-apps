@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-inherit="web.Field" t-inherit-mode="extension">
+        <xpath expr="//t[@t-component='this.field.component']" position="after">
+            <button t-if="this.inxAiTemplates.length" type="button"
+                    class="btn btn-sm btn-light o_inx_ai_button"
+                    t-att-title="this.inxAiTitle" t-att-aria-label="this.inxAiTitle"
+                    t-on-click.prevent.stop="this.onInxAiClick"><i class="oi" data-icon="wand_stars" role="img"/></button>
+        </xpath>
+    </t>
+</templates>

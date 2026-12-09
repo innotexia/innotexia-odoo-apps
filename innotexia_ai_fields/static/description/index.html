@@ -1,0 +1,195 @@
+<!-- App Store page: HTML + Bootstrap classes only. No JavaScript. Relative image paths. -->
+<section class="container mt-4">
+    <div class="row">
+        <div class="col-12 text-center">
+            <img src="banner.png" alt="AI Fields for Community" class="img-fluid mb-4"/>
+            <h1 style="color:#1F3A5F;">AI Fields for Community</h1>
+            <p class="lead">Add a <b>Generate with AI</b> button to any text or HTML field: product descriptions, customer profiles, e-mail drafts, notes&hellip; with OpenAI, Google Gemini, Anthropic or your own Ollama server.</p>
+            <p><span class="badge bg-success">Free</span> <span class="badge bg-primary">LGPL-3</span> <span class="badge bg-secondary">Odoo 20.0</span> <span class="badge bg-info">Bring your own API key</span></p>
+        </div>
+    </div>
+</section>
+
+<section class="container mt-5">
+    <h2 class="text-center mb-4" style="color:#1F3A5F;">Key features</h2>
+    <div class="row">
+        <div class="col-md-4 mb-3"><div class="card h-100 p-3 border-0 shadow-sm"><h4 style="color:#1F3A5F;"><span style="color:#00897b;">&#10022;</span> Any field, any app</h4><p class="mb-0">Choose a model and a Char, Text or HTML field: a magic-wand button appears next to it in the form. Works with Contacts, Sales, Products, HR, your custom models&hellip;</p></div></div>
+        <div class="col-md-4 mb-3"><div class="card h-100 p-3 border-0 shadow-sm"><h4 style="color:#1F3A5F;"><span style="color:#00897b;">&#9881;</span> 4 providers + compatible APIs</h4><p class="mb-0">OpenAI, Google Gemini, Anthropic (Claude), Ollama (100% local) and any OpenAI-compatible endpoint. No SDK to install, only your API key.</p></div></div>
+        <div class="col-md-4 mb-3"><div class="card h-100 p-3 border-0 shadow-sm"><h4 style="color:#1F3A5F;"><span style="color:#00897b;">&#123;&#125;</span> Smart prompt templates</h4><p class="mb-0">Insert record values with <code>{{{{name}}}}</code>, <code>{{{{partner_id.city}}}}</code>, <code>{{{{user.name}}}}</code>&hellip; Validated when saved, read with the user's access rights.</p></div></div>
+        <div class="col-md-4 mb-3"><div class="card h-100 p-3 border-0 shadow-sm"><h4 style="color:#1F3A5F;"><span style="color:#00897b;">&#9998;</span> Review before saving</h4><p class="mb-0">Generate, add instructions (&ldquo;shorter, more formal&rdquo;), regenerate, then Replace or Append. Nothing is saved without the user.</p></div></div>
+        <div class="col-md-4 mb-3"><div class="card h-100 p-3 border-0 shadow-sm"><h4 style="color:#1F3A5F;"><span style="color:#00897b;">&#128274;</span> Secure by design</h4><p class="mb-0">API keys are visible to AI managers only, per-template groups, multi-company, HTML output sanitized, daily quota per user.</p></div></div>
+        <div class="col-md-4 mb-3"><div class="card h-100 p-3 border-0 shadow-sm"><h4 style="color:#1F3A5F;"><span style="color:#00897b;">&#128202;</span> Full audit log</h4><p class="mb-0">Who generated what, on which record, with which model, tokens and duration. Usage graphs, automatic retention, optional content-free logging.</p></div></div>
+    </div>
+</section>
+
+<section class="container mt-5">
+    <h2 class="text-center mb-4" style="color:#1F3A5F;">Screenshots</h2>
+    <div class="row mb-5">
+        <div class="col-12">
+            <h4 style="color:#1F3A5F;">1. Install from Apps</h4>
+            <p>Search <b>AI Fields</b> in the Apps menu and click <b>Activate</b>.</p>
+            <img src="screenshots/install_01.png" alt="Install from Apps" class="img-fluid border shadow-sm"/>
+        </div>
+    </div>
+    <div class="row mb-5">
+        <div class="col-12">
+            <h4 style="color:#1F3A5F;">2. Connect a provider</h4>
+            <p>AI Fields &rarr; Configuration &rarr; Providers: choose OpenAI, Gemini, Anthropic, Ollama or an OpenAI-compatible API, paste your key, set the model and click <b>Test connection</b>.</p>
+            <img src="screenshots/config_01.png" alt="Connect a provider" class="img-fluid border shadow-sm"/>
+        </div>
+    </div>
+    <div class="row mb-5">
+        <div class="col-12">
+            <h4 style="color:#1F3A5F;">3. Create a prompt template</h4>
+            <p>Pick the model and the field to fill, write the request with placeholders, restrict it to some groups if needed.</p>
+            <img src="screenshots/config_02.png" alt="Create a prompt template" class="img-fluid border shadow-sm"/>
+        </div>
+    </div>
+    <div class="row mb-5">
+        <div class="col-12">
+            <h4 style="color:#1F3A5F;">4. Settings</h4>
+            <p>Daily limit per user, log retention and privacy option.</p>
+            <img src="screenshots/config_03.png" alt="Settings" class="img-fluid border shadow-sm"/>
+        </div>
+    </div>
+    <div class="row mb-5">
+        <div class="col-12">
+            <h4 style="color:#1F3A5F;">5. The button appears on the field</h4>
+            <p>Open a record: the magic-wand button is shown next to each field that has a template.</p>
+            <img src="screenshots/usage_01.png" alt="The button appears on the field" class="img-fluid border shadow-sm"/>
+        </div>
+    </div>
+    <div class="row mb-5">
+        <div class="col-12">
+            <h4 style="color:#1F3A5F;">6. Generate, refine, insert</h4>
+            <p>Add optional instructions, generate, regenerate if needed, then Replace or Append.</p>
+            <img src="screenshots/usage_02.png" alt="Generate, refine, insert" class="img-fluid border shadow-sm"/>
+        </div>
+    </div>
+    <div class="row mb-5">
+        <div class="col-12">
+            <h4 style="color:#1F3A5F;">7. Review, then save</h4>
+            <p>The text is inserted in the field; the user reviews it and saves the record.</p>
+            <img src="screenshots/usage_03.png" alt="Review, then save" class="img-fluid border shadow-sm"/>
+        </div>
+    </div>
+    <div class="row mb-5">
+        <div class="col-12">
+            <h4 style="color:#1F3A5F;">8. Audit log</h4>
+            <p>Every generation is logged with user, document, provider, tokens and status (list, graph and pivot views).</p>
+            <img src="screenshots/usage_04.png" alt="Audit log" class="img-fluid border shadow-sm"/>
+        </div>
+    </div>
+    <div class="row mb-5">
+        <div class="col-12">
+            <h4 style="color:#1F3A5F;">9. On mobile too</h4>
+            <p>The generation dialog is fully responsive.</p>
+            <img src="screenshots/mobile_01.png" alt="On mobile too" class="img-fluid border shadow-sm"/>
+        </div>
+    </div>
+</section>
+
+<section class="container mt-5">
+    <h2 style="color:#1F3A5F;">Installation</h2>
+    <ol>
+        <li>Copy the <code>innotexia_ai_fields</code> folder into your addons path (it only depends on standard <code>web</code> and <code>base_setup</code>; Python library <code>requests</code>, shipped with Odoo).</li>
+        <li>Restart Odoo, go to <b>Apps</b>, click <b>Update Apps List</b>.</li>
+        <li>Search for <b>AI Fields</b> and click <b>Activate</b>.</li>
+    </ol>
+</section>
+
+<section class="container mt-5">
+    <h2 style="color:#1F3A5F;">Configuration</h2>
+    <ol>
+        <li><b>Access rights</b> &mdash; in <i>Settings &rarr; Users</i>, give <i>AI Fields / User</i> to the people who may generate texts, and <i>AI Fields / Manager</i> to those who configure it (administrators are managers by default).</li>
+        <li><b>Provider</b> &mdash; <i>AI Fields &rarr; Configuration &rarr; Providers</i>: create a provider, paste your API key, type the model name shown in your provider's console, click <b>Test connection</b>, and tick <b>Default provider</b>. For Ollama, set the base URL of your server (<code>http://your-server:11434/v1</code>); no key needed.</li>
+        <li><b>Templates</b> &mdash; <i>AI Fields &rarr; Configuration &rarr; Prompt Templates</i>: choose the model and the field, write the request. Format (plain text or HTML) and language rules are added automatically.</li>
+        <li><b>Settings</b> &mdash; daily limit per user, log retention (90 days by default), option to store only metadata in logs.</li>
+    </ol>
+    <p>Users must reload the page to see new templates.</p>
+</section>
+
+<section class="container mt-5">
+    <h2 style="color:#1F3A5F;">User guide</h2>
+    <p>Open a record, click the magic-wand button next to the field, choose a template if several exist, optionally add instructions, click <b>Generate</b>. Read the proposal, <b>Regenerate</b> if needed, then <b>Replace</b> the field content or <b>Append</b> to it, and save the record. Your generations are listed in <i>AI Fields &rarr; Generations</i>.</p>
+</section>
+
+<section class="container mt-5">
+    <h2 style="color:#1F3A5F;">FAQ</h2>
+    <h5>Is it free? Do I need to pay an AI provider?</h5>
+    <p>The module is free (LGPL-3). Generation costs are billed by the provider you choose, with your own key. Ollama runs on your own server at no cost per call. A <b>Demo</b> provider lets you try the module without any key.</p>
+    <h5>What data is sent, and to whom?</h5>
+    <p>Only when a user clicks <i>Generate</i>: the template's request, with the values of the placeholders it contains, is sent by the Odoo server to the provider of the template. Nothing else, no background calls, nothing sent to Innotexia. Use Ollama to keep everything on your infrastructure.</p>
+    <h5>Can users see the API keys?</h5>
+    <p>No. Keys are readable by AI managers only; users only see the provider's name.</p>
+    <h5>Which models can I use?</h5>
+    <p>Any chat model offered by your provider: type its name in the provider form. If a model only accepts its default temperature, the module retries automatically without it.</p>
+    <h5>How do I limit costs?</h5>
+    <p>Set a daily limit per user in the settings, restrict templates to some groups, and lower <i>Max answer tokens</i> on the provider. The log shows token usage per user and per template.</p>
+    <h5>Does it respect access rights and multi-company?</h5>
+    <p>Yes. Placeholder values are read with the rights of the user who generates; templates and providers can be limited to a company.</p>
+    <h5>Can I uninstall it safely?</h5>
+    <p>Yes. Texts already inserted in your records stay; providers, templates and logs are removed.</p>
+</section>
+
+<section class="container mt-5">
+    <h2 style="color:#1F3A5F;">Roadmap</h2>
+    <ul>
+        <li>Translation and summary actions on any field</li>
+        <li>Generation in batch from list views</li>
+        <li>Streaming answers</li>
+    </ul>
+</section>
+
+<section class="container mt-5">
+    <h2 style="color:#1F3A5F;">Compatibility</h2>
+    <p>Odoo <b>20.0</b> Community (also installs on other editions). Other versions: see the version selector of this page.</p>
+    <p class="small text-muted">OpenAI, Gemini, Anthropic, Claude and Ollama are trademarks of their respective owners; this module is not affiliated with them.</p>
+</section>
+
+<!-- SUPPORT_BLOCK:START -->
+<section class="container mt-5 mb-5">
+    <div class="row">
+        <div class="col-12 text-center">
+            <h2 class="mb-3" style="color:#1F3A5F;">Support by Innotexia</h2>
+            <p class="lead">Free, open-source (LGPL-3) and maintained. Questions, bugs or ideas? We answer.</p>
+        </div>
+    </div>
+    <div class="row mt-3">
+        <div class="col-md-4 mb-3">
+            <div class="card h-100 text-center p-3">
+                <h4>Website</h4>
+                <p><a href="https://innotexia.com/support" target="_blank" rel="noopener">https://innotexia.com/support</a></p>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="card h-100 text-center p-3">
+                <h4>E-mail</h4>
+                <p><a href="mailto:support@innotexia.com">support@innotexia.com</a></p>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="card h-100 text-center p-3">
+                <h4>Need customization?</h4>
+                <p><a href="mailto:support@innotexia.com?subject=Customization%20request">Contact us</a> for integration, custom features and training.</p>
+            </div>
+        </div>
+    </div>
+    <div class="row mt-4">
+        <div class="col-12">
+            <h3 class="text-center mb-3" style="color:#1F3A5F;">More free apps from Innotexia</h3>
+        </div>
+        <div class="col-md-4 mb-3"><div class="card h-100 p-3"><h5><a href="https://apps.odoo.com/apps/modules/20.0/innotexia_map_view" target="_blank" rel="noopener">Map View for Community</a></h5><p class="small mb-0">Leaflet &amp; OpenStreetMap view for any model with an address</p></div></div>
+        <div class="col-md-4 mb-3"><div class="card h-100 p-3"><h5><a href="https://apps.odoo.com/apps/modules/20.0/innotexia_approvals" target="_blank" rel="noopener">Approvals for Community</a></h5><p class="small mb-0">Multi-level approval requests with kanban and activities</p></div></div>
+        <div class="col-md-4 mb-3"><div class="card h-100 p-3"><h5><a href="https://apps.odoo.com/apps/modules/20.0/innotexia_appointment" target="_blank" rel="noopener">Appointments for Community</a></h5><p class="small mb-0">Public online booking pages linked to the calendar</p></div></div>
+        <div class="col-md-4 mb-3"><div class="card h-100 p-3"><h5><a href="https://apps.odoo.com/apps/modules/20.0/innotexia_sign" target="_blank" rel="noopener">E-Signature for Community</a></h5><p class="small mb-0">Send PDFs for signature with a SHA-256 audit trail</p></div></div>
+        <div class="col-md-4 mb-3"><div class="card h-100 p-3"><h5><a href="https://apps.odoo.com/apps/modules/20.0/innotexia_barcode_mobile" target="_blank" rel="noopener">Mobile Barcode for Community</a></h5><p class="small mb-0">Camera barcode scanning for receipts, picking and inventory</p></div></div>
+        <div class="col-md-4 mb-3"><div class="card h-100 p-3"><h5><a href="https://apps.odoo.com/apps/modules/20.0/innotexia_planning" target="_blank" rel="noopener">Planning for Community</a></h5><p class="small mb-0">Drag-and-drop weekly shift planning with conflict detection</p></div></div>
+        <div class="col-md-4 mb-3"><div class="card h-100 p-3"><h5><a href="https://apps.odoo.com/apps/modules/20.0/innotexia_knowledge" target="_blank" rel="noopener">Knowledge for Community</a></h5><p class="small mb-0">Tree of rich articles with sharing and full-text search</p></div></div>
+        <div class="col-md-4 mb-3"><div class="card h-100 p-3"><h5><a href="https://apps.odoo.com/apps/modules/20.0/innotexia_rental" target="_blank" rel="noopener">Rental for Community</a></h5><p class="small mb-0">Rental orders, pricing per hour/day/week, deposits and late fees</p></div></div>
+        <div class="col-md-4 mb-3"><div class="card h-100 p-3"><h5><a href="https://apps.odoo.com/apps/modules/20.0/innotexia_subscription" target="_blank" rel="noopener">Subscriptions for Community</a></h5><p class="small mb-0">Recurring invoicing with MRR, ARR and churn dashboard</p></div></div>
+        <div class="col-md-4 mb-3"><div class="card h-100 p-3"><h5><a href="https://apps.odoo.com/apps/modules/20.0/innotexia_esg_carbon" target="_blank" rel="noopener">Carbon Footprint for Community</a></h5><p class="small mb-0">Scope 1/2/3 CO2e from bills, expenses and energy</p></div></div>
+        <div class="col-md-4 mb-3"><div class="card h-100 p-3"><h5><a href="https://apps.odoo.com/apps/modules/20.0/innotexia_spreadsheet_dashboard" target="_blank" rel="noopener">Dashboards for Community</a></h5><p class="small mb-0">Widget dashboards from any model, with XLSX export</p></div></div>
+    </div>
+</section>
+<!-- SUPPORT_BLOCK:END -->

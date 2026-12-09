@@ -1,0 +1,9 @@
+id,name,model_id,group_id/id,operation,domain
+access_ai_provider_manager,AI providers: managers,innotexia.ai.provider,group_ai_manager,crud,
+access_ai_template_user,AI templates: users read,innotexia.ai.template,group_ai_user,r,
+access_ai_template_manager,AI templates: managers,innotexia.ai.template,group_ai_manager,crud,
+access_ai_log_user,AI logs: users read their own logs,innotexia.ai.log,group_ai_user,r,"[('user_id', '=', user.id)]"
+access_ai_log_manager,AI logs: managers read and delete all logs,innotexia.ai.log,group_ai_manager,rd,
+restrict_ai_provider_company,AI providers: multi-company,innotexia.ai.provider,,crud,"['|', ('company_id', '=', False), ('company_id', 'in', company_ids)]"
+restrict_ai_template_company,AI templates: multi-company,innotexia.ai.template,,crud,"['|', ('company_id', '=', False), ('company_id', 'in', company_ids)]"
+restrict_ai_log_company,AI logs: multi-company,innotexia.ai.log,,crud,"['|', ('company_id', '=', False), ('company_id', 'in', company_ids)]"
