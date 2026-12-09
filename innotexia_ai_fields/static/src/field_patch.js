@@ -1,6 +1,5 @@
 import { _t } from "@web/core/l10n/translation";
 import { patch } from "@web/core/utils/patch";
-import { useService } from "@web/core/utils/hooks";
 import { Field } from "@web/views/fields/field";
 import { AiGenerateDialog } from "./ai_generate_dialog";
 
@@ -9,13 +8,15 @@ const AI_TYPES = ["char", "text", "html"];
 patch(Field.prototype, {
     setup() {
         super.setup(...arguments);
-        this.inxAi = useService("innotexia_ai_fields");
-        this.inxDialog = useService("dialog");
+        // Optional: test environments may start only a subset of services.
+        const services = this.env.services || {};
+        this.inxAi = services.innotexia_ai_fields || null;
+        this.inxDialog = services.dialog || null;
     },
 
     get inxAiTemplates() {
         const { record, name, fieldInfo } = this.props;
-        if (!fieldInfo || fieldInfo.viewType !== "form" || !record?.resModel) {
+        if (!this.inxAi || !this.inxDialog || !fieldInfo || fieldInfo.viewType !== "form" || !record?.resModel) {
             return [];
         }
         const type = record.fields[name]?.type;
