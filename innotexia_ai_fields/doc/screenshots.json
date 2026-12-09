@@ -1,0 +1,244 @@
+{
+  "home": "/web",
+  "viewport": [
+    1440,
+    900
+  ],
+  "steps": [
+    {
+      "goto": "/web#action=base.open_module_tree"
+    },
+    {
+      "wait": ".o_searchview_input"
+    },
+    {
+      "fill": [
+        ".o_searchview_input",
+        "AI Fields"
+      ]
+    },
+    {
+      "key": "Enter"
+    },
+    {
+      "sleep": 2
+    },
+    {
+      "highlight": ".o_kanban_record button[name='button_immediate_install']"
+    },
+    {
+      "shot": "install_01"
+    },
+    {
+      "click": ".o_kanban_record button[name='button_immediate_install']"
+    },
+    {
+      "sleep": 30
+    },
+    {
+      "goto": "/web"
+    },
+    {
+      "wait": ".o_main_navbar",
+      "timeout": 120
+    },
+    {
+      "goto": "/web#action=innotexia_ai_fields.action_ai_provider"
+    },
+    {
+      "wait": ".o_data_row"
+    },
+    {
+      "click_text": [
+        ".o_data_row td",
+        "Ollama on my server"
+      ]
+    },
+    {
+      "wait": ".o_form_view div[name='provider_type']"
+    },
+    {
+      "sleep": 1
+    },
+    {
+      "shot": "config_01"
+    },
+    {
+      "goto": "/web#action=innotexia_ai_fields.action_ai_template"
+    },
+    {
+      "wait": ".o_data_row"
+    },
+    {
+      "click_text": [
+        ".o_data_row td",
+        "Company profile"
+      ]
+    },
+    {
+      "wait": ".o_form_view div[name='prompt']"
+    },
+    {
+      "sleep": 1
+    },
+    {
+      "shot": "config_02"
+    },
+    {
+      "goto": "/web#action=base_setup.action_general_configuration"
+    },
+    {
+      "wait": ".settings_tab",
+      "timeout": 60
+    },
+    {
+      "click_text": [
+        ".settings_tab .tab",
+        "AI Fields"
+      ]
+    },
+    {
+      "wait": "div[name='inx_ai_daily_quota']"
+    },
+    {
+      "sleep": 1
+    },
+    {
+      "shot": "config_03"
+    },
+    {
+      "goto": "/web#action=base.action_partner_form"
+    },
+    {
+      "wait": ".o_kanban_record, .o_data_row"
+    },
+    {
+      "click_text": [
+        ".o_kanban_record, .o_data_row td",
+        "Azure Interior"
+      ]
+    },
+    {
+      "wait": ".o_form_view .o_notebook"
+    },
+    {
+      "click_text": [
+        ".o_notebook .nav-link",
+        "Internal Notes"
+      ]
+    },
+    {
+      "wait": ".o_field_widget[name='comment'] .o_inx_ai_button",
+      "timeout": 20
+    },
+    {
+      "highlight": ".o_field_widget[name='comment'] .o_inx_ai_button"
+    },
+    {
+      "sleep": 1
+    },
+    {
+      "shot": "usage_01"
+    },
+    {
+      "click": ".o_field_widget[name='comment'] .o_inx_ai_button"
+    },
+    {
+      "wait": ".o_inx_ai_dialog .o_inx_ai_generate"
+    },
+    {
+      "fill": [
+        ".o_inx_ai_extra",
+        "Friendly tone, mention our free onboarding"
+      ]
+    },
+    {
+      "click": ".o_inx_ai_generate"
+    },
+    {
+      "wait": ".o_inx_ai_result",
+      "timeout": 30
+    },
+    {
+      "sleep": 1
+    },
+    {
+      "shot": "usage_02"
+    },
+    {
+      "click": ".o_inx_ai_replace"
+    },
+    {
+      "sleep": 2
+    },
+    {
+      "shot": "usage_03"
+    },
+    {
+      "goto": "/web#action=innotexia_ai_fields.action_ai_log"
+    },
+    {
+      "wait": ".o_data_row"
+    },
+    {
+      "sleep": 1
+    },
+    {
+      "sleep": 6
+    },
+    {
+      "shot": "usage_04"
+    },
+    {
+      "viewport": [
+        390,
+        844,
+        true
+      ]
+    },
+    {
+      "goto": "/web#action=base.action_partner_form"
+    },
+    {
+      "wait": ".o_kanban_record, .o_data_row"
+    },
+    {
+      "click_text": [
+        ".o_kanban_record, .o_data_row td",
+        "Azure Interior"
+      ]
+    },
+    {
+      "wait": ".o_form_view .o_notebook"
+    },
+    {
+      "click_text": [
+        ".o_notebook .nav-link",
+        "Internal Notes"
+      ]
+    },
+    {
+      "wait": ".o_field_widget[name='comment'] .o_inx_ai_button",
+      "timeout": 20
+    },
+    {
+      "click": ".o_field_widget[name='comment'] .o_inx_ai_button"
+    },
+    {
+      "wait": ".o_inx_ai_dialog .o_inx_ai_generate"
+    },
+    {
+      "click": ".o_inx_ai_generate"
+    },
+    {
+      "wait": ".o_inx_ai_result",
+      "timeout": 30
+    },
+    {
+      "sleep": 1
+    },
+    {
+      "shot": "mobile_01"
+    }
+  ]
+}

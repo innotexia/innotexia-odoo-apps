@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="innotexia_ai_fields.AiGenerateDialog">
+        <Dialog title.translate="Generate with AI" size="'lg'" contentClass="'o_inx_ai_dialog'">
+            <div class="mb-3" t-if="props.templates.length > 1">
+                <label class="form-label fw-bold" for="inx_ai_template">Template</label>
+                <select id="inx_ai_template" class="form-select o_inx_ai_template_select"
+                        t-model="state.templateId">
+                    <t t-foreach="props.templates" t-as="tmpl" t-key="tmpl.id">
+                        <option t-att-value="tmpl.id" t-esc="tmpl.name"/>
+                    </t>
+                </select>
+            </div>
+            <div t-else="" class="mb-3">
+                <span class="fw-bold">Template:</span> <span t-esc="template.name"/>
+            </div>
+            <div class="mb-3">
+                <label class="form-label fw-bold" for="inx_ai_extra">Additional instructions <span class="text-muted fw-normal">(optional)</span></label>
+                <textarea id="inx_ai_extra" class="form-control o_inx_ai_extra" rows="2"
+                          placeholder="e.g. shorter, more formal, mention our free delivery"
+                          t-model="state.extra"/>
+            </div>
+            <div class="small text-muted mb-3">
+                <i class="fa fa-shield me-1"/>Data from this record will be sent to <strong t-esc="template.provider_label"/>.
+            </div>
+            <div t-if="state.error" class="alert alert-danger o_inx_ai_error" role="alert" t-esc="state.error"/>
+            <div t-if="state.value" class="o_inx_ai_result border rounded p-3 bg-light">
+                <t t-if="isHtml"><t t-out="preview"/></t>
+                <div t-else="" class="text-break" style="white-space: pre-wrap;" t-esc="preview"/>
+            </div>
+            <t t-set-slot="footer">
+                <button class="btn btn-primary o_inx_ai_generate" t-att-disabled="state.loading" t-on-click="generate">
+                    <span t-if="state.loading" class="spinner-border spinner-border-sm me-1" role="status"/>
+                    <t t-if="state.value">Regenerate</t><t t-else="">Generate</t>
+                </button>
+                <button t-if="state.value" class="btn btn-secondary o_inx_ai_replace" t-on-click="() => this.apply('replace')">
+                    Replace
+                </button>
+                <button t-if="state.value and hasCurrentValue and props.fieldType !== 'char'"
+                        class="btn btn-secondary o_inx_ai_append" t-on-click="() => this.apply('append')">
+                    Append
+                </button>
+                <button class="btn btn-link" t-on-click="props.close">Cancel</button>
+            </t>
+        </Dialog>
+    </t>
+</templates>
