@@ -1,0 +1,960 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* innotexia_ai_fields
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-09 05:41+0000\n"
+"PO-Revision-Date: 2026-12-09 05:41+0000\n"
+"Last-Translator: Innotexia\n"
+"Language-Team: \n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: innotexia_ai_fields
+#. odoo-python
+#: code:addons/innotexia_ai_fields/models/ai_template.py:0
+msgid "'%(field)s' is not a relation in {{%(path)s}}."
+msgstr "'%(field)s' n'est pas une relation dans {{%(path)s}}."
+
+#. module: innotexia_ai_fields
+#. odoo-javascript
+#: code:addons/innotexia_ai_fields/static/src/ai_generate_dialog.xml:0
+msgid "(optional)"
+msgstr "(facultatif)"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,help:innotexia_ai_fields.field_innotexia_ai_provider__temperature
+msgid "0 = focused, 1 = creative."
+msgstr "0 = précis, 1 = créatif."
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,help:innotexia_ai_fields.field_res_config_settings__inx_ai_log_retention_days
+msgid "0 = keep forever."
+msgstr "0 = conserver indéfiniment."
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,help:innotexia_ai_fields.field_res_config_settings__inx_ai_daily_quota
+msgid "0 = unlimited."
+msgstr "0 = illimité."
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_template_view_form
+msgid ""
+"<strong>Placeholders</strong> — <code>{{name}}</code>, <code>{{partner_id.city}}</code>\n"
+"                                (follow relations with a dot), <code>{{user.name}}</code>, <code>{{company.name}}</code>,\n"
+"                                <code>{{today}}</code>. Values are read with the rights of the user who clicks\n"
+"                                <i>Generate</i>. Format and language rules are added automatically."
+msgstr "<strong>Variables</strong> — <code>{{name}}</code>, <code>{{partner_id.city}}</code> (suivez les relations avec un point), <code>{{user.name}}</code>, <code>{{company.name}}</code>, <code>{{today}}</code>. Les valeurs sont lues avec les droits de l'utilisateur qui clique sur <i>Générer</i>. Les règles de format et de langue sont ajoutées automatiquement."
+
+#. module: innotexia_ai_fields
+#: model:ir.module.category,name:innotexia_ai_fields.module_category_ai_fields
+#: model:ir.ui.menu,name:innotexia_ai_fields.menu_ai_root
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.res_config_settings_view_form
+msgid "AI Fields"
+msgstr "AI Fields"
+
+#. module: innotexia_ai_fields
+#: model:ir.actions.server,name:innotexia_ai_fields.ir_cron_ai_log_purge_ir_actions_server
+msgid "AI Fields: purge old logs"
+msgstr "AI Fields : purger les anciens journaux"
+
+#. module: innotexia_ai_fields
+#: model:ir.model,name:innotexia_ai_fields.model_innotexia_ai_log
+msgid "AI Generation Log"
+msgstr "Journal des générations IA"
+
+#. module: innotexia_ai_fields
+#: model:ir.actions.act_window,name:innotexia_ai_fields.action_ai_log
+msgid "AI Generations"
+msgstr "Générations IA"
+
+#. module: innotexia_ai_fields
+#: model:ir.model,name:innotexia_ai_fields.model_innotexia_ai_template
+msgid "AI Prompt Template"
+msgstr "Modèle de prompt IA"
+
+#. module: innotexia_ai_fields
+#: model:ir.model,name:innotexia_ai_fields.model_innotexia_ai_provider
+msgid "AI Provider"
+msgstr "Fournisseur IA"
+
+#. module: innotexia_ai_fields
+#: model:ir.actions.act_window,name:innotexia_ai_fields.action_ai_provider
+msgid "AI Providers"
+msgstr "Fournisseurs IA"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_log__model_used
+msgid "AI model"
+msgstr "Modèle d'IA"
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.res_config_settings_view_form
+msgid "AI providers"
+msgstr "Fournisseurs IA"
+
+#. module: innotexia_ai_fields
+#. odoo-javascript
+#: code:addons/innotexia_ai_fields/static/src/ai_generate_dialog.js:0
+msgid "AI text inserted. Review it, then save."
+msgstr "Texte IA inséré. Relisez-le, puis enregistrez."
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_log_view_graph
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_log_view_pivot
+msgid "AI usage"
+msgstr "Utilisation de l'IA"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_provider__api_key
+msgid "API key"
+msgstr "Clé API"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_provider__active
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_template__active
+msgid "Active"
+msgstr "Actif"
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.actions.act_window,help:innotexia_ai_fields.action_ai_provider
+msgid ""
+"Add OpenAI, Google Gemini, Anthropic or a local Ollama server with your own API key.\n"
+"               Use the Demo provider to try the module without a key."
+msgstr "Ajoutez OpenAI, Google Gemini, Anthropic ou un serveur Ollama local avec votre propre clé API. Utilisez le fournisseur Démo pour essayer le module sans clé."
+
+#. module: innotexia_ai_fields
+#. odoo-javascript
+#: code:addons/innotexia_ai_fields/static/src/ai_generate_dialog.xml:0
+msgid "Additional instructions"
+msgstr "Instructions supplémentaires"
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_template_view_form
+msgid "All AI users"
+msgstr "Tous les utilisateurs IA"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_template__group_ids
+msgid "Allowed groups"
+msgstr "Groupes autorisés"
+
+#. module: innotexia_ai_fields
+#. odoo-python
+#: code:addons/innotexia_ai_fields/models/ai_provider.py:0
+msgid "An OpenAI-compatible provider needs a base URL."
+msgstr "Un fournisseur compatible OpenAI nécessite une URL de base."
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_log__response
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_log_view_form
+msgid "Answer"
+msgstr "Réponse"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_template__answer_in_user_language
+msgid "Answer in the user's language"
+msgstr "Répondre dans la langue de l'utilisateur"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields.selection,name:innotexia_ai_fields.selection__innotexia_ai_provider__provider_type__anthropic
+msgid "Anthropic (Claude)"
+msgstr "Anthropic (Claude)"
+
+#. module: innotexia_ai_fields
+#. odoo-javascript
+#: code:addons/innotexia_ai_fields/static/src/ai_generate_dialog.xml:0
+msgid "Append"
+msgstr "Ajouter à la suite"
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_provider_view_form
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_template_view_form
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_template_view_search
+msgid "Archived"
+msgstr "Archivé"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_provider__base_url
+msgid "Base URL"
+msgstr "URL de base"
+
+#. module: innotexia_ai_fields
+#: model:res.groups,comment:innotexia_ai_fields.group_ai_user
+msgid "Can generate texts with the AI templates and see their own logs."
+msgstr "Peut générer des textes avec les modèles IA et voir ses propres journaux."
+
+#. module: innotexia_ai_fields
+#. odoo-javascript
+#: code:addons/innotexia_ai_fields/static/src/ai_generate_dialog.xml:0
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.actions.act_window,help:innotexia_ai_fields.action_ai_template
+msgid ""
+"Choose a model and a text field: a magic-wand button will appear next to that field\n"
+"               to generate its content with AI."
+msgstr "Choisissez un modèle et un champ texte : un bouton baguette magique apparaîtra à côté de ce champ pour générer son contenu avec l'IA."
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_log__company_id
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_provider__company_id
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_template__company_id
+msgid "Company"
+msgstr "Société"
+
+#. module: innotexia_ai_fields
+#: model:innotexia.ai.template,name:innotexia_ai_fields.demo_template_company_profile
+msgid "Company profile"
+msgstr "Profil de l'entreprise"
+
+#. module: innotexia_ai_fields
+#: model:ir.model,name:innotexia_ai_fields.model_res_config_settings
+msgid "Config Settings"
+msgstr "Paramètres de configuration"
+
+#. module: innotexia_ai_fields
+#: model:ir.ui.menu,name:innotexia_ai_fields.menu_ai_config
+msgid "Configuration"
+msgstr "Configuration"
+
+#. module: innotexia_ai_fields
+#: model:res.groups,comment:innotexia_ai_fields.group_ai_manager
+msgid "Configures providers (API keys) and templates, sees all logs."
+msgstr "Configure les fournisseurs (clés API) et les modèles, voit tous les journaux."
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.actions.act_window,help:innotexia_ai_fields.action_ai_provider
+msgid "Connect your first AI provider"
+msgstr "Connectez votre premier fournisseur IA"
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_provider_view_form
+msgid "Connection"
+msgstr "Connexion"
+
+#. module: innotexia_ai_fields
+#. odoo-python
+#: code:addons/innotexia_ai_fields/models/ai_provider.py:0
+msgid "Connection OK (%(ms)s ms). The provider answered: %(answer)s"
+msgstr "Connexion OK (%(ms)s ms). Le fournisseur a répondu : %(answer)s"
+
+#. module: innotexia_ai_fields
+#. odoo-python
+#: code:addons/innotexia_ai_fields/models/ai_provider.py:0
+msgid "Connection failed: %s"
+msgstr "Échec de la connexion : %s"
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.actions.act_window,help:innotexia_ai_fields.action_ai_template
+msgid "Create your first prompt template"
+msgstr "Créez votre premier modèle de prompt"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_log__create_uid
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_provider__create_uid
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_template__create_uid
+msgid "Created by"
+msgstr "Créé par"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_log__create_date
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_provider__create_date
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_template__create_date
+msgid "Created on"
+msgstr "Créé le"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_res_config_settings__inx_ai_daily_quota
+msgid "Daily generations per user"
+msgstr "Générations par utilisateur et par jour"
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.res_config_settings_view_form
+msgid "Daily limit"
+msgstr "Limite quotidienne"
+
+#. module: innotexia_ai_fields
+#. odoo-javascript
+#: code:addons/innotexia_ai_fields/static/src/ai_generate_dialog.xml:0
+msgid "Data from this record will be sent to"
+msgstr "Les données de cet enregistrement seront envoyées à"
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_log_view_form
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_log_view_list
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_log_view_search
+msgid "Date"
+msgstr "Date"
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_log_view_search
+msgid "Day"
+msgstr "Jour"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_provider__is_default
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_template_view_form
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_template_view_list
+msgid "Default provider"
+msgstr "Fournisseur par défaut"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields.selection,name:innotexia_ai_fields.selection__innotexia_ai_provider__provider_type__demo
+msgid "Demo (sample text, no AI)"
+msgstr "Démo (texte d'exemple, sans IA)"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_log__display_name
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_provider__display_name
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_template__display_name
+msgid "Display Name"
+msgstr "Nom affiché"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_res_config_settings__inx_ai_log_no_content
+msgid "Do not store prompts and answers in logs"
+msgstr "Ne pas conserver les prompts et réponses dans les journaux"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_log__res_name
+msgid "Document"
+msgstr "Document"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_log__res_id
+msgid "Document ID"
+msgstr "ID du document"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_log__res_model
+msgid "Document model"
+msgstr "Modèle du document"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_log__duration_ms
+msgid "Duration (ms)"
+msgstr "Durée (ms)"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_log__error_message
+#: model:ir.model.fields.selection,name:innotexia_ai_fields.selection__innotexia_ai_log__state__error
+msgid "Error"
+msgstr "Erreur"
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_log_view_search
+msgid "Errors"
+msgstr "Erreurs"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_template__field_type
+msgid "Field Type"
+msgstr "Type de champ"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_template__field_name
+msgid "Field technical name"
+msgstr "Nom technique du champ"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_template__field_id
+msgid "Field to fill"
+msgstr "Champ à remplir"
+
+#. module: innotexia_ai_fields
+#: model:innotexia.ai.template,name:innotexia_ai_fields.demo_template_followup
+msgid "Follow-up e-mail draft"
+msgstr "Brouillon d'e-mail de relance"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields.selection,name:innotexia_ai_fields.selection__innotexia_ai_template__output_format__html
+msgid "Formatted (HTML)"
+msgstr "Mis en forme (HTML)"
+
+#. module: innotexia_ai_fields
+#. odoo-javascript
+#: code:addons/innotexia_ai_fields/static/src/ai_generate_dialog.xml:0
+msgid "Generate"
+msgstr "Générer"
+
+#. module: innotexia_ai_fields
+#. odoo-javascript
+#: code:addons/innotexia_ai_fields/static/src/ai_generate_dialog.xml:0
+#: code:addons/innotexia_ai_fields/static/src/field_patch.js:0
+msgid "Generate with AI"
+msgstr "Générer avec l'IA"
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_provider_view_form
+msgid "Generation"
+msgstr "Génération"
+
+#. module: innotexia_ai_fields
+#. odoo-javascript
+#: code:addons/innotexia_ai_fields/static/src/ai_generate_dialog.js:0
+msgid "Generation failed."
+msgstr "La génération a échoué."
+
+#. module: innotexia_ai_fields
+#: model:ir.ui.menu,name:innotexia_ai_fields.menu_ai_logs
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_template_view_form
+msgid "Generations"
+msgstr "Générations"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields.selection,name:innotexia_ai_fields.selection__innotexia_ai_provider__provider_type__gemini
+msgid "Google Gemini"
+msgstr "Google Gemini"
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_log_view_search
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_template_view_search
+msgid "Group By"
+msgstr "Regrouper par"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_provider__has_api_key
+msgid "Has Api Key"
+msgstr "A une clé API"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_log__id
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_provider__id
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_template__id
+msgid "ID"
+msgstr "ID"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_log__tokens_in
+msgid "Input tokens"
+msgstr "Tokens en entrée"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_template__system_prompt
+msgid "Instructions"
+msgstr "Instructions"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_log__system_prompt
+msgid "Instructions sent"
+msgstr "Instructions envoyées"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_res_config_settings__inx_ai_log_retention_days
+msgid "Keep logs (days)"
+msgstr "Conserver les journaux (jours)"
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.res_config_settings_view_form
+msgid "Keep only metadata (user, document, tokens, duration, status)."
+msgstr "Ne conserver que les métadonnées (utilisateur, document, tokens, durée, statut)."
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_provider_view_list
+msgid "Key set"
+msgstr "Clé définie"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_log__write_uid
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_provider__write_uid
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_template__write_uid
+msgid "Last Updated by"
+msgstr "Dernière mise à jour par"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_log__write_date
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_provider__write_date
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_template__write_date
+msgid "Last Updated on"
+msgstr "Dernière mise à jour le"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,help:innotexia_ai_fields.field_innotexia_ai_template__group_ids
+msgid "Leave empty to allow every AI user."
+msgstr "Laisser vide pour autoriser tous les utilisateurs IA."
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,help:innotexia_ai_fields.field_innotexia_ai_provider__company_id
+#: model:ir.model.fields,help:innotexia_ai_fields.field_innotexia_ai_template__company_id
+msgid "Leave empty to share with all companies."
+msgstr "Laisser vide pour partager avec toutes les sociétés."
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,help:innotexia_ai_fields.field_innotexia_ai_template__provider_id
+msgid "Leave empty to use the default provider."
+msgstr "Laisser vide pour utiliser le fournisseur par défaut."
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,help:innotexia_ai_fields.field_innotexia_ai_provider__base_url
+msgid ""
+"Leave empty to use the provider's official endpoint. Required for 'OpenAI-"
+"compatible API'. For Ollama: http://<host>:11434/v1"
+msgstr "Laisser vide pour utiliser l'adresse officielle du fournisseur. Obligatoire pour « API compatible OpenAI ». Pour Ollama : http://<hôte>:11434/v1"
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.res_config_settings_view_form
+msgid "Limits and privacy"
+msgstr "Limites et confidentialité"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_template__log_count
+msgid "Log Count"
+msgstr "Nombre de journaux"
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.res_config_settings_view_form
+msgid "Log retention"
+msgstr "Conservation des journaux"
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.res_config_settings_view_form
+msgid "Logs older than this are deleted every day (0 = keep forever)."
+msgstr "Les journaux plus anciens sont supprimés chaque jour (0 = conserver indéfiniment)."
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.res_config_settings_view_form
+msgid "Manage providers"
+msgstr "Gérer les fournisseurs"
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.res_config_settings_view_form
+msgid "Manage templates"
+msgstr "Gérer les modèles"
+
+#. module: innotexia_ai_fields
+#: model:res.groups,name:innotexia_ai_fields.group_ai_manager
+msgid "Manager"
+msgstr "Responsable"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_provider__max_tokens
+msgid "Max answer tokens"
+msgstr "Tokens maximum de réponse"
+
+#. module: innotexia_ai_fields
+#. odoo-python
+#: code:addons/innotexia_ai_fields/models/ai_provider.py:0
+msgid "Max answer tokens must be between 1 and 32000."
+msgstr "Les tokens maximum de réponse doivent être compris entre 1 et 32000."
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.res_config_settings_view_form
+msgid "Maximum successful generations per user and per day (0 = unlimited)."
+msgstr "Nombre maximum de générations réussies par utilisateur et par jour (0 = illimité)."
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_provider__model_name
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_template__model_id
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_template_view_search
+msgid "Model"
+msgstr "Modèle"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_provider__model_placeholder
+msgid "Model Placeholder"
+msgstr "Exemple de modèle"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_template__model_name
+msgid "Model technical name"
+msgstr "Nom technique du modèle"
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_log_view_search
+msgid "My generations"
+msgstr "Mes générations"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_provider__name
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_template__name
+msgid "Name"
+msgstr "Nom"
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.actions.act_window,help:innotexia_ai_fields.action_ai_log
+msgid "No AI generation yet"
+msgstr "Aucune génération IA pour l'instant"
+
+#. module: innotexia_ai_fields
+#. odoo-python
+#: code:addons/innotexia_ai_fields/models/ai_template.py:0
+msgid "No AI provider is configured. Ask your AI manager."
+msgstr "Aucun fournisseur IA n'est configuré. Contactez votre responsable IA."
+
+#. module: innotexia_ai_fields
+#. odoo-python
+#: code:addons/innotexia_ai_fields/models/ai_template.py:0
+msgid "No provider configured"
+msgstr "Aucun fournisseur configuré"
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_provider_view_form
+msgid "Official endpoint"
+msgstr "Adresse officielle"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields.selection,name:innotexia_ai_fields.selection__innotexia_ai_provider__provider_type__ollama
+msgid "Ollama (local)"
+msgstr "Ollama (local)"
+
+#. module: innotexia_ai_fields
+#. odoo-python
+#: code:addons/innotexia_ai_fields/models/ai_provider.py:0
+msgid "Only AI managers can test providers."
+msgstr "Seuls les responsables IA peuvent tester les fournisseurs."
+
+#. module: innotexia_ai_fields
+#. odoo-python
+#: code:addons/innotexia_ai_fields/models/ai_template.py:0
+msgid "Only Char, Text and HTML fields can be generated."
+msgstr "Seuls les champs Char, Text et HTML peuvent être générés."
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,help:innotexia_ai_fields.field_res_config_settings__inx_ai_log_no_content
+msgid "Only metadata (user, document, tokens, duration, status) is kept."
+msgstr "Seules les métadonnées (utilisateur, document, tokens, durée, statut) sont conservées."
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.actions.act_window,help:innotexia_ai_fields.action_ai_log
+msgid ""
+"Open a record and click the magic-wand button next to a field configured in a prompt template.\n"
+"               Every generation is logged here."
+msgstr "Ouvrez un enregistrement et cliquez sur le bouton baguette magique à côté d'un champ configuré dans un modèle de prompt. Chaque génération est journalisée ici."
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_log_view_form
+msgid "Open document"
+msgstr "Ouvrir le document"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields.selection,name:innotexia_ai_fields.selection__innotexia_ai_provider__provider_type__openai
+msgid "OpenAI"
+msgstr "OpenAI"
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.res_config_settings_view_form
+msgid ""
+"OpenAI, Gemini, Anthropic, Ollama or any OpenAI-compatible API, with your "
+"own keys."
+msgstr "OpenAI, Gemini, Anthropic, Ollama ou toute API compatible OpenAI, avec vos propres clés."
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields.selection,name:innotexia_ai_fields.selection__innotexia_ai_provider__provider_type__openai_compatible
+msgid "OpenAI-compatible API"
+msgstr "API compatible OpenAI"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_template__output_format
+msgid "Output Format"
+msgstr "Format de sortie"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_log__tokens_out
+msgid "Output tokens"
+msgstr "Tokens en sortie"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields.selection,name:innotexia_ai_fields.selection__innotexia_ai_template__output_format__text
+msgid "Plain text"
+msgstr "Texte brut"
+
+#. module: innotexia_ai_fields
+#. odoo-javascript
+#: code:addons/innotexia_ai_fields/static/src/ai_generate_dialog.js:0
+msgid "Please fix the record so that it can be saved first."
+msgstr "Corrigez d'abord l'enregistrement pour qu'il puisse être enregistré."
+
+#. module: innotexia_ai_fields
+#. odoo-python
+#: code:addons/innotexia_ai_fields/models/ai_template.py:0
+msgid "Please save the record before generating."
+msgstr "Enregistrez l'enregistrement avant de générer."
+
+#. module: innotexia_ai_fields
+#. odoo-python
+#: code:addons/innotexia_ai_fields/models/ai_provider.py:0
+msgid "Please set the model name of provider '%s'."
+msgstr "Veuillez renseigner le nom du modèle du fournisseur « %s »."
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_template__prompt
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_log_view_form
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_template_view_form
+msgid "Prompt"
+msgstr "Prompt"
+
+#. module: innotexia_ai_fields
+#: model:ir.actions.act_window,name:innotexia_ai_fields.action_ai_template
+#: model:ir.ui.menu,name:innotexia_ai_fields.menu_ai_templates
+msgid "Prompt Templates"
+msgstr "Modèles de prompt"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_log__prompt
+msgid "Prompt sent"
+msgstr "Prompt envoyé"
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.res_config_settings_view_form
+msgid "Prompt templates"
+msgstr "Modèles de prompt"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_log__provider_id
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_provider__provider_type
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_template__provider_id
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_log_view_search
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_template_view_search
+msgid "Provider"
+msgstr "Fournisseur"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_template__provider_label
+msgid "Provider Label"
+msgstr "Libellé du fournisseur"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_log__provider_type
+msgid "Provider type"
+msgstr "Type de fournisseur"
+
+#. module: innotexia_ai_fields
+#: model:ir.ui.menu,name:innotexia_ai_fields.menu_ai_providers
+msgid "Providers"
+msgstr "Fournisseurs"
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.res_config_settings_view_form
+msgid "Providers and templates"
+msgstr "Fournisseurs et modèles"
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_provider_view_form
+msgid ""
+"Record values used in the prompts are sent to this provider when a user clicks\n"
+"                        <i>Generate</i>. Choose Ollama to keep everything on your own servers."
+msgstr "Les valeurs des enregistrements utilisées dans les prompts sont envoyées à ce fournisseur quand un utilisateur clique sur <i>Générer</i>. Choisissez Ollama pour tout garder sur vos propres serveurs."
+
+#. module: innotexia_ai_fields
+#. odoo-javascript
+#: code:addons/innotexia_ai_fields/static/src/ai_generate_dialog.xml:0
+msgid "Regenerate"
+msgstr "Régénérer"
+
+#. module: innotexia_ai_fields
+#. odoo-javascript
+#: code:addons/innotexia_ai_fields/static/src/ai_generate_dialog.xml:0
+msgid "Replace"
+msgstr "Remplacer"
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_template_view_form
+msgid "Request"
+msgstr "Demande"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,help:innotexia_ai_fields.field_innotexia_ai_template__prompt
+msgid ""
+"Request sent to the AI. Use {{field}} or {{relation.field}} to insert record"
+" values, {{user.name}}, {{company.name}} and {{today}}."
+msgstr "Demande envoyée à l'IA. Utilisez {{champ}} ou {{relation.champ}} pour insérer des valeurs de l'enregistrement, ainsi que {{user.name}}, {{company.name}} et {{today}}."
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,help:innotexia_ai_fields.field_innotexia_ai_template__system_prompt
+msgid "Role and rules given to the AI. Placeholders are allowed."
+msgstr "Rôle et règles donnés à l'IA. Les variables sont autorisées."
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_provider__sequence
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_template__sequence
+msgid "Sequence"
+msgstr "Séquence"
+
+#. module: innotexia_ai_fields
+#: model:ir.actions.act_window,name:innotexia_ai_fields.action_ai_settings
+#: model:ir.ui.menu,name:innotexia_ai_fields.menu_ai_settings
+msgid "Settings"
+msgstr "Paramètres"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_log__state
+msgid "State"
+msgstr "Statut"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields.selection,name:innotexia_ai_fields.selection__innotexia_ai_log__state__success
+msgid "Success"
+msgstr "Réussi"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_provider__temperature
+msgid "Temperature"
+msgstr "Température"
+
+#. module: innotexia_ai_fields
+#. odoo-javascript
+#: code:addons/innotexia_ai_fields/static/src/ai_generate_dialog.xml:0
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_log__template_id
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_log_view_search
+msgid "Template"
+msgstr "Modèle"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_provider__template_count
+msgid "Template Count"
+msgstr "Nombre de modèles"
+
+#. module: innotexia_ai_fields
+#. odoo-javascript
+#: code:addons/innotexia_ai_fields/static/src/ai_generate_dialog.xml:0
+msgid "Template:"
+msgstr "Modèle :"
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_provider_view_form
+msgid "Templates"
+msgstr "Modèles"
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_provider_view_form
+msgid "Test connection"
+msgstr "Tester la connexion"
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_provider_view_form
+msgid ""
+"The Demo provider does not call any AI: it returns a sample text so that you can\n"
+"                        try the module without an API key."
+msgstr "Le fournisseur Démo n'appelle aucune IA : il renvoie un texte d'exemple pour que vous puissiez essayer le module sans clé API."
+
+#. module: innotexia_ai_fields
+#. odoo-python
+#: code:addons/innotexia_ai_fields/models/ai_provider.py:0
+msgid "The base URL must start with http:// or https://."
+msgstr "L'URL de base doit commencer par http:// ou https://."
+
+#. module: innotexia_ai_fields
+#. odoo-python
+#: code:addons/innotexia_ai_fields/models/ai_template.py:0
+msgid "The field must belong to the selected model."
+msgstr "Le champ doit appartenir au modèle sélectionné."
+
+#. module: innotexia_ai_fields
+#. odoo-python
+#: code:addons/innotexia_ai_fields/models/ai_provider.py:0
+msgid "The temperature must be between 0 and 2."
+msgstr "La température doit être comprise entre 0 et 2."
+
+#. module: innotexia_ai_fields
+#. odoo-python
+#: code:addons/innotexia_ai_fields/models/ai_provider.py:0
+msgid "The timeout must be between 1 and 110 seconds."
+msgstr "Le délai doit être compris entre 1 et 110 secondes."
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_provider__timeout
+msgid "Timeout (seconds)"
+msgstr "Délai (secondes)"
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_log_view_search
+msgid "Today"
+msgstr "Aujourd'hui"
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_log_view_list
+msgid "Total"
+msgstr "Total"
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_log__tokens_total
+msgid "Total tokens"
+msgstr "Total des tokens"
+
+#. module: innotexia_ai_fields
+#. odoo-python
+#: code:addons/innotexia_ai_fields/models/ai_template.py:0
+msgid "Unexpected error, see the AI logs."
+msgstr "Erreur inattendue, consultez les journaux IA."
+
+#. module: innotexia_ai_fields
+#. odoo-python
+#: code:addons/innotexia_ai_fields/models/ai_template.py:0
+msgid "Unknown field '%(field)s' in placeholder {{%(path)s}}."
+msgstr "Champ inconnu '%(field)s' dans la variable {{%(path)s}}."
+
+#. module: innotexia_ai_fields
+#: model:ir.model.fields,field_description:innotexia_ai_fields.field_innotexia_ai_log__user_id
+#: model:res.groups,name:innotexia_ai_fields.group_ai_user
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_log_view_search
+msgid "User"
+msgstr "Utilisateur"
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_template_view_form
+msgid "Where"
+msgstr "Où"
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.res_config_settings_view_form
+msgid "Which field gets a magic-wand button, and what the AI is asked."
+msgstr "Quel champ reçoit un bouton baguette magique, et ce qui est demandé à l'IA."
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_template_view_form
+msgid "Who"
+msgstr "Qui"
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_template_view_form
+msgid ""
+"Write a short and attractive description for the product {{name}} (category:"
+" {{categ_id}})."
+msgstr "Rédige une description courte et attractive pour le produit {{name}} (catégorie : {{categ_id}})."
+
+#. module: innotexia_ai_fields
+#. odoo-python
+#: code:addons/innotexia_ai_fields/models/ai_template.py:0
+msgid "You are not allowed to use AI generation."
+msgstr "Vous n'êtes pas autorisé à utiliser la génération IA."
+
+#. module: innotexia_ai_fields
+#. odoo-python
+#: code:addons/innotexia_ai_fields/models/ai_template.py:0
+msgid "You are not allowed to use this AI template."
+msgstr "Vous n'êtes pas autorisé à utiliser ce modèle IA."
+
+#. module: innotexia_ai_fields
+#. odoo-python
+#: code:addons/innotexia_ai_fields/models/ai_template.py:0
+msgid "You reached your daily limit of %s AI generations."
+msgstr "Vous avez atteint votre limite quotidienne de %s générations IA."
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_provider_view_form
+msgid "e.g. OpenAI production"
+msgstr "ex. OpenAI production"
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_template_view_form
+msgid "e.g. Product description"
+msgstr "ex. Description produit"
+
+#. module: innotexia_ai_fields
+#. odoo-javascript
+#: code:addons/innotexia_ai_fields/static/src/ai_generate_dialog.xml:0
+msgid "e.g. shorter, more formal, mention our free delivery"
+msgstr "ex. plus court, plus formel, mentionner notre livraison gratuite"
+
+#. module: innotexia_ai_fields
+#: model_terms:ir.ui.view,arch_db:innotexia_ai_fields.ai_provider_view_form
+msgid "model name"
+msgstr "nom du modèle"

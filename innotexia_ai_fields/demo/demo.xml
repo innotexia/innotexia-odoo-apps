@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="demo_provider_demo" model="innotexia.ai.provider">
+        <field name="name">Demo (sample text)</field>
+        <field name="provider_type">demo</field>
+        <field name="is_default" eval="True"/>
+        <field name="sequence">1</field>
+    </record>
+    <record id="demo_provider_ollama" model="innotexia.ai.provider">
+        <field name="name">Ollama on my server</field>
+        <field name="provider_type">ollama</field>
+        <field name="model_name">llama3.1</field>
+        <field name="base_url">http://localhost:11434/v1</field>
+        <field name="sequence">20</field>
+    </record>
+
+    <record id="demo_template_company_profile" model="innotexia.ai.template">
+        <field name="name">Company profile</field>
+        <field name="model_id" ref="base.model_res_partner"/>
+        <field name="field_id" ref="base.field_res_partner__comment"/>
+        <field name="prompt">Write a short profile (3 to 5 sentences) of the company {{name}}, located in {{city}}, {{country_id}}. Website: {{website}}. Mention what we could offer them as {{company.name}}.</field>
+    </record>
+    <record id="demo_template_followup" model="innotexia.ai.template">
+        <field name="name">Follow-up e-mail draft</field>
+        <field name="model_id" ref="base.model_res_partner"/>
+        <field name="field_id" ref="base.field_res_partner__comment"/>
+        <field name="sequence">20</field>
+        <field name="prompt">Draft a friendly follow-up e-mail to {{name}} after a first meeting, signed by {{user.name}} from {{company.name}}. Keep it under 120 words.</field>
+    </record>
+</odoo>

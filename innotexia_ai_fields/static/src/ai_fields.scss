@@ -1,0 +1,40 @@
+.o_field_widget.o_inx_ai_field {
+    position: relative;
+
+    &.o_inx_ai_field_char,
+    &.o_inx_ai_field_text {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.25rem;
+
+        > :first-child {
+            flex: 1 1 auto;
+            min-width: 0;
+        }
+    }
+
+    &.o_inx_ai_field_html > .o_inx_ai_button {
+        position: absolute;
+        top: 0.25rem;
+        right: 0.25rem;
+        z-index: 2;
+    }
+}
+
+.o_inx_ai_button {
+    line-height: 1;
+    padding: 0.25rem 0.4rem;
+    border: 1px solid transparent;
+    opacity: 0.75;
+    color: var(--bs-primary, #714b67);
+
+    &:hover {
+        opacity: 1;
+        border-color: $border-color;
+    }
+}
+
+.o_inx_ai_dialog .o_inx_ai_result {
+    max-height: 50vh;
+    overflow: auto;
+}
