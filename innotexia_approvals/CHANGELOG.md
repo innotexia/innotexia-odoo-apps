@@ -2,6 +2,9 @@
 
 All notable changes to this module are documented here.
 
+## 19.0.1.0.1 — 2026-12-10
+- Store page: animated trilingual demo (EN / FR / AR); special characters written as HTML entities.
+
 ## [19.0.1.0.0] - 2026-12-09
 
 ### Added
