@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Lots and serial numbers visible for the demo screenshots. -->
+    <record id="base.group_user" model="res.groups">
+        <field name="implied_ids" eval="[(4, ref('stock.group_production_lot'))]"/>
+    </record>
+
+    <!-- Products, stock, a receipt and a delivery (created by code: see models/demo.py). -->
+    <function model="innotexia.barcode.mobile" name="_load_demo_data"/>
+</odoo>

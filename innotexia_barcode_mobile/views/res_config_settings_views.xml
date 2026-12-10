@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form_barcode_mobile" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.barcode.mobile</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="stock.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//block[@name='barcode_setting_container']" position="inside">
+                <setting id="barcode_mobile_allow_extra" company_dependent="1"
+                         string="Mobile Barcode: unexpected products"
+                         help="When a scanned product is not planned in a transfer, add it instead of refusing the scan.">
+                    <field name="barcode_mobile_allow_extra"/>
+                    <div class="mt8">
+                        <button name="%(action_barcode_mobile)d" type="action" string="Open Mobile Barcode"
+                                icon="oi-arrow-right" class="btn-link"/>
+                    </div>
+                </setting>
+            </xpath>
+        </field>
+    </record>
+</odoo>
