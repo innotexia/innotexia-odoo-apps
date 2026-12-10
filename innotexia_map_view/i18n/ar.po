@@ -1,0 +1,384 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-05 22:06+0000\n"
+"PO-Revision-Date: 2026-12-05 22:06+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#. module: innotexia_map_view
+#. odoo-python
+#: code:addons/innotexia_map_view/models/res_partner.py:0
+msgid "%s address(es) located."
+msgstr "تم تحديد موقع %s عنوان."
+
+#. module: innotexia_map_view
+#. odoo-javascript
+#: code:addons/innotexia_map_view/static/src/osm_map_controller.js:0
+msgid "%s located"
+msgstr "%s محدد الموقع"
+
+#. module: innotexia_map_view
+#. odoo-javascript
+#: code:addons/innotexia_map_view/static/src/osm_map_controller.js:0
+msgid "%s not found"
+msgstr "%s غير موجود"
+
+#. module: innotexia_map_view
+#. odoo-javascript
+#: code:addons/innotexia_map_view/static/src/osm_map_controller.js:0
+msgid "%s queued for the scheduled action"
+msgstr "%s في قائمة انتظار الإجراء المجدول"
+
+#. module: innotexia_map_view
+#. odoo-javascript
+#: code:addons/innotexia_map_view/static/src/osm_map_controller.js:0
+msgid "%s record(s) have no location yet."
+msgstr "%s سجل بلا موقع حتى الآن."
+
+#. module: innotexia_map_view
+#. odoo-python
+#: code:addons/innotexia_map_view/models/base.py:0
+msgid "'%s' is not a many2one field to res.partner."
+msgstr "'%s' ليس حقل many2one إلى res.partner."
+
+#. module: innotexia_map_view
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_config_settings_view_form
+msgid ""
+"A scheduled action locates new or changed contact addresses in small "
+"batches."
+msgstr ""
+"يحدد إجراء مجدول مواقع عناوين جهات الاتصال الجديدة أو المعدلة على دفعات "
+"صغيرة."
+
+#. module: innotexia_map_view
+#: model:ir.model,name:innotexia_map_view.model_ir_actions_act_window_view
+msgid "Action Window View"
+msgstr "عرض نافذة الإجراء"
+
+#. module: innotexia_map_view
+#: model:ir.model.fields.selection,name:innotexia_map_view.selection__res_partner__inx_geo_state__not_found
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_partner_view_search_inx_map
+msgid "Address not found"
+msgstr "العنوان غير موجود"
+
+#. module: innotexia_map_view
+#: model:ir.model.fields,field_description:innotexia_map_view.field_res_config_settings__inx_map_batch_size
+msgid "Addresses per run"
+msgstr "عدد العناوين في كل تشغيل"
+
+#. module: innotexia_map_view
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_config_settings_view_form
+msgid "Attribution"
+msgstr "الإسناد"
+
+#. module: innotexia_map_view
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_config_settings_view_form
+msgid ""
+"Background map tiles, loaded by the browser. Respect the tile provider's "
+"usage policy."
+msgstr "خلفية الخريطة يحمّلها المتصفح. احترم سياسة استخدام مزوّد البلاطات."
+
+#. module: innotexia_map_view
+#: model:ir.model,name:innotexia_map_view.model_base
+msgid "Base"
+msgstr "الأساس"
+
+#. module: innotexia_map_view
+#: model:ir.model,name:innotexia_map_view.model_res_config_settings
+msgid "Config Settings"
+msgstr "إعدادات التهيئة"
+
+#. module: innotexia_map_view
+#: model:ir.model,name:innotexia_map_view.model_res_partner
+msgid "Contact"
+msgstr "جهة الاتصال"
+
+#. module: innotexia_map_view
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_config_settings_view_form
+msgid "Contact e-mail"
+msgstr "البريد الإلكتروني للتواصل"
+
+#. module: innotexia_map_view
+#: model:ir.model.fields,field_description:innotexia_map_view.field_res_config_settings__inx_map_contact_email
+msgid "Contact e-mail for the geocoding service"
+msgstr "البريد الإلكتروني للتواصل مع خدمة الترميز الجغرافي"
+
+#. module: innotexia_map_view
+#: model:ir.model.fields.selection,name:innotexia_map_view.selection__res_partner__inx_geo_state__error
+msgid "Error"
+msgstr "خطأ"
+
+#. module: innotexia_map_view
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_config_settings_view_form
+msgid "Geocoding"
+msgstr "الترميز الجغرافي"
+
+#. module: innotexia_map_view
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_config_settings_view_form
+msgid "Geocoding service"
+msgstr "خدمة الترميز الجغرافي"
+
+#. module: innotexia_map_view
+#: model:ir.model.fields,field_description:innotexia_map_view.field_res_config_settings__inx_map_nominatim_url
+msgid "Geocoding service URL"
+msgstr "رابط خدمة الترميز الجغرافي"
+
+#. module: innotexia_map_view
+#: model:ir.model.fields,field_description:innotexia_map_view.field_res_partner__inx_geo_hash
+#: model:ir.model.fields,field_description:innotexia_map_view.field_res_users__inx_geo_hash
+msgid "Geolocated address fingerprint"
+msgstr "بصمة العنوان المحدد موقعه"
+
+#. module: innotexia_map_view
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_partner_view_form_inx_map
+msgid "Geolocation"
+msgstr "تحديد الموقع"
+
+#. module: innotexia_map_view
+#: model:ir.model.fields,field_description:innotexia_map_view.field_res_partner__inx_geo_state
+#: model:ir.model.fields,field_description:innotexia_map_view.field_res_users__inx_geo_state
+msgid "Geolocation status"
+msgstr "حالة تحديد الموقع"
+
+#. module: innotexia_map_view
+#. odoo-javascript
+#: code:addons/innotexia_map_view/static/src/osm_map_controller.xml:0
+msgid "Info"
+msgstr "معلومة"
+
+#. module: innotexia_map_view
+#. odoo-python
+#: code:addons/innotexia_map_view/models/ir_ui_view.py:0
+msgid "Invalid attributes in map view: %s"
+msgstr "سمات غير صالحة في عرض الخريطة: %s"
+
+#. module: innotexia_map_view
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_partner_view_form_inx_map
+msgid "Latitude"
+msgstr "خط العرض"
+
+#. module: innotexia_map_view
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_partner_view_form_inx_map
+msgid "Locate from address"
+msgstr "تحديد الموقع من العنوان"
+
+#. module: innotexia_map_view
+#: model:ir.model.fields,field_description:innotexia_map_view.field_res_config_settings__inx_map_auto_geocode
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_config_settings_view_form
+msgid "Locate new addresses automatically"
+msgstr "تحديد مواقع العناوين الجديدة تلقائياً"
+
+#. module: innotexia_map_view
+#. odoo-javascript
+#: code:addons/innotexia_map_view/static/src/osm_map_controller.xml:0
+msgid "Locate now"
+msgstr "حدّد الموقع الآن"
+
+#. module: innotexia_map_view
+#: model:ir.model.fields.selection,name:innotexia_map_view.selection__res_partner__inx_geo_state__done
+msgid "Located"
+msgstr "محدد الموقع"
+
+#. module: innotexia_map_view
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_partner_view_form_inx_map
+msgid "Longitude"
+msgstr "خط الطول"
+
+#. module: innotexia_map_view
+#: model:res.groups,name:innotexia_map_view.group_map_view_manager
+msgid "Manager"
+msgstr "مسؤول"
+
+#. module: innotexia_map_view
+#. odoo-javascript
+#: code:addons/innotexia_map_view/static/src/osm_map_view.js:0
+#: model:ir.model.fields.selection,name:innotexia_map_view.selection__ir_actions_act_window_view__view_mode__osm_map
+#: model:ir.model.fields.selection,name:innotexia_map_view.selection__ir_ui_view__type__osm_map
+msgid "Map"
+msgstr "خريطة"
+
+#. module: innotexia_map_view
+#: model:ir.module.category,name:innotexia_map_view.module_category_map_view
+#: model:ir.ui.menu,name:innotexia_map_view.menu_inx_map_settings
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_config_settings_view_form
+msgid "Map View"
+msgstr "عرض الخريطة"
+
+#. module: innotexia_map_view
+#: model:ir.model,name:innotexia_map_view.model_innotexia_geocoder
+msgid "Map View Geocoder (Nominatim)"
+msgstr "الترميز الجغرافي لعرض الخريطة (Nominatim)"
+
+#. module: innotexia_map_view
+#: model:ir.actions.server,name:innotexia_map_view.ir_cron_inx_geocode_ir_actions_server
+msgid "Map View: locate contact addresses"
+msgstr "عرض الخريطة: تحديد مواقع عناوين جهات الاتصال"
+
+#. module: innotexia_map_view
+#: model:ir.model.fields,field_description:innotexia_map_view.field_res_config_settings__inx_map_tile_attribution
+msgid "Map attribution"
+msgstr "إسناد الخريطة"
+
+#. module: innotexia_map_view
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_config_settings_view_form
+msgid "Map display"
+msgstr "عرض الخريطة"
+
+#. module: innotexia_map_view
+#. odoo-python
+#: code:addons/innotexia_map_view/models/ir_ui_view.py:0
+msgid "Map view children can only be <field> elements, got <%s>."
+msgstr "عناصر عرض الخريطة يجب أن تكون عناصر <field> فقط، وُجد <%s>."
+
+#. module: innotexia_map_view
+#. odoo-python
+#: code:addons/innotexia_map_view/models/ir_ui_view.py:0
+msgid ""
+"Map view needs either a 'res_partner' attribute or both 'latitude' and "
+"'longitude'."
+msgstr ""
+"يتطلب عرض الخريطة إما السمة 'res_partner' أو السمتين 'latitude' و'longitude'"
+" معاً."
+
+#. module: innotexia_map_view
+#. odoo-python
+#: code:addons/innotexia_map_view/models/ir_ui_view.py:0
+msgid "Map view: '%s' must be a float field."
+msgstr "عرض الخريطة: يجب أن يكون '%s' حقلاً عشرياً (float)."
+
+#. module: innotexia_map_view
+#. odoo-python
+#: code:addons/innotexia_map_view/models/ir_ui_view.py:0
+msgid "Map view: '%s' must be a many2one field to res.partner."
+msgstr "عرض الخريطة: يجب أن يكون '%s' حقل many2one إلى res.partner."
+
+#. module: innotexia_map_view
+#. odoo-python
+#: code:addons/innotexia_map_view/models/ir_ui_view.py:0
+msgid "Map view: 'limit' must be a positive integer."
+msgstr "عرض الخريطة: يجب أن تكون 'limit' عدداً صحيحاً موجباً."
+
+#. module: innotexia_map_view
+#. odoo-python
+#: code:addons/innotexia_map_view/models/ir_ui_view.py:0
+msgid ""
+"Map view: use either 'res_partner' or 'latitude'/'longitude', not both."
+msgstr ""
+"عرض الخريطة: استخدم إما 'res_partner' أو 'latitude'/'longitude'، وليس "
+"كليهما."
+
+#. module: innotexia_map_view
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_partner_view_search_inx_map
+msgid "Not on the map"
+msgstr "ليس على الخريطة"
+
+#. module: innotexia_map_view
+#. odoo-python
+#: code:addons/innotexia_map_view/models/base.py:0
+#: code:addons/innotexia_map_view/models/res_partner.py:0
+msgid "Only Map View managers can geocode addresses."
+msgstr "يمكن لمسؤولي عرض الخريطة فقط تحديد مواقع العناوين."
+
+#. module: innotexia_map_view
+#. odoo-javascript
+#: code:addons/innotexia_map_view/static/src/osm_map_renderer.js:0
+msgid "Open"
+msgstr "فتح"
+
+#. module: innotexia_map_view
+#: model:ir.actions.act_window,name:innotexia_map_view.action_inx_map_settings
+msgid "Settings"
+msgstr "الإعدادات"
+
+#. module: innotexia_map_view
+#. odoo-javascript
+#: code:addons/innotexia_map_view/static/src/osm_map_controller.js:0
+msgid ""
+"Showing the first %(shown)s of %(total)s records. Refine your search to see "
+"the others."
+msgstr "عرض أول %(shown)s من %(total)s سجل. ضيّق البحث لرؤية الباقي."
+
+#. module: innotexia_map_view
+#. odoo-python
+#: code:addons/innotexia_map_view/models/res_partner.py:0
+msgid "The address could not be located."
+msgstr "تعذّر تحديد موقع العنوان."
+
+#. module: innotexia_map_view
+#. odoo-python
+#: code:addons/innotexia_map_view/models/base.py:0
+msgid "This map is not based on contacts: nothing to geocode."
+msgstr "هذه الخريطة لا تعتمد على جهات الاتصال: لا شيء لتحديد موقعه."
+
+#. module: innotexia_map_view
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_config_settings_view_form
+msgid "Tile server"
+msgstr "خادم البلاطات"
+
+#. module: innotexia_map_view
+#: model:ir.model.fields,field_description:innotexia_map_view.field_res_config_settings__inx_map_tile_url
+msgid "Tile server URL"
+msgstr "رابط خادم البلاطات"
+
+#. module: innotexia_map_view
+#: model:ir.model.fields.selection,name:innotexia_map_view.selection__res_partner__inx_geo_state__todo
+msgid "To locate"
+msgstr "بانتظار تحديد الموقع"
+
+#. module: innotexia_map_view
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_config_settings_view_form
+msgid ""
+"Turns addresses into coordinates. Called by the server only, at most once "
+"per second."
+msgstr ""
+"يحوّل العناوين إلى إحداثيات. يستدعيه الخادم فقط، مرة واحدة في الثانية على "
+"الأكثر."
+
+#. module: innotexia_map_view
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_config_settings_view_form
+msgid "URL"
+msgstr "الرابط"
+
+#. module: innotexia_map_view
+#. odoo-python
+#: code:addons/innotexia_map_view/models/base.py:0
+msgid "Unknown coordinate field '%s'."
+msgstr "حقل إحداثيات غير معروف '%s'."
+
+#. module: innotexia_map_view
+#: model:res.groups,name:innotexia_map_view.group_map_view_user
+msgid "User"
+msgstr "مستخدم"
+
+#. module: innotexia_map_view
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_partner_view_form_inx_map
+msgid ""
+"Uses the geocoding service set in Settings (OpenStreetMap Nominatim by "
+"default)."
+msgstr ""
+"يستخدم خدمة الترميز الجغرافي المحددة في الإعدادات (OpenStreetMap Nominatim "
+"افتراضياً)."
+
+#. module: innotexia_map_view
+#: model:ir.model,name:innotexia_map_view.model_ir_ui_view
+msgid "View"
+msgstr "العرض"
+
+#. module: innotexia_map_view
+#: model:ir.model.fields,field_description:innotexia_map_view.field_ir_actions_act_window_view__view_mode
+#: model:ir.model.fields,field_description:innotexia_map_view.field_ir_ui_view__type
+msgid "View Type"
+msgstr "نوع العرض"
+
+#. module: innotexia_map_view
+#: model_terms:ir.ui.view,arch_db:innotexia_map_view.res_config_settings_view_form
+msgid "it@yourcompany.com"
+msgstr "it@yourcompany.com"
