@@ -1,0 +1,962 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-09 07:22+0000\n"
+"PO-Revision-Date: 2026-12-09 07:22+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#. module: innotexia_approvals
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_request_view_form
+msgid "<span>→</span>"
+msgstr "<span>←</span>"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__message_needaction
+msgid "Action Needed"
+msgstr "إجراء مطلوب"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_category__active
+msgid "Active"
+msgstr "نشط"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__activity_ids
+msgid "Activities"
+msgstr "الأنشطة"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "زخرفة استثناء النشاط"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__activity_state
+msgid "Activity State"
+msgstr "حالة النشاط"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "أيقونة نوع النشاط"
+
+#. module: innotexia_approvals
+#: model:ir.actions.act_window,name:innotexia_approvals.action_approval_request_all
+#: model:ir.ui.menu,name:innotexia_approvals.menu_approval_all
+msgid "All Requests"
+msgstr "كل الطلبات"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields.selection,name:innotexia_approvals.selection__innotexia_approval_category__approval_type__all
+msgid "All approvers"
+msgstr "كل الموافقين"
+
+#. module: innotexia_approvals
+#. odoo-python
+#: code:addons/innotexia_approvals/models/approval_request.py:0
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_category__has_amount
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__amount
+msgid "Amount"
+msgstr "المبلغ"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__has_amount
+msgid "Amount needed"
+msgstr "المبلغ مطلوب"
+
+#. module: innotexia_approvals
+#. odoo-python
+#: code:addons/innotexia_approvals/models/approval_category.py:0
+msgid "An approver can only appear once in '%s'."
+msgstr "لا يمكن أن يظهر الموافق إلا مرة واحدة في '%s'."
+
+#. module: innotexia_approvals
+#: model:ir.model.fields.selection,name:innotexia_approvals.selection__innotexia_approval_category__approval_type__any
+msgid "Any approver"
+msgstr "أي موافق"
+
+#. module: innotexia_approvals
+#: model:innotexia.approval.category,description:innotexia_approvals.category_other
+msgid "Any other request."
+msgstr "أي طلب آخر."
+
+#. module: innotexia_approvals
+#: model:mail.activity.type,name:innotexia_approvals.mail_activity_type_approval
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_category_view_form
+msgid "Approval"
+msgstr "الموافقة"
+
+#. module: innotexia_approvals
+#: model:ir.model,name:innotexia_approvals.model_innotexia_approval_approver
+msgid "Approval Approver"
+msgstr "موافق الطلب"
+
+#. module: innotexia_approvals
+#: model:ir.model,name:innotexia_approvals.model_innotexia_approval_category
+msgid "Approval Category"
+msgstr "فئة الموافقة"
+
+#. module: innotexia_approvals
+#: model:ir.model,name:innotexia_approvals.model_innotexia_approval_category_approver
+msgid "Approval Category Approver"
+msgstr "موافق فئة الموافقة"
+
+#. module: innotexia_approvals
+#: model:ir.model,name:innotexia_approvals.model_innotexia_approval_request
+msgid "Approval Request"
+msgstr "طلب موافقة"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_category__approval_type
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__approval_type
+msgid "Approval Type"
+msgstr "نوع الموافقة"
+
+#. module: innotexia_approvals
+#: model:innotexia.approval.category,description:innotexia_approvals.category_purchase
+msgid "Approval before buying equipment, software or services."
+msgstr "موافقة قبل شراء معدات أو برامج أو خدمات."
+
+#. module: innotexia_approvals
+#. odoo-python
+#: code:addons/innotexia_approvals/models/approval_request.py:0
+msgid "Approval requested: %s"
+msgstr "طلب موافقة: %s"
+
+#. module: innotexia_approvals
+#: model:ir.module.category,name:innotexia_approvals.module_category_approvals
+#: model:ir.ui.menu,name:innotexia_approvals.menu_approval_root
+msgid "Approvals"
+msgstr "الموافقات"
+
+#. module: innotexia_approvals
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_request_view_form
+msgid "Approve"
+msgstr "موافقة"
+
+#. module: innotexia_approvals
+#. odoo-python
+#: code:addons/innotexia_approvals/models/approval_request.py:0
+#: model:ir.model.fields.selection,name:innotexia_approvals.selection__innotexia_approval_approver__status__approved
+#: model:ir.model.fields.selection,name:innotexia_approvals.selection__innotexia_approval_request__state__approved
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_request_view_form
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_request_view_search
+msgid "Approved"
+msgstr "تمت الموافقة"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_approver__user_id
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_category_approver__user_id
+msgid "Approver"
+msgstr "الموافق"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_category__approver_line_ids
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__approver_ids
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_category_view_form
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_category_view_list
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_request_view_form
+msgid "Approvers"
+msgstr "الموافقون"
+
+#. module: innotexia_approvals
+#. odoo-python
+#: code:addons/innotexia_approvals/models/approval_approver.py:0
+msgid "Approvers can only be changed on draft requests."
+msgstr "لا يمكن تغيير الموافقين إلا في الطلبات المسودة."
+
+#. module: innotexia_approvals
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_category_view_form
+msgid "Archived"
+msgstr "مؤرشف"
+
+#. module: innotexia_approvals
+#: model_terms:ir.actions.act_window,help:innotexia_approvals.action_approval_dashboard
+msgid ""
+"Ask your Approvals manager to create categories (Expense, Purchase, Time "
+"Off...)."
+msgstr "اطلب من مسؤول الموافقات إنشاء الفئات (مصروف، شراء، إجازة...)."
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__message_attachment_count
+msgid "Attachment Count"
+msgstr "عدد المرفقات"
+
+#. module: innotexia_approvals
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_request_view_form
+msgid "Back to draft"
+msgstr "إعادة إلى مسودة"
+
+#. module: innotexia_approvals
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_request_view_form
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.refuse_wizard_view_form
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields.selection,name:innotexia_approvals.selection__innotexia_approval_approver__status__cancel
+#: model:ir.model.fields.selection,name:innotexia_approvals.selection__innotexia_approval_request__state__cancel
+msgid "Cancelled"
+msgstr "ملغى"
+
+#. module: innotexia_approvals
+#: model:ir.actions.act_window,name:innotexia_approvals.action_approval_category
+#: model:ir.ui.menu,name:innotexia_approvals.menu_approval_categories
+msgid "Categories"
+msgstr "الفئات"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_category_approver__category_id
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__category_id
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_category_view_kanban
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_request_view_search
+msgid "Category"
+msgstr "الفئة"
+
+#. module: innotexia_approvals
+#: model_terms:ir.actions.act_window,help:innotexia_approvals.action_approval_category
+msgid ""
+"Choose who approves, in which order, and which information the requester "
+"must give."
+msgstr ""
+"اختر من يوافق، وبأي ترتيب، وما المعلومات التي يجب أن يقدمها مقدم الطلب."
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_category__color
+msgid "Color"
+msgstr "اللون"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_approver__comment
+msgid "Comment"
+msgstr "تعليق"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_approver__company_id
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_category__company_id
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: innotexia_approvals
+#: model:ir.ui.menu,name:innotexia_approvals.menu_approval_config
+msgid "Configuration"
+msgstr "التهيئة"
+
+#. module: innotexia_approvals
+#: model:res.groups,comment:innotexia_approvals.group_approval_manager
+msgid "Configures categories and sees all requests."
+msgstr "يهيئ الفئات ويرى كل الطلبات."
+
+#. module: innotexia_approvals
+#: model_terms:ir.actions.act_window,help:innotexia_approvals.action_approval_category
+msgid "Create an approval category"
+msgstr "أنشئ فئة موافقة"
+
+#. module: innotexia_approvals
+#: model_terms:ir.actions.act_window,help:innotexia_approvals.action_approval_request_mine
+msgid "Create your first approval request"
+msgstr "أنشئ أول طلب موافقة"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_approver__create_uid
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_category__create_uid
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_category_approver__create_uid
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_refuse_wizard__create_uid
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_approver__create_date
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_category__create_date
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_category_approver__create_date
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_refuse_wizard__create_date
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__create_date
+msgid "Created on"
+msgstr "أنشئ في"
+
+#. module: innotexia_approvals
+#: model:res.groups,comment:innotexia_approvals.group_approval_user
+msgid "Creates requests, sees own requests and those to approve."
+msgstr "ينشئ الطلبات، ويرى طلباته والطلبات التي عليه الموافقة عليها."
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__currency_id
+msgid "Currency"
+msgstr "العملة"
+
+#. module: innotexia_approvals
+#. odoo-python
+#: code:addons/innotexia_approvals/models/approval_request.py:0
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_category__has_date
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__date
+msgid "Date"
+msgstr "التاريخ"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__date_submitted
+msgid "Date Submitted"
+msgstr "تاريخ التقديم"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__has_date
+msgid "Date needed"
+msgstr "التاريخ مطلوب"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_approver__decision_date
+msgid "Decision Date"
+msgstr "تاريخ القرار"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__date_decided
+msgid "Decision date"
+msgstr "تاريخ القرار"
+
+#. module: innotexia_approvals
+#. odoo-python
+#: code:addons/innotexia_approvals/models/approval_approver.py:0
+msgid "Decisions can only be recorded with the Approve and Refuse buttons."
+msgstr "لا تُسجَّل القرارات إلا بزرّي الموافقة والرفض."
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_category__description
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__description
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_category_view_form
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_request_view_form
+msgid "Description"
+msgstr "الوصف"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_approver__display_name
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_category__display_name
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_category_approver__display_name
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_refuse_wizard__display_name
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__display_name
+msgid "Display Name"
+msgstr "الاسم المعروض"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_category__has_document
+msgid "Document"
+msgstr "المستند"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__has_document
+msgid "Document needed"
+msgstr "المستند مطلوب"
+
+#. module: innotexia_approvals
+#. odoo-python
+#: code:addons/innotexia_approvals/models/approval_request.py:0
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__attachment_count
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_request_view_form
+msgid "Documents"
+msgstr "المستندات"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields.selection,name:innotexia_approvals.selection__innotexia_approval_request__state__draft
+msgid "Draft"
+msgstr "مسودة"
+
+#. module: innotexia_approvals
+#: model:innotexia.approval.category,name:innotexia_approvals.category_expense
+msgid "Expense"
+msgstr "مصروف"
+
+#. module: innotexia_approvals
+#: model_terms:ir.actions.act_window,help:innotexia_approvals.action_approval_request_mine
+msgid ""
+"Expense, purchase, time off... choose a category, fill the request and "
+"submit it."
+msgstr "مصروف، شراء، إجازة... اختر فئة، واملأ الطلب ثم قدّمه."
+
+#. module: innotexia_approvals
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.refuse_wizard_view_form
+msgid "Explain why the request is refused"
+msgstr "اشرح سبب رفض الطلب"
+
+#. module: innotexia_approvals
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_request_view_form
+msgid "Explain your request"
+msgstr "اشرح طلبك"
+
+#. module: innotexia_approvals
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_category_view_form
+msgid "Fields of the request"
+msgstr "حقول الطلب"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__message_follower_ids
+msgid "Followers"
+msgstr "المتابعون"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "المتابعون (الشركاء)"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,help:innotexia_approvals.field_innotexia_approval_category__icon
+msgid "Font Awesome icon class, e.g. fa-money."
+msgstr "فئة أيقونة Font Awesome، مثل fa-money."
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,help:innotexia_approvals.field_innotexia_approval_request__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "أيقونة Font Awesome مثل fa-tasks"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__date_start
+msgid "From"
+msgstr "من"
+
+#. module: innotexia_approvals
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_request_view_search
+msgid "Group By"
+msgstr "تجميع حسب"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__has_message
+msgid "Has Message"
+msgstr "توجد رسالة"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_approver__id
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_category__id
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_category_approver__id
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_refuse_wizard__id
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__id
+msgid "ID"
+msgstr "المعرّف"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_category__icon
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__activity_exception_icon
+msgid "Icon"
+msgstr "الأيقونة"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,help:innotexia_approvals.field_innotexia_approval_request__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "أيقونة تشير إلى نشاط استثنائي."
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,help:innotexia_approvals.field_innotexia_approval_request__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "إذا كان محدداً، فالرسائل الجديدة تتطلب انتباهك."
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,help:innotexia_approvals.field_innotexia_approval_request__message_has_error
+#: model:ir.model.fields,help:innotexia_approvals.field_innotexia_approval_request__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "إذا كان محدداً، فبعض الرسائل بها خطأ في التسليم."
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__message_is_follower
+msgid "Is Follower"
+msgstr "متابِع"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__is_owner
+msgid "Is Owner"
+msgstr "المالك"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_approver__write_uid
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_category__write_uid
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_category_approver__write_uid
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_refuse_wizard__write_uid
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_approver__write_date
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_category__write_date
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_category_approver__write_date
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_refuse_wizard__write_date
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: innotexia_approvals
+#: model:innotexia.approval.category,description:innotexia_approvals.category_time_off
+msgid "Leave, holidays or remote-work days."
+msgstr "إجازة أو عطل أو أيام عمل عن بُعد."
+
+#. module: innotexia_approvals
+#: model:res.groups,name:innotexia_approvals.group_approval_manager
+msgid "Manager"
+msgstr "مسؤول"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__message_has_error
+msgid "Message Delivery error"
+msgstr "خطأ في تسليم الرسالة"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__message_ids
+msgid "Messages"
+msgstr "الرسائل"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "موعد نشاطي النهائي"
+
+#. module: innotexia_approvals
+#: model:ir.actions.act_window,name:innotexia_approvals.action_approval_request_mine
+#: model:ir.ui.menu,name:innotexia_approvals.menu_approval_mine
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_request_view_search
+msgid "My Requests"
+msgstr "طلباتي"
+
+#. module: innotexia_approvals
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_category_view_kanban
+msgid "My requests"
+msgstr "طلباتي"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_category__name
+msgid "Name"
+msgstr "الاسم"
+
+#. module: innotexia_approvals
+#. odoo-python
+#: code:addons/innotexia_approvals/models/approval_request.py:0
+msgid "New"
+msgstr "جديد"
+
+#. module: innotexia_approvals
+#: model:ir.actions.act_window,name:innotexia_approvals.action_approval_dashboard
+#: model:ir.ui.menu,name:innotexia_approvals.menu_approval_dashboard
+msgid "New Request"
+msgstr "طلب جديد"
+
+#. module: innotexia_approvals
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_category_view_kanban
+msgid "New request"
+msgstr "طلب جديد"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "الموعد النهائي للنشاط التالي"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__activity_summary
+msgid "Next Activity Summary"
+msgstr "ملخص النشاط التالي"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__activity_type_id
+msgid "Next Activity Type"
+msgstr "نوع النشاط التالي"
+
+#. module: innotexia_approvals
+#: model_terms:ir.actions.act_window,help:innotexia_approvals.action_approval_dashboard
+msgid "No approval category yet"
+msgstr "لا توجد فئة موافقة بعد"
+
+#. module: innotexia_approvals
+#: model_terms:ir.actions.act_window,help:innotexia_approvals.action_approval_request_all
+msgid "No approval request yet"
+msgstr "لا يوجد طلب موافقة بعد"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields.selection,name:innotexia_approvals.selection__innotexia_approval_category__has_amount__no
+#: model:ir.model.fields.selection,name:innotexia_approvals.selection__innotexia_approval_category__has_date__no
+#: model:ir.model.fields.selection,name:innotexia_approvals.selection__innotexia_approval_category__has_document__no
+#: model:ir.model.fields.selection,name:innotexia_approvals.selection__innotexia_approval_category__has_period__no
+msgid "None"
+msgstr "لا شيء"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields.selection,name:innotexia_approvals.selection__innotexia_approval_approver__status__new
+msgid "Not yet"
+msgstr "ليس بعد"
+
+#. module: innotexia_approvals
+#: model_terms:ir.actions.act_window,help:innotexia_approvals.action_approval_request_to_review
+msgid "Nothing to approve"
+msgstr "لا شيء للموافقة عليه"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__message_needaction_counter
+msgid "Number of Actions"
+msgstr "عدد الإجراءات"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__message_has_error_counter
+msgid "Number of errors"
+msgstr "عدد الأخطاء"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,help:innotexia_approvals.field_innotexia_approval_request__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "عدد الرسائل التي تتطلب إجراءً"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,help:innotexia_approvals.field_innotexia_approval_request__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "عدد الرسائل التي بها خطأ في التسليم"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields.selection,name:innotexia_approvals.selection__innotexia_approval_category__approval_type__sequential
+msgid "One after another"
+msgstr "واحداً تلو الآخر"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,help:innotexia_approvals.field_innotexia_approval_category__approval_type
+#: model:ir.model.fields,help:innotexia_approvals.field_innotexia_approval_request__approval_type
+msgid ""
+"One after another: each approver decides in turn.\n"
+"All approvers: everyone must approve.\n"
+"Any approver: the first approval is enough."
+msgstr ""
+"واحداً تلو الآخر: يقرر كل موافق بدوره. كل الموافقين: يجب أن يوافق الجميع. أي"
+" موافق: تكفي أول موافقة."
+
+#. module: innotexia_approvals
+#. odoo-python
+#: code:addons/innotexia_approvals/models/approval_request.py:0
+msgid "Only draft or cancelled requests can be deleted."
+msgstr "لا يمكن حذف إلا الطلبات المسودة أو الملغاة."
+
+#. module: innotexia_approvals
+#. odoo-python
+#: code:addons/innotexia_approvals/models/approval_request.py:0
+msgid "Only draft requests can be modified. Withdraw the request first."
+msgstr "لا يمكن تعديل إلا الطلبات المسودة. اسحب الطلب أولاً."
+
+#. module: innotexia_approvals
+#. odoo-python
+#: code:addons/innotexia_approvals/models/approval_request.py:0
+msgid "Only the requester can cancel this request."
+msgstr "مقدم الطلب وحده يمكنه إلغاء هذا الطلب."
+
+#. module: innotexia_approvals
+#. odoo-python
+#: code:addons/innotexia_approvals/models/approval_request.py:0
+msgid "Only the requester can reset this request."
+msgstr "مقدم الطلب وحده يمكنه إعادة هذا الطلب."
+
+#. module: innotexia_approvals
+#. odoo-python
+#: code:addons/innotexia_approvals/models/approval_request.py:0
+msgid "Only the requester can submit this request."
+msgstr "مقدم الطلب وحده يمكنه تقديم هذا الطلب."
+
+#. module: innotexia_approvals
+#. odoo-python
+#: code:addons/innotexia_approvals/models/approval_request.py:0
+msgid "Only the requester can withdraw this request."
+msgstr "مقدم الطلب وحده يمكنه سحب هذا الطلب."
+
+#. module: innotexia_approvals
+#: model:ir.model.fields.selection,name:innotexia_approvals.selection__innotexia_approval_category__has_amount__optional
+#: model:ir.model.fields.selection,name:innotexia_approvals.selection__innotexia_approval_category__has_date__optional
+#: model:ir.model.fields.selection,name:innotexia_approvals.selection__innotexia_approval_category__has_document__optional
+#: model:ir.model.fields.selection,name:innotexia_approvals.selection__innotexia_approval_category__has_period__optional
+msgid "Optional"
+msgstr "اختياري"
+
+#. module: innotexia_approvals
+#: model:innotexia.approval.category,name:innotexia_approvals.category_other
+msgid "Other"
+msgstr "أخرى"
+
+#. module: innotexia_approvals
+#. odoo-python
+#: code:addons/innotexia_approvals/models/approval_request.py:0
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_category__has_period
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_request_view_form
+msgid "Period"
+msgstr "الفترة"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__has_period
+msgid "Period needed"
+msgstr "الفترة مطلوبة"
+
+#. module: innotexia_approvals
+#. odoo-python
+#: code:addons/innotexia_approvals/models/approval_request.py:0
+msgid "Please add at least one approver."
+msgstr "يرجى إضافة موافق واحد على الأقل."
+
+#. module: innotexia_approvals
+#. odoo-python
+#: code:addons/innotexia_approvals/models/approval_request.py:0
+msgid "Please attach at least one document (paperclip in the chatter)."
+msgstr "يرجى إرفاق مستند واحد على الأقل (مشبك الورق في المحادثة)."
+
+#. module: innotexia_approvals
+#. odoo-python
+#: code:addons/innotexia_approvals/models/approval_request.py:0
+msgid "Please fill in: %s"
+msgstr "يرجى ملء: %s"
+
+#. module: innotexia_approvals
+#. odoo-python
+#: code:addons/innotexia_approvals/models/approval_request.py:0
+msgid "Please give a reason for the refusal."
+msgstr "يرجى ذكر سبب الرفض."
+
+#. module: innotexia_approvals
+#: model:innotexia.approval.category,name:innotexia_approvals.category_purchase
+msgid "Purchase"
+msgstr "شراء"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_refuse_wizard__reason
+msgid "Reason"
+msgstr "السبب"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__name
+msgid "Reference"
+msgstr "المرجع"
+
+#. module: innotexia_approvals
+#. odoo-python
+#: code:addons/innotexia_approvals/models/approval_request.py:0
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_request_view_form
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.refuse_wizard_view_form
+msgid "Refuse"
+msgstr "رفض"
+
+#. module: innotexia_approvals
+#: model:ir.model,name:innotexia_approvals.model_innotexia_approval_refuse_wizard
+msgid "Refuse an Approval Request"
+msgstr "رفض طلب موافقة"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields.selection,name:innotexia_approvals.selection__innotexia_approval_approver__status__refused
+#: model:ir.model.fields.selection,name:innotexia_approvals.selection__innotexia_approval_request__state__refused
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_request_view_form
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_request_view_search
+msgid "Refused"
+msgstr "مرفوض"
+
+#. module: innotexia_approvals
+#: model:innotexia.approval.category,description:innotexia_approvals.category_expense
+msgid "Reimbursement of a business expense (receipt required)."
+msgstr "استرداد مصروف عمل (الإيصال مطلوب)."
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_approver__request_id
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_refuse_wizard__request_id
+msgid "Request"
+msgstr "الطلب"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_category__request_count
+msgid "Request Count"
+msgstr "عدد الطلبات"
+
+#. module: innotexia_approvals
+#. odoo-python
+#: code:addons/innotexia_approvals/models/approval_request.py:0
+msgid "Request approved."
+msgstr "تمت الموافقة على الطلب."
+
+#. module: innotexia_approvals
+#. odoo-python
+#: code:addons/innotexia_approvals/models/approval_request.py:0
+msgid "Request refused by %(user)s: %(reason)s"
+msgstr "رفض %(user)s الطلب: %(reason)s"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__request_owner_id
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_request_view_search
+msgid "Requested by"
+msgstr "مقدم الطلب"
+
+#. module: innotexia_approvals
+#: model_terms:ir.actions.act_window,help:innotexia_approvals.action_approval_request_to_review
+msgid "Requests waiting for your decision appear here."
+msgstr "تظهر هنا الطلبات التي تنتظر قرارك."
+
+#. module: innotexia_approvals
+#: model:ir.model.fields.selection,name:innotexia_approvals.selection__innotexia_approval_category__has_amount__required
+#: model:ir.model.fields.selection,name:innotexia_approvals.selection__innotexia_approval_category__has_date__required
+#: model:ir.model.fields.selection,name:innotexia_approvals.selection__innotexia_approval_category__has_document__required
+#: model:ir.model.fields.selection,name:innotexia_approvals.selection__innotexia_approval_category__has_period__required
+msgid "Required"
+msgstr "إلزامي"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__activity_user_id
+msgid "Responsible User"
+msgstr "المستخدم المسؤول"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "خطأ في تسليم الرسائل القصيرة"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_approver__sequence
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_category__sequence
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_category_approver__sequence
+msgid "Sequence"
+msgstr "التسلسل"
+
+#. module: innotexia_approvals
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_category_view_form
+msgid "Shown on the dashboard card"
+msgstr "يظهر على بطاقة لوحة المعلومات"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__state
+msgid "State"
+msgstr "الحالة"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_approver__status
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_request_view_search
+msgid "Status"
+msgstr "الحالة"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,help:innotexia_approvals.field_innotexia_approval_request__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"الحالة حسب الأنشطة\n"
+"متأخرة: تجاوز تاريخ الاستحقاق\n"
+"اليوم: تاريخ النشاط هو اليوم\n"
+"مخطط لها: أنشطة مستقبلية."
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__title
+msgid "Subject"
+msgstr "الموضوع"
+
+#. module: innotexia_approvals
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_request_view_search
+msgid "Submission date"
+msgstr "تاريخ التقديم"
+
+#. module: innotexia_approvals
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_request_view_form
+msgid "Submit"
+msgstr "تقديم"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields.selection,name:innotexia_approvals.selection__innotexia_approval_request__state__pending
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_request_view_search
+msgid "Submitted"
+msgstr "مقدَّم"
+
+#. module: innotexia_approvals
+#. odoo-python
+#: code:addons/innotexia_approvals/models/approval_request.py:0
+msgid "The end of the period must be after its start."
+msgstr "يجب أن تكون نهاية الفترة بعد بدايتها."
+
+#. module: innotexia_approvals
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_request_view_form
+msgid ""
+"This category requires a document: attach it with the paperclip in the "
+"chatter before submitting."
+msgstr "تتطلب هذه الفئة مستنداً: أرفقه بمشبك الورق في المحادثة قبل التقديم."
+
+#. module: innotexia_approvals
+#: model:innotexia.approval.category,name:innotexia_approvals.category_time_off
+msgid "Time Off"
+msgstr "إجازة"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__date_end
+msgid "To"
+msgstr "إلى"
+
+#. module: innotexia_approvals
+#: model:ir.actions.act_window,name:innotexia_approvals.action_approval_request_to_review
+#: model:ir.ui.menu,name:innotexia_approvals.menu_approval_review
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_request_view_search
+msgid "To Review"
+msgstr "للمراجعة"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_category__to_review_count
+msgid "To Review Count"
+msgstr "عدد الطلبات للمراجعة"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields.selection,name:innotexia_approvals.selection__innotexia_approval_approver__status__waiting
+#: model:mail.activity.type,summary:innotexia_approvals.mail_activity_type_approval
+msgid "To approve"
+msgstr "للموافقة"
+
+#. module: innotexia_approvals
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_request_view_list
+msgid "Total"
+msgstr "المجموع"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,help:innotexia_approvals.field_innotexia_approval_request__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "نوع النشاط الاستثنائي في السجل."
+
+#. module: innotexia_approvals
+#. odoo-python
+#: code:addons/innotexia_approvals/models/approval_request.py:0
+msgid "Unsupported search on 'can approve'."
+msgstr "بحث غير مدعوم على 'can approve'."
+
+#. module: innotexia_approvals
+#: model:res.groups,name:innotexia_approvals.group_approval_user
+msgid "User"
+msgstr "المستخدم"
+
+#. module: innotexia_approvals
+#: model:ir.model.fields,field_description:innotexia_approvals.field_innotexia_approval_request__user_can_approve
+msgid "User Can Approve"
+msgstr "يمكن للمستخدم الموافقة"
+
+#. module: innotexia_approvals
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_request_view_form
+msgid "Withdraw"
+msgstr "سحب"
+
+#. module: innotexia_approvals
+#. odoo-python
+#: code:addons/innotexia_approvals/models/approval_request.py:0
+msgid "You cannot decide on request %s."
+msgstr "لا يمكنك اتخاذ قرار بشأن الطلب %s."
+
+#. module: innotexia_approvals
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_request_view_form
+msgid "e.g. New laptop for the sales team"
+msgstr "مثال: حاسوب محمول جديد لفريق المبيعات"
+
+#. module: innotexia_approvals
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_category_view_form
+msgid "e.g. Travel"
+msgstr "مثال: سفر"
+
+#. module: innotexia_approvals
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_category_view_form
+msgid "fa-plane"
+msgstr "fa-plane"
+
+#. module: innotexia_approvals
+#: model_terms:ir.ui.view,arch_db:innotexia_approvals.approval_category_view_kanban
+msgid "to review"
+msgstr "للمراجعة"
