@@ -1,6 +1,6 @@
 {
     "name": "Map View for Community",
-    "version": "19.0.1.0.1",
+    "version": "19.0.1.0.2",
     "summary": "OpenStreetMap view for contacts and any model with an address or coordinates",
     "description": "See static/description/index.html",
     "author": "Innotexia",

@@ -1,6 +1,6 @@
 {
     "name": "Approvals for Community",
-    "version": "19.0.1.0.1",
+    "version": "19.0.1.0.2",
     "summary": "Approval requests with multi-level approvers, kanban, activities and full history",
     "description": "See static/description/index.html",
     "author": "Innotexia",

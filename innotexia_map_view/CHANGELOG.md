@@ -2,6 +2,9 @@
 
 All notable changes to this module are documented here.
 
+## 19.0.1.0.2 — 2026-12-10
+- Arabic translation (100 %), store page in English, French and Arabic, Arabic screenshot.
+
 ## 19.0.1.0.1 — 2026-12-10
 - Store page: animated trilingual demo (EN / FR / AR); special characters written as HTML entities.
 
