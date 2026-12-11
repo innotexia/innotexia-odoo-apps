@@ -61,6 +61,13 @@ Author: Innotexia
 
 License: LGPL-3
 
+WhatsApp option
+===============
+
+The paid add-on *WhatsApp Appointment Reminders* (``innotexia_appointment_whatsapp``, 10 USD) also sends
+the confirmation, the reminder and the cancellation on WhatsApp, in the customer's language, with the
+link to move or cancel. No Meta account: the company's phone is linked by QR code.
+
 Support
 =======
 
