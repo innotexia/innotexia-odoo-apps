@@ -2,6 +2,11 @@
 
 All notable changes to this module are documented here.
 
+## [19.0.1.0.1] - 2026-12-11
+
+### Fixed
+- Store page: the animated demo was not shown (file in the wrong folder).
+
 ## [19.0.1.0.0] - 2026-12-11
 
 ### Added
