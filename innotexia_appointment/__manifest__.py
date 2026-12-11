@@ -1,6 +1,6 @@
 {
     "name": "Appointments for Community",
-    "version": "18.0.1.0.1",
+    "version": "18.0.1.0.2",
     "summary": "Online booking for Community: free slots, staff and rooms, no double booking, reminders",
     "description": "See static/description/index.html",
     "author": "Innotexia",
