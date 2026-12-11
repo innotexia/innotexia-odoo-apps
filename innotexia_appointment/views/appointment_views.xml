@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_appointment_calendar" model="ir.ui.view">
+        <field name="name">innotexia.appointment.calendar</field>
+        <field name="model">innotexia.appointment</field>
+        <field name="arch" type="xml">
+            <calendar string="Appointments" date_start="start" date_stop="stop" color="resource_id" mode="week"
+                      quick_create="0" event_open_popup="1">
+                <field name="customer_name"/>
+                <field name="type_id" filters="1"/>
+                <field name="resource_id" filters="1"/>
+                <field name="state"/>
+                <field name="phone"/>
+            </calendar>
+        </field>
+    </record>
+
+    <record id="view_appointment_list" model="ir.ui.view">
+        <field name="name">innotexia.appointment.list</field>
+        <field name="model">innotexia.appointment</field>
+        <field name="arch" type="xml">
+            <tree decoration-muted="state in ('cancelled', 'no_show')" decoration-info="state == 'pending'">
+                <field name="name"/>
+                <field name="start"/>
+                <field name="stop" optional="hide"/>
+                <field name="customer_name"/>
+                <field name="phone" optional="show"/>
+                <field name="email" optional="hide"/>
+                <field name="type_id"/>
+                <field name="resource_id"/>
+                <field name="state" widget="badge" decoration-success="state == 'confirmed'"
+                       decoration-info="state == 'pending'" decoration-danger="state == 'no_show'"
+                       decoration-muted="state in ('cancelled', 'done')"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_appointment_kanban" model="ir.ui.view">
+        <field name="name">innotexia.appointment.kanban</field>
+        <field name="model">innotexia.appointment</field>
+        <field name="arch" type="xml">
+            <kanban default_group_by="state" quick_create="0" class="o_kanban_small_column">
+                <field name="state"/>
+                <field name="color"/>
+                <templates>
+                    <t t-name="kanban-box">
+                        <div class="oe_kanban_global_click">
+                            <div class="d-flex justify-content-between">
+                                <field name="customer_name" class="fw-bold"/>
+                                <field name="name" class="text-muted small"/>
+                            </div>
+                            <div><field name="type_id"/></div>
+                            <div class="text-muted"><field name="start"/></div>
+                            <div class="d-flex justify-content-between mt-1">
+                                <field name="resource_id"/>
+                                <field name="phone"/>
+                            </div>
+                        </div>
+                    </t>
+                </templates>
+            </kanban>
+        </field>
+    </record>
+
+    <record id="view_appointment_form" model="ir.ui.view">
+        <field name="name">innotexia.appointment.form</field>
+        <field name="model">innotexia.appointment</field>
+        <field name="arch" type="xml">
+            <form string="Appointment">
+                <header>
+                    <button name="action_confirm" type="object" string="Confirm" class="btn-primary"
+                            invisible="state != 'pending'"/>
+                    <button name="action_done" type="object" string="Done" class="btn-primary"
+                            invisible="state != 'confirmed'"/>
+                    <button name="action_send_confirmation" type="object" string="Send by email"
+                            invisible="state not in ('pending', 'confirmed') or not email"/>
+                    <button name="action_no_show" type="object" string="No show"
+                            invisible="state not in ('pending', 'confirmed')"/>
+                    <button name="action_cancel" type="object" string="Cancel"
+                            invisible="state not in ('pending', 'confirmed')"/>
+                    <button name="action_reset" type="object" string="Reset to pending"
+                            invisible="state not in ('cancelled', 'no_show', 'done')"/>
+                    <field name="state" widget="statusbar" statusbar_visible="pending,confirmed,done"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                    </div>
+                    <group>
+                        <group string="Appointment">
+                            <field name="type_id" options="{'no_create': True}"/>
+                            <field name="allowed_resource_ids" invisible="1"/>
+                            <field name="resource_id" options="{'no_create': True}"/>
+                            <field name="start"/>
+                            <field name="stop"/>
+                            <field name="location" invisible="not location"/>
+                            <field name="event_id" invisible="not event_id"/>
+                        </group>
+                        <group string="Customer">
+                            <field name="partner_id"/>
+                            <field name="customer_name"/>
+                            <field name="email" widget="email"/>
+                            <field name="phone" widget="phone"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                        </group>
+                    </group>
+                    <label for="notes"/>
+                    <field name="notes" placeholder="Message left by the customer when booking"/>
+                </sheet>
+                <div class="oe_chatter">
+                    <field name="message_follower_ids"/>
+                    <field name="activity_ids"/>
+                    <field name="message_ids"/>
+                </div>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_appointment_search" model="ir.ui.view">
+        <field name="name">innotexia.appointment.search</field>
+        <field name="model">innotexia.appointment</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="customer_name"/>
+                <field name="name"/>
+                <field name="partner_id"/>
+                <field name="type_id"/>
+                <field name="resource_id"/>
+                <filter name="my" string="My appointments" domain="[('user_id', '=', uid)]"/>
+                <separator/>
+                <filter name="upcoming" string="Upcoming"
+                        domain="[('start', '&gt;=', context_today().strftime('%Y-%m-%d')), ('state', 'in', ('pending', 'confirmed'))]"/>
+                <filter name="to_confirm" string="To confirm" domain="[('state', '=', 'pending')]"/>
+                <filter name="today" string="Today"
+                        domain="[('start', '&gt;=', context_today().strftime('%Y-%m-%d')), ('start', '&lt;', (context_today() + relativedelta(days=1)).strftime('%Y-%m-%d'))]"/>
+                <separator/>
+                <filter name="active_states" string="Not cancelled" domain="[('state', '!=', 'cancelled')]"/>
+                <group expand="0" string="Group By">
+                    <filter name="group_type" string="Type" context="{'group_by': 'type_id'}"/>
+                    <filter name="group_resource" string="Resource" context="{'group_by': 'resource_id'}"/>
+                    <filter name="group_state" string="Status" context="{'group_by': 'state'}"/>
+                    <filter name="group_day" string="Day" context="{'group_by': 'start:day'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_appointment" model="ir.actions.act_window">
+        <field name="name">Appointments</field>
+        <field name="res_model">innotexia.appointment</field>
+        <field name="view_mode">calendar,tree,kanban,form</field>
+        <field name="context">{'search_default_active_states': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No appointment yet</p>
+            <p>Share the booking link of an appointment type: your customers pick a free time, and it appears here
+                and in the calendar of the person who takes it.</p>
+        </field>
+    </record>
+
+    <record id="view_appointment_type_list" model="ir.ui.view">
+        <field name="name">innotexia.appointment.type.list</field>
+        <field name="model">innotexia.appointment.type</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="duration" widget="float_time"/>
+                <field name="resource_ids" widget="many2many_tags"/>
+                <field name="published" widget="boolean_toggle"/>
+                <field name="appointment_count"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_appointment_type_form" model="ir.ui.view">
+        <field name="name">innotexia.appointment.type.form</field>
+        <field name="model">innotexia.appointment.type</field>
+        <field name="arch" type="xml">
+            <form string="Appointment type">
+                <header>
+                    <button name="action_open_booking_page" type="object" string="Open the booking page"
+                            class="btn-primary" invisible="not published or not id"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_view_appointments" type="object" class="oe_stat_button" icon="fa-calendar">
+                            <field name="appointment_count" widget="statinfo" string="Upcoming"/>
+                        </button>
+                    </div>
+                    <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger" invisible="active"/>
+                    <field name="active" invisible="1"/>
+                    <div class="oe_title">
+                        <label for="name"/>
+                        <h1><field name="name" placeholder="e.g. Consultation"/></h1>
+                    </div>
+                    <group>
+                        <group string="Booking">
+                            <field name="duration" widget="float_time"/>
+                            <field name="slot_interval" widget="float_time"/>
+                            <field name="buffer_minutes"/>
+                            <field name="min_notice_hours"/>
+                            <field name="max_days"/>
+                            <field name="tz"/>
+                        </group>
+                        <group string="Customers">
+                            <field name="published"/>
+                            <field name="booking_url" widget="CopyClipboardChar" invisible="not published or not id"/>
+                            <field name="confirm_mode" widget="radio"/>
+                            <field name="assign_mode" widget="radio"/>
+                            <field name="reminder_hours"/>
+                            <field name="location"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Resources and opening hours" name="availability">
+                            <field name="resource_ids" widget="many2many_tags" options="{'color_field': 'color'}"
+                                   placeholder="Who or what takes this appointment?"/>
+                            <field name="slot_ids">
+                                <tree editable="bottom">
+                                    <field name="weekday"/>
+                                    <field name="hour_from" widget="float_time"/>
+                                    <field name="hour_to" widget="float_time"/>
+                                </tree>
+                            </field>
+                        </page>
+                        <page string="Description" name="description">
+                            <field name="description" placeholder="Shown to customers on the booking page"/>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_appointment_type" model="ir.actions.act_window">
+        <field name="name">Appointment types</field>
+        <field name="res_model">innotexia.appointment.type</field>
+        <field name="view_mode">tree,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Create your first appointment type</p>
+            <p>Set a duration, who takes it and the opening hours, then share its booking link.</p>
+        </field>
+    </record>
+
+    <record id="view_appointment_resource_list" model="ir.ui.view">
+        <field name="name">innotexia.appointment.resource.list</field>
+        <field name="model">innotexia.appointment.resource</field>
+        <field name="arch" type="xml">
+            <tree editable="bottom">
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="kind"/>
+                <field name="user_id"/>
+                <field name="description" optional="show"/>
+                <field name="type_ids" widget="many2many_tags" optional="show"/>
+                <field name="color" widget="color_picker" optional="hide"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                <field name="active" column_invisible="1"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_appointment_resource_search" model="ir.ui.view">
+        <field name="name">innotexia.appointment.resource.search</field>
+        <field name="model">innotexia.appointment.resource</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="user_id"/>
+                <filter name="archived" string="Archived" domain="[('active', '=', False)]"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_appointment_resource" model="ir.actions.act_window">
+        <field name="name">Resources</field>
+        <field name="res_model">innotexia.appointment.resource</field>
+        <field name="view_mode">tree</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Add the people, rooms or equipment that take appointments</p>
+            <p>Link a person to a user: the busy events of their calendar block their free times.</p>
+        </field>
+    </record>
+</odoo>
