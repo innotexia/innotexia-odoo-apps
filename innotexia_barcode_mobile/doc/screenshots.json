@@ -1,0 +1,374 @@
+{
+  "viewport": [
+    1440,
+    900
+  ],
+  "steps": [
+    {
+      "goto": "/odoo/apps"
+    },
+    {
+      "wait": ".o_searchview_input"
+    },
+    {
+      "fill": [
+        ".o_searchview_input",
+        "Mobile Barcode for Community"
+      ]
+    },
+    {
+      "key": "Enter"
+    },
+    {
+      "sleep": 2
+    },
+    {
+      "highlight": ".o_kanban_record button[name='button_immediate_install']"
+    },
+    {
+      "shot": "install_01"
+    },
+    {
+      "click": ".o_kanban_record button[name='button_immediate_install']"
+    },
+    {
+      "sleep": 40
+    },
+    {
+      "goto": "/odoo"
+    },
+    {
+      "wait": ".o_main_navbar",
+      "timeout": 120
+    },
+    {
+      "goto": "/odoo/action-stock.action_stock_config_settings"
+    },
+    {
+      "wait": "#barcode_mobile_allow_extra",
+      "timeout": 60
+    },
+    {
+      "eval": "document.querySelector('#barcode_mobile_allow_extra').scrollIntoView({block: 'center'})"
+    },
+    {
+      "sleep": 1
+    },
+    {
+      "highlight": "#barcode_mobile_allow_extra"
+    },
+    {
+      "shot": "config_01"
+    },
+    {
+      "goto": "/odoo/action-stock.action_picking_tree_all"
+    },
+    {
+      "wait": ".o_data_row"
+    },
+    {
+      "click_text": [
+        ".o_data_row td",
+        "PO-DEMO-0042"
+      ]
+    },
+    {
+      "wait": ".o_form_view button[name='action_open_barcode_mobile']"
+    },
+    {
+      "sleep": 1
+    },
+    {
+      "highlight": ".o_form_view button[name='action_open_barcode_mobile']"
+    },
+    {
+      "shot": "config_02"
+    },
+    {
+      "viewport": [
+        390,
+        844,
+        true
+      ]
+    },
+    {
+      "goto": "/odoo/action-innotexia_barcode_mobile.action_barcode_mobile"
+    },
+    {
+      "wait": ".o_ibm_tile"
+    },
+    {
+      "sleep": 1.5
+    },
+    {
+      "shot": "usage_01"
+    },
+    {
+      "click": ".o_ibm_tile_in"
+    },
+    {
+      "wait": ".o_ibm_card"
+    },
+    {
+      "sleep": 1
+    },
+    {
+      "shot": "usage_02"
+    },
+    {
+      "click_text": [
+        ".o_ibm_card",
+        "PO-DEMO-0042"
+      ]
+    },
+    {
+      "wait": ".o_ibm_line"
+    },
+    {
+      "fill": [
+        ".o_ibm_footer input",
+        "6291041500213"
+      ]
+    },
+    {
+      "key": "Enter"
+    },
+    {
+      "sleep": 1.5
+    },
+    {
+      "fill": [
+        ".o_ibm_footer input",
+        "16291041500210"
+      ]
+    },
+    {
+      "key": "Enter"
+    },
+    {
+      "sleep": 1.5
+    },
+    {
+      "fill": [
+        ".o_ibm_footer input",
+        "6291041500213"
+      ]
+    },
+    {
+      "key": "Enter"
+    },
+    {
+      "sleep": 1.5
+    },
+    {
+      "fill": [
+        ".o_ibm_footer input",
+        "6291041500220"
+      ]
+    },
+    {
+      "key": "Enter"
+    },
+    {
+      "sleep": 1.5
+    },
+    {
+      "shot": "usage_03"
+    },
+    {
+      "fill": [
+        ".o_ibm_footer input",
+        "6291041500244"
+      ]
+    },
+    {
+      "key": "Enter"
+    },
+    {
+      "sleep": 1.5
+    },
+    {
+      "shot": "usage_04"
+    },
+    {
+      "fill": [
+        ".o_ibm_footer input",
+        "SN-X2-0001"
+      ]
+    },
+    {
+      "key": "Enter"
+    },
+    {
+      "sleep": 1.5
+    },
+    {
+      "fill": [
+        ".o_ibm_footer input",
+        "SN-X2-0002"
+      ]
+    },
+    {
+      "key": "Enter"
+    },
+    {
+      "sleep": 1.5
+    },
+    {
+      "eval": "document.querySelector('.o_ibm_content').scrollTop = 0"
+    },
+    {
+      "shot": "usage_05"
+    },
+    {
+      "click": ".o_ibm_header button[aria-label='Home']"
+    },
+    {
+      "wait": ".o_ibm_tile_inv"
+    },
+    {
+      "click": ".o_ibm_tile_inv"
+    },
+    {
+      "wait": ".o_ibm_location"
+    },
+    {
+      "fill": [
+        ".o_ibm_footer input",
+        "6291041500220"
+      ]
+    },
+    {
+      "key": "Enter"
+    },
+    {
+      "sleep": 1.5
+    },
+    {
+      "fill": [
+        ".o_ibm_footer input",
+        "6291041500220"
+      ]
+    },
+    {
+      "key": "Enter"
+    },
+    {
+      "sleep": 1.5
+    },
+    {
+      "fill": [
+        ".o_ibm_footer input",
+        "6291041500237"
+      ]
+    },
+    {
+      "key": "Enter"
+    },
+    {
+      "sleep": 1.5
+    },
+    {
+      "fill": [
+        ".o_ibm_footer input",
+        "MLK-2612-A"
+      ]
+    },
+    {
+      "key": "Enter"
+    },
+    {
+      "sleep": 1.5
+    },
+    {
+      "fill": [
+        ".o_ibm_footer input",
+        "16291041500210"
+      ]
+    },
+    {
+      "key": "Enter"
+    },
+    {
+      "sleep": 1.5
+    },
+    {
+      "shot": "usage_06"
+    },
+    {
+      "click": ".o_ibm_header button[aria-label='Home']"
+    },
+    {
+      "wait": ".o_ibm_tile_look"
+    },
+    {
+      "click": ".o_ibm_tile_look"
+    },
+    {
+      "fill": [
+        ".o_ibm_footer input",
+        "6291041500237"
+      ]
+    },
+    {
+      "key": "Enter"
+    },
+    {
+      "sleep": 1.5
+    },
+    {
+      "wait": ".o_ibm_img"
+    },
+    {
+      "sleep": 1.5
+    },
+    {
+      "shot": "usage_07"
+    },
+    {
+      "eval": "(async () => { const rpc = (model, method, args, kwargs={}) => fetch('/web/dataset/call_kw', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({jsonrpc: '2.0', method: 'call', params: {model, method, args, kwargs}})}).then(r => r.json()).then(r => { if (r.error) throw new Error(JSON.stringify(r.error)); return r.result; }); const langs = await rpc('res.lang', 'search', [[['code', '=', 'ar_001'], ['active', 'in', [true, false]]]]); const wiz = await rpc('base.language.install', 'create', [{lang_ids: [[6, 0, langs]]}]); await rpc('base.language.install', 'lang_install', [[wiz]]); await rpc('res.users', 'write', [[2], {lang: 'ar_001'}]); return true; })()"
+    },
+    {
+      "goto": "/odoo/action-innotexia_barcode_mobile.action_barcode_mobile"
+    },
+    {
+      "wait": ".o_ibm_tile"
+    },
+    {
+      "click": ".o_ibm_tile_out"
+    },
+    {
+      "wait": ".o_ibm_card"
+    },
+    {
+      "click_text": [
+        ".o_ibm_card",
+        "SO-DEMO-0108"
+      ]
+    },
+    {
+      "wait": ".o_ibm_line"
+    },
+    {
+      "fill": [
+        ".o_ibm_footer input",
+        "6291041500220"
+      ]
+    },
+    {
+      "key": "Enter"
+    },
+    {
+      "sleep": 1.5
+    },
+    {
+      "sleep": 1
+    },
+    {
+      "shot": "usage_ar"
+    },
+    {
+      "eval": "fetch('/web/dataset/call_kw', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({jsonrpc: '2.0', method: 'call', params: {model: 'res.users', method: 'write', args: [[2], {lang: 'en_US'}], kwargs: {}}})}).then(r => r.json())"
+    }
+  ]
+}

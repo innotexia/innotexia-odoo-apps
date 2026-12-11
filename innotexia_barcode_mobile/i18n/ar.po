@@ -1,0 +1,653 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0-20261203\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 16:15+0000\n"
+"PO-Revision-Date: 2026-12-10 16:15+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#. module: innotexia_barcode_mobile
+#. odoo-python
+#: code:addons/innotexia_barcode_mobile/models/barcode_mobile.py:0
+msgid "%(product)s is not planned in %(picking)s."
+msgstr "%(product)s غير مخطط في %(picking)s."
+
+#. module: innotexia_barcode_mobile
+#. odoo-python
+#: code:addons/innotexia_barcode_mobile/models/barcode_mobile.py:0
+msgid "%(product)s: %(done)s / %(demand)s %(uom)s"
+msgstr "%(product)s: %(done)s / %(demand)s %(uom)s"
+
+#. module: innotexia_barcode_mobile
+#. odoo-python
+#: code:addons/innotexia_barcode_mobile/models/barcode_mobile.py:0
+msgid "%(product)s: %(qty)s %(uom)s counted"
+msgstr "%(product)s: تم عدّ %(qty)s %(uom)s"
+
+#. module: innotexia_barcode_mobile
+#. odoo-python
+#: code:addons/innotexia_barcode_mobile/models/barcode_mobile.py:0
+msgid "%s is not tracked in stock."
+msgstr "%s غير متتبَّع في المخزون."
+
+#. module: innotexia_barcode_mobile
+#. odoo-python
+#: code:addons/innotexia_barcode_mobile/models/barcode_mobile.py:0
+msgid "%s validated."
+msgstr "تم تصديق %s."
+
+#. module: innotexia_barcode_mobile
+#. odoo-python
+#: code:addons/innotexia_barcode_mobile/models/barcode_mobile.py:0
+msgid "%s: more than planned!"
+msgstr "%s: أكثر من المخطط!"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid "All planned"
+msgstr "كل المخطط"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.js:0
+msgid "All untracked lines set to the planned quantity"
+msgstr "تم ضبط كل الأسطر غير المتتبَّعة على الكمية المخططة"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.js:0
+msgid "Apply"
+msgstr "تطبيق"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.js:0
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid "Apply inventory"
+msgstr "تطبيق الجرد"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid "Available"
+msgstr "المتاح"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid "Back"
+msgstr "رجوع"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.js:0
+msgid "Backorder: %s"
+msgstr "الطلب المتأخر: %s"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid "Barcode"
+msgstr "الباركود"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: innotexia_barcode_mobile
+#. odoo-python
+#: code:addons/innotexia_barcode_mobile/models/barcode_mobile.py:0
+msgid "Choose an internal location to count."
+msgstr "اختر موقعاً داخلياً للجرد."
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid "Close"
+msgstr "إغلاق"
+
+#. module: innotexia_barcode_mobile
+#: model:ir.model,name:innotexia_barcode_mobile.model_res_company
+msgid "Companies"
+msgstr "الشركات"
+
+#. module: innotexia_barcode_mobile
+#: model:ir.model.fields,field_description:innotexia_barcode_mobile.field_innotexia_barcode_scan__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: innotexia_barcode_mobile
+#: model:ir.model,name:innotexia_barcode_mobile.model_res_config_settings
+msgid "Config Settings"
+msgstr "إعدادات التهيئة"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid "Counted quantity"
+msgstr "الكمية المعدودة"
+
+#. module: innotexia_barcode_mobile
+#. odoo-python
+#: code:addons/innotexia_barcode_mobile/models/barcode_mobile.py:0
+msgid "Counting in %s."
+msgstr "الجرد في %s."
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.js:0
+msgid "Create a backorder for the remaining quantities?"
+msgstr "إنشاء طلب متأخر للكميات المتبقية؟"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.js:0
+msgid "Create backorder"
+msgstr "إنشاء طلب متأخر"
+
+#. module: innotexia_barcode_mobile
+#: model:ir.model.fields,field_description:innotexia_barcode_mobile.field_innotexia_barcode_scan__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: innotexia_barcode_mobile
+#: model:ir.model.fields,field_description:innotexia_barcode_mobile.field_innotexia_barcode_scan__create_date
+msgid "Created on"
+msgstr "أنشئ في"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.js:0
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid "Deliveries"
+msgstr "التسليم"
+
+#. module: innotexia_barcode_mobile
+#: model:ir.model.fields,field_description:innotexia_barcode_mobile.field_innotexia_barcode_scan__display_name
+msgid "Display Name"
+msgstr "الاسم المعروض"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid "Home"
+msgstr "الرئيسية"
+
+#. module: innotexia_barcode_mobile
+#: model:ir.model.fields,field_description:innotexia_barcode_mobile.field_innotexia_barcode_scan__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid "In stock:"
+msgstr "في المخزون:"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid "Incoming"
+msgstr "الوارد"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid "Internal"
+msgstr "الداخلية"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.js:0
+msgid "Internal transfers"
+msgstr "التحويلات الداخلية"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid "Inventory"
+msgstr "الجرد"
+
+#. module: innotexia_barcode_mobile
+#. odoo-python
+#: code:addons/innotexia_barcode_mobile/models/barcode_mobile.py:0
+msgid "Inventory applied (%s lines)."
+msgstr "تم تطبيق الجرد (%s أسطر)."
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.js:0
+msgid "Inventory count"
+msgstr "عدّ الجرد"
+
+#. module: innotexia_barcode_mobile
+#: model:ir.model.fields,field_description:innotexia_barcode_mobile.field_innotexia_barcode_scan__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: innotexia_barcode_mobile
+#: model:ir.model.fields,field_description:innotexia_barcode_mobile.field_innotexia_barcode_scan__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: innotexia_barcode_mobile
+#. odoo-python
+#: code:addons/innotexia_barcode_mobile/models/barcode_mobile.py:0
+msgid "Location %s scanned."
+msgstr "تم مسح الموقع %s."
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid "Lot"
+msgstr "دفعة"
+
+#. module: innotexia_barcode_mobile
+#: model:ir.model.fields,field_description:innotexia_barcode_mobile.field_innotexia_barcode_scan__lot_id
+msgid "Lot/Serial Number"
+msgstr "الدفعة/الرقم التسلسلي"
+
+#. module: innotexia_barcode_mobile
+#. odoo-python
+#: code:addons/innotexia_barcode_mobile/models/barcode_mobile.py:0
+msgid "Lot/serial number %(lot)s does not exist for %(product)s."
+msgstr "الدفعة/الرقم التسلسلي %(lot)s غير موجود للمنتج %(product)s."
+
+#. module: innotexia_barcode_mobile
+#: model:res.groups,name:innotexia_barcode_mobile.group_barcode_mobile_manager
+msgid "Manager"
+msgstr "مسؤول"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid "Minus one"
+msgstr "ناقص واحد"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#. odoo-python
+#: code:addons/innotexia_barcode_mobile/models/stock_picking.py:0
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.js:0
+#: model:ir.actions.client,name:innotexia_barcode_mobile.action_barcode_mobile
+#: model:ir.model,name:innotexia_barcode_mobile.model_innotexia_barcode_mobile
+#: model:ir.module.category,name:innotexia_barcode_mobile.module_category_barcode_mobile
+#: model:ir.ui.menu,name:innotexia_barcode_mobile.menu_barcode_mobile_root
+#: model:ir.ui.menu,name:innotexia_barcode_mobile.menu_barcode_mobile_stock
+msgid "Mobile Barcode"
+msgstr "Mobile Barcode"
+
+#. module: innotexia_barcode_mobile
+#: model:ir.model,name:innotexia_barcode_mobile.model_innotexia_barcode_scan
+msgid "Mobile Barcode Scan Line"
+msgstr "سطر مسح Mobile Barcode"
+
+#. module: innotexia_barcode_mobile
+#: model:ir.model.fields,field_description:innotexia_barcode_mobile.field_res_company__barcode_mobile_allow_extra
+#: model:ir.model.fields,field_description:innotexia_barcode_mobile.field_res_config_settings__barcode_mobile_allow_extra
+msgid "Mobile Barcode: allow unexpected products"
+msgstr "Mobile Barcode: السماح بالمنتجات غير المخططة"
+
+#. module: innotexia_barcode_mobile
+#: model_terms:ir.ui.view,arch_db:innotexia_barcode_mobile.res_config_settings_view_form_barcode_mobile
+msgid "Mobile Barcode: unexpected products"
+msgstr "Mobile Barcode: المنتجات غير المخططة"
+
+#. module: innotexia_barcode_mobile
+#: model:ir.model.fields,field_description:innotexia_barcode_mobile.field_stock_picking__barcode_scan_ids
+msgid "Mobile Scans"
+msgstr "عمليات المسح بالجوال"
+
+#. module: innotexia_barcode_mobile
+#. odoo-python
+#: code:addons/innotexia_barcode_mobile/models/barcode_mobile.py:0
+msgid "Mobile count"
+msgstr "جرد بالجوال"
+
+#. module: innotexia_barcode_mobile
+#: model:ir.model.fields,field_description:innotexia_barcode_mobile.field_innotexia_barcode_scan__move_id
+msgid "Move"
+msgstr "الحركة"
+
+#. module: innotexia_barcode_mobile
+#: model:ir.model.fields,field_description:innotexia_barcode_mobile.field_innotexia_barcode_scan__lot_name
+msgid "New Lot/Serial Number"
+msgstr "دفعة/رقم تسلسلي جديد"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.js:0
+msgid "No backorder"
+msgstr "بدون طلب متأخر"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid "No stock."
+msgstr "لا يوجد مخزون."
+
+#. module: innotexia_barcode_mobile
+#. odoo-python
+#: code:addons/innotexia_barcode_mobile/models/barcode_mobile.py:0
+msgid "Nothing has been counted yet."
+msgstr "لم يتم عدّ أي شيء بعد."
+
+#. module: innotexia_barcode_mobile
+#. odoo-python
+#: code:addons/innotexia_barcode_mobile/models/barcode_mobile.py:0
+msgid "Nothing has been scanned yet."
+msgstr "لم يتم مسح أي شيء بعد."
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid "Nothing to process here."
+msgstr "لا شيء للمعالجة هنا."
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid "On hand"
+msgstr "المتوفر"
+
+#. module: innotexia_barcode_mobile
+#: model_terms:ir.ui.view,arch_db:innotexia_barcode_mobile.res_config_settings_view_form_barcode_mobile
+msgid "Open Mobile Barcode"
+msgstr "فتح Mobile Barcode"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid "Outgoing"
+msgstr "الصادر"
+
+#. module: innotexia_barcode_mobile
+#: model:ir.model.fields,field_description:innotexia_barcode_mobile.field_innotexia_barcode_scan__picking_id
+msgid "Picking"
+msgstr "التحويل"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid "Plus one"
+msgstr "زائد واحد"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+#: model:ir.model.fields,field_description:innotexia_barcode_mobile.field_innotexia_barcode_scan__product_id
+msgid "Product"
+msgstr "المنتج"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.js:0
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid "Product lookup"
+msgstr "البحث عن منتج"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+#: model:ir.model.fields,field_description:innotexia_barcode_mobile.field_innotexia_barcode_scan__quantity
+msgid "Quantity"
+msgstr "الكمية"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.js:0
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid "Receipts"
+msgstr "الاستلام"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid "Remove"
+msgstr "إزالة"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+#: model_terms:ir.ui.view,arch_db:innotexia_barcode_mobile.view_picking_form_barcode_mobile
+msgid "Scan"
+msgstr "مسح"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid "Scan a location barcode to count another place."
+msgstr "امسح باركود موقع لجرد مكان آخر."
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.js:0
+msgid "Scan a location, then products"
+msgstr "امسح موقعاً ثم المنتجات"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid "Scan a product to add it to this transfer."
+msgstr "امسح منتجاً لإضافته إلى هذا التحويل."
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid "Scan a product to see its stock, price and locations."
+msgstr "امسح منتجاً لرؤية مخزونه وسعره ومواقعه."
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.js:0
+msgid "Scan a product, a lot or a location"
+msgstr "امسح منتجاً أو دفعة أو موقعاً"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.js:0
+msgid "Scan a transfer reference or pick one below"
+msgstr "امسح مرجع تحويل أو اختر واحداً أدناه"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.js:0
+msgid "Scan a transfer, a product or a location"
+msgstr "امسح تحويلاً أو منتجاً أو موقعاً"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid ""
+"Scan a transfer, a product or a location from here, with the camera or a "
+"barcode scanner."
+msgstr "امسح تحويلاً أو منتجاً أو موقعاً من هنا، بالكاميرا أو بقارئ باركود."
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid "Scan products to count them. Each scan adds one unit."
+msgstr "امسح المنتجات لعدّها. كل مسح يضيف وحدة واحدة."
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.js:0
+msgid "Scan products, lots or packagings"
+msgstr "امسح المنتجات أو الدفعات أو العبوات"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid "Scan the lot/serial number of"
+msgstr "امسح الدفعة/الرقم التسلسلي لـ"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.js:0
+msgid "Scan the lot/serial number of %s"
+msgstr "امسح الدفعة/الرقم التسلسلي لـ %s"
+
+#. module: innotexia_barcode_mobile
+#. odoo-python
+#: code:addons/innotexia_barcode_mobile/models/barcode_mobile.py:0
+msgid "Scan the lot/serial number of %s."
+msgstr "امسح الدفعة/الرقم التسلسلي لـ %s."
+
+#. module: innotexia_barcode_mobile
+#. odoo-python
+#: code:addons/innotexia_barcode_mobile/models/barcode_mobile.py:0
+msgid "Scan the lot/serial numbers of %s."
+msgstr "امسح الدفعات/الأرقام التسلسلية لـ %s."
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid "Scan with the camera"
+msgstr "المسح بالكاميرا"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid "Search"
+msgstr "بحث"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid "Search reference, partner, source..."
+msgstr "المرجع، الشريك، المصدر..."
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid "Serial"
+msgstr "تسلسلي"
+
+#. module: innotexia_barcode_mobile
+#. odoo-python
+#: code:addons/innotexia_barcode_mobile/models/barcode_mobile.py:0
+msgid "Serial number %s is already counted."
+msgstr "الرقم التسلسلي %s معدود بالفعل."
+
+#. module: innotexia_barcode_mobile
+#. odoo-python
+#: code:addons/innotexia_barcode_mobile/models/barcode_mobile.py:0
+msgid "Serial number %s is already scanned."
+msgstr "الرقم التسلسلي %s ممسوح بالفعل."
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.js:0
+msgid "Some quantities are missing"
+msgstr "بعض الكميات ناقصة"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid "Sound"
+msgstr "الصوت"
+
+#. module: innotexia_barcode_mobile
+#. odoo-python
+#: code:addons/innotexia_barcode_mobile/models/barcode_mobile.py:0
+msgid "This line no longer exists."
+msgstr "هذا السطر لم يعد موجوداً."
+
+#. module: innotexia_barcode_mobile
+#. odoo-python
+#: code:addons/innotexia_barcode_mobile/models/barcode_mobile.py:0
+msgid "This transfer no longer exists."
+msgstr "هذا التحويل لم يعد موجوداً."
+
+#. module: innotexia_barcode_mobile
+#: model:ir.model,name:innotexia_barcode_mobile.model_stock_picking
+msgid "Transfer"
+msgstr "التحويل"
+
+#. module: innotexia_barcode_mobile
+#. odoo-python
+#: code:addons/innotexia_barcode_mobile/models/barcode_mobile.py:0
+msgid "Transfer %s is not ready to be processed."
+msgstr "التحويل %s غير جاهز للمعالجة."
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.js:0
+msgid "Transfer %s opened"
+msgstr "تم فتح التحويل %s"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.js:0
+msgid "Unexpected error"
+msgstr "خطأ غير متوقع"
+
+#. module: innotexia_barcode_mobile
+#. odoo-python
+#: code:addons/innotexia_barcode_mobile/models/barcode_mobile.py:0
+msgid "Unknown barcode: %s"
+msgstr "باركود غير معروف: %s"
+
+#. module: innotexia_barcode_mobile
+#. odoo-python
+#: code:addons/innotexia_barcode_mobile/models/barcode_mobile.py:0
+msgid "Unknown operation type."
+msgstr "نوع عملية غير معروف."
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.js:0
+msgid "Update the stock of %s with the counted quantities?"
+msgstr "تحديث مخزون %s بالكميات المعدودة؟"
+
+#. module: innotexia_barcode_mobile
+#: model:ir.model.fields,field_description:innotexia_barcode_mobile.field_innotexia_barcode_scan__user_id
+#: model:res.groups,name:innotexia_barcode_mobile.group_barcode_mobile_user
+msgid "User"
+msgstr "مستخدم"
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid "Validate"
+msgstr "تصديق"
+
+#. module: innotexia_barcode_mobile
+#: model_terms:ir.ui.view,arch_db:innotexia_barcode_mobile.res_config_settings_view_form_barcode_mobile
+msgid ""
+"When a scanned product is not planned in a transfer, add it instead of "
+"refusing the scan."
+msgstr ""
+"عندما يكون المنتج الممسوح غير مخطط في التحويل، أضفه بدلاً من رفض المسح."
+
+#. module: innotexia_barcode_mobile
+#: model:ir.model.fields,help:innotexia_barcode_mobile.field_res_company__barcode_mobile_allow_extra
+#: model:ir.model.fields,help:innotexia_barcode_mobile.field_res_config_settings__barcode_mobile_allow_extra
+msgid ""
+"When a scanned product is not planned in a transfer, add it to the transfer "
+"instead of refusing the scan."
+msgstr ""
+"عندما يكون المنتج الممسوح غير مخطط في التحويل، أضفه إلى التحويل بدلاً من رفض"
+" المسح."
+
+#. module: innotexia_barcode_mobile
+#. odoo-python
+#: code:addons/innotexia_barcode_mobile/models/barcode_mobile.py:0
+msgid "You need the Inventory / User access right to use Mobile Barcode."
+msgstr "تحتاج إلى صلاحية المخزون / مستخدم لاستخدام Mobile Barcode."
+
+#. module: innotexia_barcode_mobile
+#. odoo-javascript
+#: code:addons/innotexia_barcode_mobile/static/src/barcode_mobile/barcode_mobile.xml:0
+msgid "line(s)"
+msgstr "سطر/أسطر"

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="action_barcode_mobile" model="ir.actions.client">
+        <field name="name">Mobile Barcode</field>
+        <field name="tag">innotexia_barcode_mobile.main</field>
+        <field name="target">fullscreen</field>
+    </record>
+
+    <menuitem id="menu_barcode_mobile_root"
+              name="Mobile Barcode"
+              action="action_barcode_mobile"
+              web_icon="innotexia_barcode_mobile,static/description/icon.png"
+              groups="stock.group_stock_user"
+              sequence="50"/>
+
+    <menuitem id="menu_barcode_mobile_stock"
+              name="Mobile Barcode"
+              parent="stock.menu_stock_warehouse_mgmt"
+              action="action_barcode_mobile"
+              groups="stock.group_stock_user"
+              sequence="1"/>
+</odoo>
