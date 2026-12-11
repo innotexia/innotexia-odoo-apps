@@ -1,0 +1,9 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_appointment_type_user,innotexia.appointment.type user,model_innotexia_appointment_type,group_appointment_user,1,0,0,0
+access_appointment_type_manager,innotexia.appointment.type manager,model_innotexia_appointment_type,group_appointment_manager,1,1,1,1
+access_appointment_slot_user,innotexia.appointment.slot user,model_innotexia_appointment_slot,group_appointment_user,1,0,0,0
+access_appointment_slot_manager,innotexia.appointment.slot manager,model_innotexia_appointment_slot,group_appointment_manager,1,1,1,1
+access_appointment_resource_user,innotexia.appointment.resource user,model_innotexia_appointment_resource,group_appointment_user,1,0,0,0
+access_appointment_resource_manager,innotexia.appointment.resource manager,model_innotexia_appointment_resource,group_appointment_manager,1,1,1,1
+access_appointment_user,innotexia.appointment user,model_innotexia_appointment,group_appointment_user,1,1,1,0
+access_appointment_manager,innotexia.appointment manager,model_innotexia_appointment,group_appointment_manager,1,1,1,1
