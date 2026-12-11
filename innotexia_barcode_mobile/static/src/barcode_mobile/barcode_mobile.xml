@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="innotexia_barcode_mobile.BarcodeMobile">
+        <div class="o_ibm d-flex flex-column h-100">
+            <!-- Header -->
+            <header class="o_ibm_header d-flex align-items-center gap-2 px-2">
+                <button t-if="this.state.screen !== 'home'" class="btn btn-link text-white px-2" t-on-click="this.goBack" aria-label="Back" title="Back">
+                    <i class="oi fs-4" data-icon="arrow_back"/>
+                </button>
+                <button t-else="" class="btn btn-link text-white px-2" t-on-click="this.closeApp" aria-label="Close" title="Close">
+                    <i class="oi fs-4" data-icon="close"/>
+                </button>
+                <div class="flex-grow-1 text-truncate fw-bold fs-5" t-out="this.title"/>
+                <button class="btn btn-link text-white px-2" t-on-click="this.toggleSound"
+                        t-att-title="this.state.sound ? 'Sound on' : 'Sound off'" aria-label="Sound">
+                    <i class="oi fs-4" t-att-data-icon="this.state.sound ? 'volume_up' : 'volume_off'"/>
+                </button>
+                <button t-if="this.state.screen !== 'home'" class="btn btn-link text-white px-2" t-on-click="this.goHome" aria-label="Home" title="Home">
+                    <i class="oi fs-4" data-icon="home"/>
+                </button>
+            </header>
+
+            <!-- Feedback -->
+            <div t-if="this.state.message" t-attf-class="o_ibm_message o_ibm_message_#{this.state.message.level} px-3 py-2"
+                 t-on-click="() => this.setMessage(null)">
+                <i class="oi me-2" t-att-data-icon="this.state.message.level === 'error' ? 'warning' : this.state.message.level === 'warning' ? 'error' : this.state.message.level === 'info' ? 'info' : 'check_circle'"/>
+                <span t-out="this.state.message.text"/>
+            </div>
+            <div t-if="this.state.needLot" class="o_ibm_needlot px-3 py-2 d-flex align-items-center">
+                <i class="oi me-2" data-icon="sell"/>
+                <span class="flex-grow-1">Scan the lot/serial number of <b t-out="this.state.needLot.name"/></span>
+                <button class="btn btn-sm btn-light" t-on-click="this.cancelLot">Cancel</button>
+            </div>
+
+            <!-- Content -->
+            <main class="o_ibm_content flex-grow-1 overflow-auto p-2">
+                <t t-if="this.state.screen === 'home'" t-call="innotexia_barcode_mobile.Home"/>
+                <t t-elif="this.state.screen === 'list'" t-call="innotexia_barcode_mobile.List"/>
+                <t t-elif="this.state.screen === 'picking'" t-call="innotexia_barcode_mobile.Picking"/>
+                <t t-elif="this.state.screen === 'inventory'" t-call="innotexia_barcode_mobile.Inventory"/>
+                <t t-elif="this.state.screen === 'lookup'" t-call="innotexia_barcode_mobile.Lookup"/>
+            </main>
+
+            <!-- Scan bar -->
+            <footer class="o_ibm_footer p-2 d-flex gap-2 align-items-center">
+                <div class="flex-grow-1">
+                    <input t-ref="this.manualInput" type="text" class="form-control" autocomplete="off"
+                           t-att-placeholder="this.scanHint" t-on-keydown="this.onManualKey" aria-label="Barcode"/>
+                </div>
+                <button t-if="this.cameraSupported" class="btn btn-primary o_ibm_camera" t-on-click="this.scanWithCamera"
+                        t-att-disabled="this.state.busy" title="Scan with the camera" aria-label="Scan with the camera">
+                    <i class="oi me-1 fs-4" data-icon="photo_camera"/> Scan
+                </button>
+            </footer>
+        </div>
+    </t>
+
+    <t t-name="innotexia_barcode_mobile.Home">
+        <div t-if="this.state.home" class="o_ibm_home">
+            <div class="text-muted small mb-2 px-1">
+                <i class="oi me-1" data-icon="person"/><t t-out="this.state.home.user"/> · <t t-out="this.state.home.company"/>
+            </div>
+            <div class="row g-2">
+                <div class="col-6">
+                    <button class="o_ibm_tile o_ibm_tile_in btn w-100" t-on-click="() => this.openList('incoming')">
+                        <i class="oi fs-1" data-icon="download"/>
+                        <span class="o_ibm_tile_label">Receipts</span>
+                        <span class="badge rounded-pill" t-out="this.state.home.counts.incoming"/>
+                    </button>
+                </div>
+                <div class="col-6">
+                    <button class="o_ibm_tile o_ibm_tile_out btn w-100" t-on-click="() => this.openList('outgoing')">
+                        <i class="oi fs-1" data-icon="local_shipping"/>
+                        <span class="o_ibm_tile_label">Deliveries</span>
+                        <span class="badge rounded-pill" t-out="this.state.home.counts.outgoing"/>
+                    </button>
+                </div>
+                <div class="col-6">
+                    <button class="o_ibm_tile o_ibm_tile_int btn w-100" t-on-click="() => this.openList('internal')">
+                        <i class="oi fs-1" data-icon="swap_horiz"/>
+                        <span class="o_ibm_tile_label">Internal</span>
+                        <span class="badge rounded-pill" t-out="this.state.home.counts.internal"/>
+                    </button>
+                </div>
+                <div class="col-6">
+                    <button class="o_ibm_tile o_ibm_tile_inv btn w-100" t-on-click="() => this.openInventory()">
+                        <i class="oi fs-1" data-icon="inventory_2"/>
+                        <span class="o_ibm_tile_label">Inventory</span>
+                        <span class="small text-truncate w-100" t-out="this.state.home.location"/>
+                    </button>
+                </div>
+                <div class="col-12">
+                    <button class="o_ibm_tile o_ibm_tile_look btn w-100 flex-row gap-3" t-on-click="this.openLookup">
+                        <i class="oi fs-1" data-icon="search"/>
+                        <span class="o_ibm_tile_label">Product lookup</span>
+                    </button>
+                </div>
+            </div>
+            <p class="text-muted small text-center mt-3 mb-0">
+                Scan a transfer, a product or a location from here, with the camera or a barcode scanner.
+            </p>
+        </div>
+    </t>
+
+    <t t-name="innotexia_barcode_mobile.List">
+        <input type="search" class="form-control mb-2" placeholder="Search reference, partner, source..."
+               t-att-value="this.state.search" t-on-change="this.onSearch" aria-label="Search"/>
+        <div t-if="!this.state.pickings.length" class="o_ibm_empty text-center text-muted py-5">
+            <i class="oi mb-2 d-block display-5" data-icon="check_circle"/>
+            Nothing to process here.
+        </div>
+        <div t-foreach="this.state.pickings" t-as="p" t-key="p.id" class="o_ibm_card card mb-2" t-on-click="() => this.openPicking(p.id)">
+            <div class="card-body p-2">
+                <div class="d-flex justify-content-between align-items-center">
+                    <b t-out="p.name"/>
+                    <span t-attf-class="badge #{p.state === 'assigned' ? 'text-bg-success' : 'text-bg-warning'}" t-out="p.state_label"/>
+                </div>
+                <div class="small text-muted text-truncate">
+                    <t t-out="p.partner"/><t t-if="p.partner and p.origin"> · </t><t t-out="p.origin"/>
+                </div>
+                <div class="small d-flex justify-content-between">
+                    <span><t t-out="p.line_count"/> line(s)</span>
+                    <span t-if="p.scanned"><i class="oi me-1" data-icon="barcode"/><t t-out="this.formatQty(p.scanned)"/> / <t t-out="this.formatQty(p.demand)"/></span>
+                </div>
+            </div>
+        </div>
+    </t>
+
+    <t t-name="innotexia_barcode_mobile.Picking">
+        <t t-set="picking" t-value="this.state.picking"/>
+        <div class="o_ibm_picking_head small text-muted mb-2 px-1">
+            <div t-if="picking.partner"><i class="oi me-1" data-icon="person"/><t t-out="picking.partner"/></div>
+            <div><i class="oi me-1" data-icon="location_on"/><t t-out="picking.location"/> → <t t-out="picking.location_dest"/></div>
+        </div>
+        <div t-foreach="picking.lines" t-as="line" t-key="line.move_id"
+             t-attf-class="o_ibm_line card mb-2 #{line.complete ? 'o_ibm_line_complete' : ''} #{line.scanned and !line.complete ? 'o_ibm_line_partial' : ''}">
+            <div class="card-body p-2">
+                <div class="d-flex justify-content-between gap-2">
+                    <div class="text-truncate">
+                        <div class="fw-bold text-truncate" t-out="line.product.name"/>
+                        <div class="small text-muted">
+                            <t t-out="line.product.barcode or line.product.default_code"/>
+                            <span t-if="line.product.tracking !== 'none'" class="badge text-bg-light ms-1">
+                                <t t-if="line.product.tracking === 'serial'">Serial</t><t t-else="">Lot</t>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="o_ibm_qty text-end text-nowrap">
+                        <span class="fs-4 fw-bold" t-out="this.formatQty(line.scanned)"/>
+                        <span class="text-muted"> / <t t-out="this.formatQty(line.demand)"/> <t t-out="line.uom"/></span>
+                    </div>
+                </div>
+                <div t-if="line.product.tracking === 'none' and !line.done" class="d-flex gap-2 mt-2">
+                    <button class="btn btn-light flex-fill" t-on-click="() => this.changeQty(line, -1)" aria-label="Minus one">−</button>
+                    <input type="number" min="0" inputmode="decimal" class="form-control text-center o_ibm_qty_input"
+                           t-att-value="line.scanned" t-on-change="(ev) => this.setQty(line, ev)" aria-label="Quantity"/>
+                    <button class="btn btn-light flex-fill" t-on-click="() => this.changeQty(line, 1)" aria-label="Plus one">+</button>
+                </div>
+                <ul t-if="line.scans.length" class="list-unstyled small mb-0 mt-2">
+                    <li t-foreach="line.scans" t-as="scan" t-key="scan.id" class="d-flex justify-content-between align-items-center border-top py-1">
+                        <span><i class="oi me-1" data-icon="sell"/><t t-out="scan.lot"/></span>
+                        <span>
+                            <t t-out="this.formatQty(scan.quantity)"/>
+                            <button class="btn btn-sm btn-link text-danger" t-on-click="() => this.removeScan(scan)" aria-label="Remove" title="Remove">
+                                <i class="oi" data-icon="delete"/>
+                            </button>
+                        </span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div t-if="!picking.lines.length" class="o_ibm_empty text-center text-muted py-5">
+            Scan a product to add it to this transfer.
+        </div>
+        <div t-if="picking.can_validate" class="d-flex gap-2 mt-3 mb-2">
+            <button class="btn btn-secondary flex-fill" t-on-click="this.fillAll">
+                <i class="oi me-1" data-icon="check"/> All planned
+            </button>
+            <button class="btn btn-success flex-fill o_ibm_validate" t-on-click="this.validate" t-att-disabled="!picking.scanned">
+                <i class="oi me-1" data-icon="check"/> Validate
+            </button>
+        </div>
+    </t>
+
+    <t t-name="innotexia_barcode_mobile.Inventory">
+        <t t-set="inv" t-value="this.state.inventory"/>
+        <div class="o_ibm_location card mb-2">
+            <div class="card-body p-2 d-flex align-items-center gap-2">
+                <i class="oi text-primary fs-4" data-icon="location_on"/>
+                <div class="flex-grow-1">
+                    <div class="fw-bold" t-out="inv.location.name"/>
+                    <div class="small text-muted">Scan a location barcode to count another place.</div>
+                </div>
+            </div>
+        </div>
+        <div t-if="!inv.lines.length" class="o_ibm_empty text-center text-muted py-5">
+            <i class="oi mb-2 d-block display-5" data-icon="barcode"/>
+            Scan products to count them. Each scan adds one unit.
+        </div>
+        <div t-foreach="inv.lines" t-as="line" t-key="line.quant_id" class="o_ibm_line card mb-2">
+            <div class="card-body p-2">
+                <div class="d-flex justify-content-between gap-2">
+                    <div class="text-truncate">
+                        <div class="fw-bold text-truncate" t-out="line.product.name"/>
+                        <div class="small text-muted">
+                            <t t-if="line.lot"><i class="oi me-1" data-icon="sell"/><t t-out="line.lot"/> · </t>
+                            In stock: <t t-out="this.formatQty(line.quantity)"/> <t t-out="line.uom"/>
+                        </div>
+                    </div>
+                    <div class="text-end text-nowrap">
+                        <span class="fs-4 fw-bold" t-out="this.formatQty(line.counted)"/>
+                        <div t-if="line.diff" t-attf-class="small #{line.diff > 0 ? 'text-success' : 'text-danger'}">
+                            <t t-if="line.diff > 0">+</t><t t-out="this.formatQty(line.diff)"/>
+                        </div>
+                    </div>
+                </div>
+                <div class="d-flex gap-2 mt-2">
+                    <button class="btn btn-light flex-fill" t-on-click="() => this.changeCount(line, -1)" aria-label="Minus one">−</button>
+                    <input type="number" min="0" inputmode="decimal" class="form-control text-center o_ibm_qty_input"
+                           t-att-value="line.counted" t-on-change="(ev) => this.setCount(line, ev)" aria-label="Counted quantity"/>
+                    <button class="btn btn-light flex-fill" t-on-click="() => this.changeCount(line, 1)" aria-label="Plus one">+</button>
+                    <button class="btn btn-link text-danger" t-on-click="() => this.removeCount(line)" aria-label="Remove" title="Remove">
+                        <i class="oi" data-icon="delete"/>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <button t-if="inv.lines.length" class="btn btn-success w-100 mt-3 mb-2 o_ibm_apply" t-on-click="this.confirmApplyInventory">
+            <i class="oi me-1" data-icon="check"/> Apply inventory
+        </button>
+    </t>
+
+    <t t-name="innotexia_barcode_mobile.Lookup">
+        <t t-set="res" t-value="this.state.lookup"/>
+        <div t-if="!res" class="o_ibm_empty text-center text-muted py-5">
+            <i class="oi mb-2 d-block display-5" data-icon="search"/>
+            Scan a product to see its stock, price and locations.
+        </div>
+        <t t-elif="res.product">
+            <t t-set="p" t-value="res.product"/>
+            <div class="card mb-2">
+                <div class="card-body p-2 d-flex gap-3">
+                    <img t-att-src="p.image" class="o_ibm_img rounded" alt="Product"/>
+                    <div class="flex-grow-1 text-truncate">
+                        <div class="fw-bold fs-5 text-wrap" t-out="p.name"/>
+                        <div class="small text-muted"><t t-out="p.barcode"/> <t t-if="p.default_code">· <t t-out="p.default_code"/></t></div>
+                        <div t-if="p.lot" class="small"><i class="oi me-1" data-icon="sell"/><t t-out="p.lot"/></div>
+                        <div class="fs-5 mt-1"><t t-out="p.price.toFixed(2)"/> <t t-out="p.currency"/></div>
+                    </div>
+                </div>
+            </div>
+            <div t-if="p.is_storable" class="row g-2 mb-2 text-center">
+                <div class="col-6"><div class="o_ibm_stat card p-2"><div class="small text-muted">On hand</div><div class="fs-4 fw-bold" t-out="this.formatQty(p.qty_available)"/></div></div>
+                <div class="col-6"><div class="o_ibm_stat card p-2"><div class="small text-muted">Available</div><div class="fs-4 fw-bold" t-out="this.formatQty(p.free_qty)"/></div></div>
+                <div class="col-6"><div class="o_ibm_stat card p-2"><div class="small text-muted">Incoming</div><div class="fs-5" t-out="this.formatQty(p.incoming_qty)"/></div></div>
+                <div class="col-6"><div class="o_ibm_stat card p-2"><div class="small text-muted">Outgoing</div><div class="fs-5" t-out="this.formatQty(p.outgoing_qty)"/></div></div>
+            </div>
+            <t t-set="quants" t-value="p.quants"/>
+            <t t-call="innotexia_barcode_mobile.Quants"/>
+        </t>
+        <t t-elif="res.location">
+            <div class="card mb-2"><div class="card-body p-2 fw-bold"><i class="oi me-1" data-icon="location_on"/><t t-out="res.location.name"/></div></div>
+            <t t-set="quants" t-value="res.location.quants"/>
+            <t t-call="innotexia_barcode_mobile.Quants"/>
+        </t>
+    </t>
+
+    <t t-name="innotexia_barcode_mobile.Quants">
+        <div t-if="!quants.length" class="text-muted small text-center py-3">No stock.</div>
+        <ul t-else="" class="list-group">
+            <li t-foreach="quants" t-as="q" t-key="q_index" class="list-group-item d-flex justify-content-between align-items-center p-2">
+                <div class="text-truncate">
+                    <div class="small fw-bold text-truncate" t-out="q.product"/>
+                    <div class="small text-muted text-truncate"><t t-out="q.location"/><t t-if="q.lot"> · <t t-out="q.lot"/></t></div>
+                </div>
+                <span class="text-nowrap"><t t-out="this.formatQty(q.quantity)"/> <t t-out="q.uom"/></span>
+            </li>
+        </ul>
+    </t>
+</templates>

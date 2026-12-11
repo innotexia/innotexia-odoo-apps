@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_picking_form_barcode_mobile" model="ir.ui.view">
+        <field name="name">stock.picking.form.barcode.mobile</field>
+        <field name="model">stock.picking</field>
+        <field name="inherit_id" ref="stock.view_picking_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header/button[@name='action_assign']" position="before">
+                <button name="action_open_barcode_mobile" type="object" string="Scan"
+                        icon="barcode" groups="stock.group_stock_user"
+                        invisible="state in ('draft', 'done', 'cancel')"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

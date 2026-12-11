@@ -1,0 +1,76 @@
+.o_ibm {
+    --ibm-primary: #1f5f8b;
+    background: #f3f5f7;
+    font-size: 1rem;
+
+    .o_ibm_header {
+        background: var(--ibm-primary);
+        color: #fff;
+        min-height: 52px;
+        position: sticky;
+        top: 0;
+        z-index: 2;
+    }
+    .o_ibm_message {
+        color: #fff;
+        font-weight: 500;
+        cursor: pointer;
+        &.o_ibm_message_success { background: #2e8b57; }
+        &.o_ibm_message_info { background: #3b7dbf; }
+        &.o_ibm_message_warning { background: #d98a00; }
+        &.o_ibm_message_error { background: #c0392b; }
+    }
+    .o_ibm_needlot {
+        background: #fff3cd;
+        color: #664d03;
+    }
+    .o_ibm_content {
+        max-width: 720px;
+        width: 100%;
+        margin: 0 auto;
+    }
+    .o_ibm_tile {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        min-height: 118px;
+        border-radius: 14px;
+        color: #fff;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+        .o_ibm_tile_label { font-size: 1.1rem; font-weight: 600; }
+        .badge { background: rgba(255, 255, 255, 0.25); font-size: 0.95rem; }
+        &:active { transform: scale(0.98); }
+        &.o_ibm_tile_in { background: #2e8b57; }
+        &.o_ibm_tile_out { background: #1f5f8b; }
+        &.o_ibm_tile_int { background: #6c5ce7; }
+        &.o_ibm_tile_inv { background: #d9822b; }
+        &.o_ibm_tile_look { background: #34495e; min-height: 72px; }
+        &:hover { color: #fff; filter: brightness(1.05); }
+    }
+    .o_ibm_card { cursor: pointer; }
+    .o_ibm_line {
+        border-left: 5px solid #ced4da;
+        &.o_ibm_line_partial { border-left-color: #d98a00; }
+        &.o_ibm_line_complete { border-left-color: #2e8b57; background: #f1faf4; }
+    }
+    .o_ibm_qty_input { max-width: 110px; }
+    .o_ibm_img {
+        width: 96px;
+        height: 96px;
+        object-fit: contain;
+        background: #fff;
+    }
+    .o_ibm_footer {
+        background: #fff;
+        border-top: 1px solid #dee2e6;
+        position: sticky;
+        bottom: 0;
+        .o_ibm_camera { min-height: 48px; min-width: 110px; font-weight: 600; }
+        input { min-height: 48px; }
+    }
+    .btn-light { min-height: 44px; font-size: 1.25rem; }
+}
+
+.o_rtl .o_ibm [data-icon="arrow_back"] { transform: scaleX(-1); }
