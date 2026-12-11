@@ -1,0 +1,1232 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0-20261203\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-11 13:52+0000\n"
+"PO-Revision-Date: 2026-12-11 13:52+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#. module: innotexia_appointment
+#. odoo-python
+#: code:addons/innotexia_appointment/models/appointment.py:0
+msgid "%(resource)s already has the appointment %(ref)s at this time."
+msgstr "لدى %(resource)s الموعد %(ref)s في هذا الوقت بالفعل."
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_type
+msgid "(now"
+msgstr "(حاليًا"
+
+#. module: innotexia_appointment
+#: model:mail.template,body_html:innotexia_appointment.mail_template_appointment_booked
+msgid ""
+"<div style=\"margin: 0; padding: 0; font-size: 14px;\">\n"
+"    <p>Hello <t t-out=\"object.customer_name or ''\">Jane</t>,</p>\n"
+"    <p t-if=\"object.state == 'pending'\">We have received your request. We will confirm it shortly.</p>\n"
+"    <p t-else=\"\">Your appointment is confirmed.</p>\n"
+"    <table style=\"margin: 16px 0; border-collapse: collapse;\">\n"
+"        <tr><td style=\"padding: 4px 12px 4px 0; color: #666;\">Appointment</td><td style=\"padding: 4px 0;\"><strong t-out=\"object.type_id.name or ''\">Consultation</strong></td></tr>\n"
+"        <tr><td style=\"padding: 4px 12px 4px 0; color: #666;\">When</td><td style=\"padding: 4px 0;\"><strong t-out=\"object.when_display or ''\">Monday</strong></td></tr>\n"
+"        <tr><td style=\"padding: 4px 12px 4px 0; color: #666;\">With</td><td style=\"padding: 4px 0;\" t-out=\"object.resource_id.name or ''\">Dr Smith</td></tr>\n"
+"        <tr t-if=\"object.location\"><td style=\"padding: 4px 12px 4px 0; color: #666;\">Where</td><td style=\"padding: 4px 0;\" t-out=\"object.location or ''\">Main office</td></tr>\n"
+"        <tr><td style=\"padding: 4px 12px 4px 0; color: #666;\">Reference</td><td style=\"padding: 4px 0;\" t-out=\"object.name or ''\">APT/2026/00001</td></tr>\n"
+"    </table>\n"
+"    <p>\n"
+"        <a t-att-href=\"object.manage_url\" style=\"background-color: #1f6f8b; padding: 8px 16px; color: #ffffff; text-decoration: none; border-radius: 5px;\">View, move or cancel</a>\n"
+"    </p>\n"
+"    <p>See you soon,<br><t t-out=\"object.company_id.name or object.env.company.name or ''\">My Company</t></p>\n"
+"</div>\n"
+"            "
+msgstr ""
+"<div style=\"margin: 0; padding: 0; font-size: 14px;\">\n"
+"    <p>مرحبًا <t t-out=\"object.customer_name or ''\">جين</t>,</p>\n"
+"    <p t-if=\"object.state == 'pending'\">لقد استلمنا طلبك. سنؤكده قريبًا.</p>\n"
+"    <p t-else=\"\">تم تأكيد موعدك.</p>\n"
+"    <table style=\"margin: 16px 0; border-collapse: collapse;\">\n"
+"        <tr><td style=\"padding: 4px 12px 4px 0; color: #666;\">الموعد</td><td style=\"padding: 4px 0;\"><strong t-out=\"object.type_id.name or ''\">استشارة</strong></td></tr>\n"
+"        <tr><td style=\"padding: 4px 12px 4px 0; color: #666;\">الموعد</td><td style=\"padding: 4px 0;\"><strong t-out=\"object.when_display or ''\">الاثنين</strong></td></tr>\n"
+"        <tr><td style=\"padding: 4px 12px 4px 0; color: #666;\">مع</td><td style=\"padding: 4px 0;\" t-out=\"object.resource_id.name or ''\">د. سميث</td></tr>\n"
+"        <tr t-if=\"object.location\"><td style=\"padding: 4px 12px 4px 0; color: #666;\">المكان</td><td style=\"padding: 4px 0;\" t-out=\"object.location or ''\">المكتب الرئيسي</td></tr>\n"
+"        <tr><td style=\"padding: 4px 12px 4px 0; color: #666;\">المرجع</td><td style=\"padding: 4px 0;\" t-out=\"object.name or ''\">APT/2026/00001</td></tr>\n"
+"    </table>\n"
+"    <p>\n"
+"        <a t-att-href=\"object.manage_url\" style=\"background-color: #1f6f8b; padding: 8px 16px; color: #ffffff; text-decoration: none; border-radius: 5px;\">عرض أو نقل أو إلغاء</a>\n"
+"    </p>\n"
+"    <p>إلى اللقاء قريبًا،<br><t t-out=\"object.company_id.name or object.env.company.name or ''\">شركتي</t></p>\n"
+"</div>\n"
+"            "
+
+#. module: innotexia_appointment
+#: model:mail.template,body_html:innotexia_appointment.mail_template_appointment_reminder
+msgid ""
+"<div style=\"margin: 0; padding: 0; font-size: 14px;\">\n"
+"    <p>Hello <t t-out=\"object.customer_name or ''\">Jane</t>,</p>\n"
+"    <p>This is a reminder of your appointment <strong t-out=\"object.type_id.name or ''\">Consultation</strong>\n"
+"        on <strong t-out=\"object.when_display or ''\">Monday</strong>\n"
+"        with <t t-out=\"object.resource_id.name or ''\">Dr Smith</t>.</p>\n"
+"    <p t-if=\"object.location\">Where: <t t-out=\"object.location or ''\">Main office</t></p>\n"
+"    <p>\n"
+"        <a t-att-href=\"object.manage_url\" style=\"background-color: #1f6f8b; padding: 8px 16px; color: #ffffff; text-decoration: none; border-radius: 5px;\">View, move or cancel</a>\n"
+"    </p>\n"
+"    <p>See you soon,<br><t t-out=\"object.company_id.name or object.env.company.name or ''\">My Company</t></p>\n"
+"</div>\n"
+"            "
+msgstr ""
+"<div style=\"margin: 0; padding: 0; font-size: 14px;\">\n"
+"    <p>مرحبًا <t t-out=\"object.customer_name or ''\">جين</t>,</p>\n"
+"    <p>هذا تذكير بموعدك <strong t-out=\"object.type_id.name or ''\">استشارة</strong>\n"
+"        يوم <strong t-out=\"object.when_display or ''\">الاثنين</strong>\n"
+"        مع <t t-out=\"object.resource_id.name or ''\">د. سميث</t>.</p>\n"
+"    <p t-if=\"object.location\">المكان: <t t-out=\"object.location or ''\">المكتب الرئيسي</t></p>\n"
+"    <p>\n"
+"        <a t-att-href=\"object.manage_url\" style=\"background-color: #1f6f8b; padding: 8px 16px; color: #ffffff; text-decoration: none; border-radius: 5px;\">عرض أو نقل أو إلغاء</a>\n"
+"    </p>\n"
+"    <p>إلى اللقاء قريبًا،<br><t t-out=\"object.company_id.name or object.env.company.name or ''\">شركتي</t></p>\n"
+"</div>\n"
+"            "
+
+#. module: innotexia_appointment
+#: model:mail.template,body_html:innotexia_appointment.mail_template_appointment_cancelled
+msgid ""
+"<div style=\"margin: 0; padding: 0; font-size: 14px;\">\n"
+"    <p>Hello <t t-out=\"object.customer_name or ''\">Jane</t>,</p>\n"
+"    <p>Your appointment <strong t-out=\"object.type_id.name or ''\">Consultation</strong>\n"
+"        on <strong t-out=\"object.when_display or ''\">Monday</strong> is cancelled.</p>\n"
+"    <p t-if=\"object.type_id.published\">You can book a new time here:\n"
+"        <a t-att-href=\"object.type_id.booking_url\" t-out=\"object.type_id.booking_url or ''\">booking page</a></p>\n"
+"    <p>Best regards,<br><t t-out=\"object.company_id.name or object.env.company.name or ''\">My Company</t></p>\n"
+"</div>\n"
+"            "
+msgstr ""
+"<div style=\"margin: 0; padding: 0; font-size: 14px;\">\n"
+"    <p>مرحبًا <t t-out=\"object.customer_name or ''\">جين</t>,</p>\n"
+"    <p>موعدك <strong t-out=\"object.type_id.name or ''\">استشارة</strong>\n"
+"        يوم <strong t-out=\"object.when_display or ''\">الاثنين</strong> أُلغي.</p>\n"
+"    <p t-if=\"object.type_id.published\">يمكنك حجز وقت جديد من هنا:\n"
+"        <a t-att-href=\"object.type_id.booking_url\" t-out=\"object.type_id.booking_url or ''\">صفحة الحجز</a></p>\n"
+"    <p>مع أطيب التحيات،<br><t t-out=\"object.company_id.name or object.env.company.name or ''\">شركتي</t></p>\n"
+"</div>\n"
+"            "
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_index
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.type_header
+msgid "<span class=\"ms-3\">📍</span>"
+msgstr "<span class=\"ms-3\">📍</span>"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__access_token
+msgid "Access Token"
+msgstr "رمز الوصول"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__message_needaction
+msgid "Action Needed"
+msgstr "إجراء مطلوب"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_resource__active
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_type__active
+msgid "Active"
+msgstr "نشط"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__activity_ids
+msgid "Activities"
+msgstr "الأنشطة"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "زخرفة استثناء النشاط"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__activity_plans_ids
+msgid "Activity Plans"
+msgstr "خطط الأنشطة"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__activity_state
+msgid "Activity State"
+msgstr "حالة النشاط"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "أيقونة نوع النشاط"
+
+#. module: innotexia_appointment
+#: model_terms:ir.actions.act_window,help:innotexia_appointment.action_appointment_resource
+msgid "Add the people, rooms or equipment that take appointments"
+msgstr "أضف الأشخاص أو القاعات أو المعدات التي تستقبل المواعيد"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,help:innotexia_appointment.field_innotexia_appointment__location
+#: model:ir.model.fields,help:innotexia_appointment.field_innotexia_appointment_type__location
+msgid "Address, room or video link sent to the customer."
+msgstr "العنوان أو القاعة أو رابط الفيديو المرسل إلى العميل."
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_type
+msgid "All appointment types"
+msgstr "جميع أنواع المواعيد"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,help:innotexia_appointment.field_innotexia_appointment_type__reminder_hours
+msgid ""
+"An email reminder is sent this many hours before the appointment. 0 = no "
+"reminder."
+msgstr ""
+"يُرسل تذكير بالبريد الإلكتروني قبل الموعد بهذا العدد من الساعات. 0 = بدون "
+"تذكير."
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_type
+msgid "Anyone available"
+msgstr "أي شخص متاح"
+
+#. module: innotexia_appointment
+#: model:ir.model,name:innotexia_appointment.model_innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.view_appointment_form
+msgid "Appointment"
+msgstr "موعد"
+
+#. module: innotexia_appointment
+#: model:ir.model,name:innotexia_appointment.model_innotexia_appointment_slot
+msgid "Appointment Opening Hours"
+msgstr "ساعات عمل المواعيد"
+
+#. module: innotexia_appointment
+#: model:ir.model,name:innotexia_appointment.model_innotexia_appointment_resource
+msgid "Appointment Resource"
+msgstr "مورد المواعيد"
+
+#. module: innotexia_appointment
+#: model:ir.model,name:innotexia_appointment.model_innotexia_appointment_type
+msgid "Appointment Type"
+msgstr "نوع الموعد"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__type_id
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.view_appointment_type_form
+msgid "Appointment type"
+msgstr "نوع الموعد"
+
+#. module: innotexia_appointment
+#: model:ir.actions.act_window,name:innotexia_appointment.action_appointment_type
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_resource__type_ids
+#: model:ir.ui.menu,name:innotexia_appointment.menu_appointment_type
+msgid "Appointment types"
+msgstr "أنواع المواعيد"
+
+#. module: innotexia_appointment
+#: model:mail.template,name:innotexia_appointment.mail_template_appointment_booked
+msgid "Appointment: booked or moved"
+msgstr "موعد: محجوز أو منقول"
+
+#. module: innotexia_appointment
+#: model:mail.template,name:innotexia_appointment.mail_template_appointment_cancelled
+msgid "Appointment: cancelled"
+msgstr "موعد: ملغى"
+
+#. module: innotexia_appointment
+#: model:mail.template,name:innotexia_appointment.mail_template_appointment_reminder
+msgid "Appointment: reminder"
+msgstr "موعد: تذكير"
+
+#. module: innotexia_appointment
+#: model:ir.actions.act_window,name:innotexia_appointment.action_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_resource__appointment_ids
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_type__appointment_ids
+#: model:ir.module.category,name:innotexia_appointment.module_category_appointment
+#: model:ir.ui.menu,name:innotexia_appointment.menu_appointment_list
+#: model:ir.ui.menu,name:innotexia_appointment.menu_appointment_root
+#: model:res.groups.privilege,name:innotexia_appointment.res_groups_privilege_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.view_appointment_calendar
+msgid "Appointments"
+msgstr "المواعيد"
+
+#. module: innotexia_appointment
+#: model:ir.module.module,shortdesc:base.module_innotexia_appointment
+msgid "Appointments for Community"
+msgstr "المواعيد لإصدار Community"
+
+#. module: innotexia_appointment
+#: model:ir.actions.server,name:innotexia_appointment.ir_cron_appointment_reminder_ir_actions_server
+msgid "Appointments: send reminders"
+msgstr "المواعيد: إرسال التذكيرات"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.view_appointment_resource_search
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.view_appointment_type_form
+msgid "Archived"
+msgstr "مؤرشف"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__message_attachment_count
+msgid "Attachment Count"
+msgstr "عدد المرفقات"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields.selection,name:innotexia_appointment.selection__innotexia_appointment_type__assign_mode__auto
+msgid "Automatically"
+msgstr "تلقائيًا"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,help:innotexia_appointment.field_innotexia_appointment_type__assign_mode
+msgid ""
+"Automatically: the first free resource is assigned. Chosen by the customer: "
+"the customer picks one."
+msgstr "تلقائيًا: يُعيَّن أول مورد متاح. يختاره العميل: يختار العميل واحدًا."
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_type
+msgid "Back to my appointment"
+msgstr "العودة إلى موعدي"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_index
+msgid "Book an appointment"
+msgstr "احجز موعدًا"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_manage
+msgid "Book another appointment"
+msgstr "احجز موعدًا آخر"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_type__max_days
+msgid "Book up to (days ahead)"
+msgstr "الحجز حتى (أيام مسبقًا)"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.view_appointment_type_form
+msgid "Booking"
+msgstr "الحجز"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_type__booking_url
+msgid "Booking link"
+msgstr "رابط الحجز"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_type__buffer_minutes
+msgid "Break between appointments (min)"
+msgstr "استراحة بين المواعيد (دقيقة)"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__event_id
+msgid "Calendar event"
+msgstr "حدث التقويم"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.view_appointment_form
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_manage
+msgid "Cancel the appointment"
+msgstr "إلغاء الموعد"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields.selection,name:innotexia_appointment.selection__innotexia_appointment__state__cancelled
+msgid "Cancelled"
+msgstr "ملغى"
+
+#. module: innotexia_appointment
+#. odoo-python
+#: code:addons/innotexia_appointment/models/appointment.py:0
+msgid "Cancelled by the customer."
+msgstr "ألغاه العميل."
+
+#. module: innotexia_appointment
+#: model:mail.template,subject:innotexia_appointment.mail_template_appointment_cancelled
+msgid "Cancelled: {{ object.type_id.name }} - {{ object.when_display }}"
+msgstr "ملغى: {{ object.type_id.name }} - {{ object.when_display }}"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_details
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_move_confirm
+msgid "Choose another time"
+msgstr "اختر وقتًا آخر"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_type
+msgid "Choose the new time of your appointment"
+msgstr "اختر الوقت الجديد لموعدك"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields.selection,name:innotexia_appointment.selection__innotexia_appointment_type__assign_mode__choice
+msgid "Chosen by the customer"
+msgstr "يختاره العميل"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__color
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_resource__color
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_type__color
+msgid "Color"
+msgstr "اللون"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__company_id
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_resource__company_id
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_type__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: innotexia_appointment
+#: model:ir.ui.menu,name:innotexia_appointment.menu_appointment_config
+msgid "Configuration"
+msgstr "الإعدادات"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.view_appointment_form
+msgid "Confirm"
+msgstr "تأكيد"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_details
+msgid "Confirm the appointment"
+msgstr "تأكيد الموعد"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_move_confirm
+msgid "Confirm the new time"
+msgstr "تأكيد الوقت الجديد"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_type__confirm_mode
+msgid "Confirmation"
+msgstr "التأكيد"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields.selection,name:innotexia_appointment.selection__innotexia_appointment__state__confirmed
+msgid "Confirmed"
+msgstr "مؤكد"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields.selection,name:innotexia_appointment.selection__innotexia_appointment_type__confirm_mode__auto
+msgid "Confirmed at once"
+msgstr "يُؤكَّد فورًا"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields.selection,name:innotexia_appointment.selection__innotexia_appointment_type__confirm_mode__manual
+msgid "Confirmed by the staff"
+msgstr "يؤكده الموظفون"
+
+#. module: innotexia_appointment
+#: model_terms:ir.actions.act_window,help:innotexia_appointment.action_appointment_type
+msgid "Create your first appointment type"
+msgstr "أنشئ أول نوع موعد لديك"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__create_uid
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_resource__create_uid
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_slot__create_uid
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_type__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__create_date
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_resource__create_date
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_slot__create_date
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_type__create_date
+msgid "Created on"
+msgstr "أنشئ في"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__partner_id
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.view_appointment_form
+msgid "Customer"
+msgstr "العميل"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__notes
+msgid "Customer notes"
+msgstr "ملاحظات العميل"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.view_appointment_type_form
+msgid "Customers"
+msgstr "العملاء"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,help:innotexia_appointment.field_innotexia_appointment_type__published
+msgid "Customers can book this type on the public booking page."
+msgstr "يمكن للعملاء حجز هذا النوع من صفحة الحجز العامة."
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,help:innotexia_appointment.field_innotexia_appointment_type__min_notice_hours
+msgid "Customers cannot book a slot that starts sooner than this."
+msgstr "لا يمكن للعملاء حجز موعد يبدأ قبل هذه المهلة."
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_slot__weekday
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.view_appointment_search
+msgid "Day"
+msgstr "اليوم"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_resource__description
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_type__description
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.view_appointment_type_form
+msgid "Description"
+msgstr "الوصف"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__display_name
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_resource__display_name
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_slot__display_name
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_type__display_name
+msgid "Display Name"
+msgstr "الاسم المعروض"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields.selection,name:innotexia_appointment.selection__innotexia_appointment__state__done
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.view_appointment_form
+msgid "Done"
+msgstr "تم"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_type__duration
+msgid "Duration"
+msgstr "المدة"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,help:innotexia_appointment.field_innotexia_appointment_type__duration
+msgid "Duration of one appointment (hours)."
+msgstr "مدة الموعد الواحد (بالساعات)."
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__email
+msgid "Email"
+msgstr "البريد الإلكتروني"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_details
+msgid "Email *"
+msgstr "البريد الإلكتروني *"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__stop
+msgid "End"
+msgstr "النهاية"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields.selection,name:innotexia_appointment.selection__innotexia_appointment_resource__kind__equipment
+msgid "Equipment"
+msgstr "معدات"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__message_follower_ids
+msgid "Followers"
+msgstr "المتابعون"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "المتابعون (الشركاء)"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,help:innotexia_appointment.field_innotexia_appointment_type__buffer_minutes
+msgid "Free time kept before and after each appointment of the same resource."
+msgstr "وقت فارغ يُترك قبل وبعد كل موعد للمورد نفسه."
+
+#. module: innotexia_appointment
+#: model:ir.model.fields.selection,name:innotexia_appointment.selection__innotexia_appointment_slot__weekday__4
+msgid "Friday"
+msgstr "الجمعة"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_slot__hour_from
+msgid "From"
+msgstr "من"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_move_confirm
+msgid "From:"
+msgstr "من:"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__has_message
+msgid "Has Message"
+msgstr "لديه رسالة"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__id
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_resource__id
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_slot__id
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_type__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__activity_exception_icon
+msgid "Icon"
+msgstr "الأيقونة"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,help:innotexia_appointment.field_innotexia_appointment__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "أيقونة للإشارة إلى نشاط استثنائي."
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,help:innotexia_appointment.field_innotexia_appointment__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "إذا كان محددًا، فهناك رسائل جديدة تتطلب انتباهك."
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,help:innotexia_appointment.field_innotexia_appointment__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr "إذا كان محددًا، فبعض الرسائل بها خطأ في الإرسال."
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__message_is_follower
+msgid "Is Follower"
+msgstr "متابع"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_resource__kind
+msgid "Kind"
+msgstr "النوع"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__write_uid
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_resource__write_uid
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_slot__write_uid
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_type__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__write_date
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_resource__write_date
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_slot__write_date
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_type__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_details
+msgid "Leave this field empty"
+msgstr "اترك هذا الحقل فارغًا"
+
+#. module: innotexia_appointment
+#: model_terms:ir.actions.act_window,help:innotexia_appointment.action_appointment_resource
+msgid ""
+"Link a person to a user: the busy events of their calendar block their free "
+"times."
+msgstr "اربط الشخص بمستخدم: الأحداث المشغولة في تقويمه تحجب أوقاته المتاحة."
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_resource__user_id
+msgid "Linked user"
+msgstr "المستخدم المرتبط"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__location
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_type__location
+msgid "Location"
+msgstr "المكان"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.layout
+msgid "Logo"
+msgstr "الشعار"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__manage_url
+msgid "Manage Url"
+msgstr "رابط الإدارة"
+
+#. module: innotexia_appointment
+#: model:res.groups,name:innotexia_appointment.group_appointment_manager
+msgid "Manager"
+msgstr "مدير"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,help:innotexia_appointment.field_innotexia_appointment__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr "أيقونة Material Symbols، مثل checklist"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_details
+msgid "Message (optional)"
+msgstr "رسالة (اختياري)"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__message_has_error
+msgid "Message Delivery error"
+msgstr "خطأ في إرسال الرسالة"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.view_appointment_form
+msgid "Message left by the customer when booking"
+msgstr "رسالة تركها العميل عند الحجز"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__message_ids
+msgid "Messages"
+msgstr "الرسائل"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_type__min_notice_hours
+msgid "Minimum notice (hours)"
+msgstr "أقل مهلة (ساعات)"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields.selection,name:innotexia_appointment.selection__innotexia_appointment_slot__weekday__0
+msgid "Monday"
+msgstr "الاثنين"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_manage
+msgid "Move"
+msgstr "نقل"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_move_confirm
+msgid "Move your appointment"
+msgstr "انقل موعدك"
+
+#. module: innotexia_appointment
+#. odoo-python
+#: code:addons/innotexia_appointment/models/appointment.py:0
+msgid "Moved by the customer to %s."
+msgstr "نقله العميل إلى %s."
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "موعد نشاطي النهائي"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.view_appointment_search
+msgid "My appointments"
+msgstr "مواعيدي"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__customer_name
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_resource__name
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_type__name
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_manage
+msgid "Name"
+msgstr "الاسم"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr "حدث تقويم النشاط التالي"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "الموعد النهائي للنشاط التالي"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__activity_summary
+msgid "Next Activity Summary"
+msgstr "ملخص النشاط التالي"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__activity_type_id
+msgid "Next Activity Type"
+msgstr "نوع النشاط التالي"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_type
+msgid "Next free time:"
+msgstr "أقرب وقت متاح:"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_type
+msgid "Next week"
+msgstr "الأسبوع التالي"
+
+#. module: innotexia_appointment
+#: model:res.groups.privilege,placeholder:innotexia_appointment.res_groups_privilege_appointment
+msgid "No"
+msgstr "لا"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_index
+msgid "No appointment can be booked online for the moment."
+msgstr "لا يمكن حجز أي موعد عبر الإنترنت حاليًا."
+
+#. module: innotexia_appointment
+#: model_terms:ir.actions.act_window,help:innotexia_appointment.action_appointment
+msgid "No appointment yet"
+msgstr "لا توجد مواعيد بعد"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_type
+msgid "No free time this week."
+msgstr "لا يوجد وقت متاح هذا الأسبوع."
+
+#. module: innotexia_appointment
+#. odoo-python
+#: code:addons/innotexia_appointment/models/appointment_type.py:0
+msgid "No resource can take this appointment."
+msgstr "لا يوجد مورد يمكنه استقبال هذا الموعد."
+
+#. module: innotexia_appointment
+#: model:ir.model.fields.selection,name:innotexia_appointment.selection__innotexia_appointment__state__no_show
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.view_appointment_form
+msgid "No show"
+msgstr "لم يحضر"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.view_appointment_search
+msgid "Not cancelled"
+msgstr "غير ملغاة"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__message_needaction_counter
+msgid "Number of Actions"
+msgstr "عدد الإجراءات"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__message_has_error_counter
+msgid "Number of errors"
+msgstr "عدد الأخطاء"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,help:innotexia_appointment.field_innotexia_appointment__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "عدد الرسائل التي تتطلب إجراءً"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,help:innotexia_appointment.field_innotexia_appointment__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "عدد الرسائل التي بها خطأ في الإرسال"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_type__published
+msgid "Online booking"
+msgstr "الحجز عبر الإنترنت"
+
+#. module: innotexia_appointment
+#: model:ir.module.module,summary:base.module_innotexia_appointment
+msgid ""
+"Online booking for Community: free slots, staff and rooms, no double "
+"booking, reminders"
+msgstr ""
+"حجز عبر الإنترنت لإصدار Community: أوقات متاحة، موظفون وقاعات، دون حجز "
+"مزدوج، تذكيرات"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.view_appointment_type_form
+msgid "Open the booking page"
+msgstr "افتح صفحة الحجز"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_type__slot_ids
+msgid "Opening hours"
+msgstr "ساعات العمل"
+
+#. module: innotexia_appointment
+#. odoo-python
+#: code:addons/innotexia_appointment/models/appointment_type.py:0
+msgid ""
+"Opening hours must be between 00:00 and 24:00, and start before they end."
+msgstr "يجب أن تكون ساعات العمل بين 00:00 و24:00، وأن تبدأ قبل أن تنتهي."
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,help:innotexia_appointment.field_innotexia_appointment__allowed_resource_ids
+#: model:ir.model.fields,help:innotexia_appointment.field_innotexia_appointment_type__resource_ids
+msgid "People, rooms or equipment that can take this appointment."
+msgstr "الأشخاص أو القاعات أو المعدات التي يمكنها استقبال هذا الموعد."
+
+#. module: innotexia_appointment
+#: model:ir.model.fields.selection,name:innotexia_appointment.selection__innotexia_appointment_resource__kind__person
+msgid "Person"
+msgstr "شخص"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__phone
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_details
+msgid "Phone"
+msgstr "الهاتف"
+
+#. module: innotexia_appointment
+#. odoo-python
+#: code:addons/innotexia_appointment/models/appointment.py:0
+msgid "Please enter a valid email address."
+msgstr "يرجى إدخال بريد إلكتروني صالح."
+
+#. module: innotexia_appointment
+#. odoo-python
+#: code:addons/innotexia_appointment/controllers/main.py:0
+msgid "Please enter your name and email address."
+msgstr "يرجى إدخال اسمك وبريدك الإلكتروني."
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_type
+msgid "Previous week"
+msgstr "الأسبوع السابق"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__name
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_manage
+msgid "Reference"
+msgstr "المرجع"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_type__reminder_hours
+msgid "Reminder (hours before)"
+msgstr "التذكير (ساعات قبل)"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__reminder_sent
+msgid "Reminder Sent"
+msgstr "تم إرسال التذكير"
+
+#. module: innotexia_appointment
+#: model:mail.template,subject:innotexia_appointment.mail_template_appointment_reminder
+msgid "Reminder: {{ object.type_id.name }} - {{ object.when_display }}"
+msgstr "تذكير: {{ object.type_id.name }} - {{ object.when_display }}"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.view_appointment_form
+msgid "Reset to pending"
+msgstr "إعادة إلى قيد التأكيد"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__resource_id
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.view_appointment_search
+msgid "Resource"
+msgstr "المورد"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_type__assign_mode
+msgid "Resource assignment"
+msgstr "تعيين المورد"
+
+#. module: innotexia_appointment
+#: model:ir.actions.act_window,name:innotexia_appointment.action_appointment_resource
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__allowed_resource_ids
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_type__resource_ids
+#: model:ir.ui.menu,name:innotexia_appointment.menu_appointment_resource
+msgid "Resources"
+msgstr "الموارد"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.view_appointment_type_form
+msgid "Resources and opening hours"
+msgstr "الموارد وساعات العمل"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__activity_user_id
+msgid "Responsible User"
+msgstr "المستخدم المسؤول"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields.selection,name:innotexia_appointment.selection__innotexia_appointment_resource__kind__room
+msgid "Room"
+msgstr "قاعة"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields.selection,name:innotexia_appointment.selection__innotexia_appointment_slot__weekday__5
+msgid "Saturday"
+msgstr "السبت"
+
+#. module: innotexia_appointment
+#: model:ir.module.module,description:base.module_innotexia_appointment
+msgid "See static/description/index.html"
+msgstr "انظر static/description/index.html"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.view_appointment_form
+msgid "Send by email"
+msgstr "إرسال بالبريد الإلكتروني"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_resource__sequence
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_type__sequence
+msgid "Sequence"
+msgstr "التسلسل"
+
+#. module: innotexia_appointment
+#: model_terms:ir.actions.act_window,help:innotexia_appointment.action_appointment_type
+msgid ""
+"Set a duration, who takes it and the opening hours, then share its booking "
+"link."
+msgstr "حدد المدة ومن يستقبله وساعات العمل، ثم شارك رابط الحجز."
+
+#. module: innotexia_appointment
+#: model_terms:ir.actions.act_window,help:innotexia_appointment.action_appointment
+msgid ""
+"Share the booking link of an appointment type: your customers pick a free time, and it appears here\n"
+"                and in the calendar of the person who takes it."
+msgstr ""
+"شارك رابط الحجز لنوع موعد: يختار عملاؤك وقتًا متاحًا، فيظهر هنا وفي تقويم "
+"الشخص الذي يستقبله."
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.view_appointment_type_form
+msgid "Shown to customers on the booking page"
+msgstr "يظهر للعملاء في صفحة الحجز"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,help:innotexia_appointment.field_innotexia_appointment_resource__description
+msgid "Shown to customers on the booking page, e.g. a speciality."
+msgstr "يظهر للعملاء في صفحة الحجز، مثل التخصص."
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,help:innotexia_appointment.field_innotexia_appointment_type__description
+msgid "Shown to customers on the booking page."
+msgstr "يظهر للعملاء في صفحة الحجز."
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__user_id
+msgid "Staff user"
+msgstr "مستخدم من الموظفين"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__start
+msgid "Start"
+msgstr "البداية"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_type__slot_interval
+msgid "Start every"
+msgstr "بداية كل"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__state
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.view_appointment_search
+msgid "Status"
+msgstr "الحالة"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,help:innotexia_appointment.field_innotexia_appointment__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"الحالة حسب الأنشطة\n"
+"متأخر: تاريخ الاستحقاق قد مضى\n"
+"اليوم: تاريخ النشاط هو اليوم\n"
+"مخطط: أنشطة مستقبلية."
+
+#. module: innotexia_appointment
+#: model:ir.model.fields.selection,name:innotexia_appointment.selection__innotexia_appointment_slot__weekday__6
+msgid "Sunday"
+msgstr "الأحد"
+
+#. module: innotexia_appointment
+#. odoo-python
+#: code:addons/innotexia_appointment/models/appointment.py:0
+msgid "The appointment must end after it starts."
+msgstr "يجب أن ينتهي الموعد بعد بدايته."
+
+#. module: innotexia_appointment
+#. odoo-python
+#: code:addons/innotexia_appointment/models/appointment_type.py:0
+msgid "The duration must be positive."
+msgstr "يجب أن تكون المدة موجبة."
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,help:innotexia_appointment.field_innotexia_appointment__user_id
+#: model:ir.model.fields,help:innotexia_appointment.field_innotexia_appointment_resource__user_id
+msgid ""
+"The events in this user's calendar block the resource, and the user is "
+"invited to its appointments."
+msgstr "أحداث تقويم هذا المستخدم تحجب المورد، ويُدعى المستخدم إلى مواعيده."
+
+#. module: innotexia_appointment
+#. odoo-python
+#: code:addons/innotexia_appointment/models/appointment.py:0
+msgid "This appointment can no longer be cancelled online. Please contact us."
+msgstr "لم يعد بالإمكان إلغاء هذا الموعد عبر الإنترنت. يرجى التواصل معنا."
+
+#. module: innotexia_appointment
+#. odoo-python
+#: code:addons/innotexia_appointment/models/appointment.py:0
+msgid "This appointment can no longer be moved online. Please contact us."
+msgstr "لم يعد بالإمكان نقل هذا الموعد عبر الإنترنت. يرجى التواصل معنا."
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_manage
+msgid "This appointment is too close to be changed online. Please contact us."
+msgstr "هذا الموعد قريب جدًا ولا يمكن تغييره عبر الإنترنت. يرجى التواصل معنا."
+
+#. module: innotexia_appointment
+#. odoo-python
+#: code:addons/innotexia_appointment/controllers/main.py:0
+msgid "This time has just been taken. Please choose another one."
+msgstr "تم حجز هذا الوقت للتو. يرجى اختيار وقت آخر."
+
+#. module: innotexia_appointment
+#. odoo-python
+#: code:addons/innotexia_appointment/models/appointment_type.py:0
+msgid "This time is no longer available. Please choose another one."
+msgstr "هذا الوقت لم يعد متاحًا. يرجى اختيار وقت آخر."
+
+#. module: innotexia_appointment
+#: model:ir.model.fields.selection,name:innotexia_appointment.selection__innotexia_appointment_slot__weekday__3
+msgid "Thursday"
+msgstr "الخميس"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,help:innotexia_appointment.field_innotexia_appointment_type__slot_interval
+msgid ""
+"Time between two possible start times. Leave empty to use the duration."
+msgstr "الوقت بين بدايتين ممكنتين. اتركه فارغًا لاستخدام المدة."
+
+#. module: innotexia_appointment
+#. odoo-python
+#: code:addons/innotexia_appointment/models/appointment_type.py:0
+msgid "Times and delays cannot be negative."
+msgstr "لا يمكن أن تكون الأوقات والمهل سالبة."
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_type__tz
+msgid "Timezone"
+msgstr "المنطقة الزمنية"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,help:innotexia_appointment.field_innotexia_appointment_type__tz
+msgid "Timezone of the opening hours."
+msgstr "المنطقة الزمنية لساعات العمل."
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_slot__hour_to
+msgid "To"
+msgstr "إلى"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields.selection,name:innotexia_appointment.selection__innotexia_appointment__state__pending
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.view_appointment_search
+msgid "To confirm"
+msgstr "قيد التأكيد"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_move_confirm
+msgid "To:"
+msgstr "إلى:"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.view_appointment_search
+msgid "Today"
+msgstr "اليوم"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields.selection,name:innotexia_appointment.selection__innotexia_appointment_slot__weekday__1
+msgid "Tuesday"
+msgstr "الثلاثاء"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_slot__type_id
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.view_appointment_search
+msgid "Type"
+msgstr "النوع"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,help:innotexia_appointment.field_innotexia_appointment__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "نوع النشاط الاستثنائي في السجل."
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment_type__appointment_count
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.view_appointment_search
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.view_appointment_type_form
+msgid "Upcoming"
+msgstr "القادمة"
+
+#. module: innotexia_appointment
+#: model:res.groups,name:innotexia_appointment.group_appointment_user
+msgid "User"
+msgstr "مستخدم"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields.selection,name:innotexia_appointment.selection__innotexia_appointment_slot__weekday__2
+msgid "Wednesday"
+msgstr "الأربعاء"
+
+#. module: innotexia_appointment
+#: model:ir.model.fields,field_description:innotexia_appointment.field_innotexia_appointment__when_display
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_manage
+msgid "When"
+msgstr "متى"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_manage
+msgid "Where"
+msgstr "أين"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.view_appointment_type_form
+msgid "Who or what takes this appointment?"
+msgstr "من أو ما الذي يستقبل هذا الموعد؟"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_manage
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_type
+msgid "With"
+msgstr "مع"
+
+#. module: innotexia_appointment
+#. odoo-python
+#: code:addons/innotexia_appointment/models/appointment.py:0
+msgid ""
+"You already have several upcoming appointments with this email address. "
+"Please contact us to book more."
+msgstr ""
+"لديك بالفعل عدة مواعيد قادمة بهذا البريد الإلكتروني. يرجى التواصل معنا لحجز "
+"المزيد."
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_manage
+msgid "Your appointment has been cancelled."
+msgstr "تم إلغاء موعدك."
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_details
+msgid "Your name *"
+msgstr "اسمك *"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.view_appointment_type_form
+msgid "e.g. Consultation"
+msgstr "مثال: استشارة"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_index
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.type_header
+msgid "min"
+msgstr "دقيقة"
+
+#. module: innotexia_appointment
+#: model:mail.template,subject:innotexia_appointment.mail_template_appointment_booked
+msgid "{{ object.type_id.name }} - {{ object.when_display }}"
+msgstr "{{ object.type_id.name }} - {{ object.when_display }}"
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_manage
+msgid ""
+"⏳ Your request has been sent. You will receive an email when it is "
+"confirmed."
+msgstr "⏳ تم إرسال طلبك. ستتلقى بريدًا إلكترونيًا عند تأكيده."
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_manage
+msgid "✔ Your appointment has been moved."
+msgstr "✔ تم نقل موعدك."
+
+#. module: innotexia_appointment
+#: model_terms:ir.ui.view,arch_db:innotexia_appointment.page_manage
+msgid ""
+"✔ Your appointment is confirmed. A confirmation has been sent by email."
+msgstr "✔ تم تأكيد موعدك. أُرسل تأكيد بالبريد الإلكتروني."
