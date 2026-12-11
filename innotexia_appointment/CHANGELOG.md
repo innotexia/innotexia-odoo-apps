@@ -5,4 +5,11 @@ All notable changes to this module are documented here.
 ## [19.0.1.0.0] - 2026-12-11
 
 ### Added
-- Initial release.
+- Appointment types with duration, start step, break, minimum notice, booking window and time zone.
+- Resources (people, rooms, equipment) linked to users, with opening hours (several ranges per day).
+- Public booking page `/book` served by Odoo, no website app: free times of the week, resource choice,
+  customer details; the slot is checked again at confirmation (no double booking).
+- Confirmation at once or by the staff; automatic or customer-chosen resource.
+- Confirmation, reminder and cancellation e-mails; move or cancel by secure link.
+- Calendar events for each appointment; calendar, list and kanban views; user and manager groups.
+- Demo data, tests, English / French / Arabic translations, trilingual store page with animation.

@@ -1,0 +1,245 @@
+{
+  "viewport": [
+    1440,
+    900
+  ],
+  "steps": [
+    {
+      "goto": "/odoo/apps"
+    },
+    {
+      "wait": ".o_searchview_input"
+    },
+    {
+      "click": ".o_searchview_facet .o_facet_remove"
+    },
+    {
+      "sleep": 2
+    },
+    {
+      "fill": [
+        ".o_searchview_input",
+        "Appointments for Community"
+      ]
+    },
+    {
+      "key": "Enter"
+    },
+    {
+      "sleep": 2
+    },
+    {
+      "highlight": ".o_kanban_record button[name='button_immediate_install']"
+    },
+    {
+      "shot": "install_01"
+    },
+    {
+      "click": ".o_kanban_record button[name='button_immediate_install']"
+    },
+    {
+      "sleep": 40
+    },
+    {
+      "goto": "/odoo"
+    },
+    {
+      "wait": ".o_main_navbar",
+      "timeout": 120
+    },
+    {
+      "eval": "(async () => { const rpc = (model, method, args, kwargs={}) => fetch('/web/dataset/call_kw', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({jsonrpc: '2.0', method: 'call', params: {model, method, args, kwargs}})}).then(r => r.json()).then(r => { if (r.error) throw new Error(JSON.stringify(r.error)); return r.result; }); const d = new Date(); d.setDate(d.getDate() - d.getDay() + 1); const at = (day, h, m) => { const x = new Date(d); x.setDate(d.getDate() + day); x.setHours(h, m, 0, 0); return x.toISOString().slice(0, 19).replace('T', ' '); }; const ids = await rpc('innotexia.appointment', 'search', [[['state', '!=', 'cancelled']]], {order: 'id'}); const plan = [[0, 9, 30], [0, 11, 0], [1, 10, 0], [1, 14, 30], [2, 9, 0], [3, 15, 0]]; for (let i = 0; i < ids.length && i < plan.length; i++) { await rpc('innotexia.appointment', 'write', [[ids[i]], {start: at(...plan[i])}], {context: {appointment_no_mail: true}}); } return ids.length; })()"
+    },
+    {
+      "sleep": 1
+    },
+    {
+      "goto": "/odoo/action-innotexia_appointment.action_appointment_type"
+    },
+    {
+      "wait": ".o_data_row"
+    },
+    {
+      "click_text": [
+        ".o_data_row td",
+        "Consultation"
+      ]
+    },
+    {
+      "wait": ".o_form_view"
+    },
+    {
+      "sleep": 1
+    },
+    {
+      "shot": "config_01"
+    },
+    {
+      "eval": "document.querySelector('.o_notebook').scrollIntoView({block: 'start'})"
+    },
+    {
+      "sleep": 1
+    },
+    {
+      "shot": "config_02"
+    },
+    {
+      "goto": "/odoo/action-innotexia_appointment.action_appointment_resource"
+    },
+    {
+      "wait": ".o_data_row"
+    },
+    {
+      "sleep": 1
+    },
+    {
+      "shot": "config_03"
+    },
+    {
+      "goto": "/book"
+    },
+    {
+      "wait": ".o_innotexia_booking .card"
+    },
+    {
+      "sleep": 1
+    },
+    {
+      "shot": "usage_01"
+    },
+    {
+      "click_text": [
+        ".o_innotexia_booking a.card",
+        "Consultation"
+      ]
+    },
+    {
+      "wait": ".o_innotexia_booking .card-header"
+    },
+    {
+      "click": "a[aria-label='Next week']"
+    },
+    {
+      "wait": ".o_innotexia_booking .d-grid a"
+    },
+    {
+      "sleep": 1
+    },
+    {
+      "shot": "usage_02"
+    },
+    {
+      "click": ".o_innotexia_booking .d-grid a"
+    },
+    {
+      "wait": "#name"
+    },
+    {
+      "fill": [
+        "#name",
+        "Aminata Diallo"
+      ]
+    },
+    {
+      "fill": [
+        "#email",
+        "aminata.diallo@example.com"
+      ]
+    },
+    {
+      "fill": [
+        "#phone",
+        "+222 36 45 67 89"
+      ]
+    },
+    {
+      "fill": [
+        "#notes",
+        "First visit, back pain since last week."
+      ]
+    },
+    {
+      "shot": "usage_03"
+    },
+    {
+      "click": "form button[type='submit']"
+    },
+    {
+      "wait": ".alert-success, .alert-info",
+      "timeout": 30
+    },
+    {
+      "sleep": 1
+    },
+    {
+      "shot": "usage_04"
+    },
+    {
+      "goto": "/odoo/action-innotexia_appointment.action_appointment"
+    },
+    {
+      "wait": ".o_calendar_container, .o_calendar_view",
+      "timeout": 30
+    },
+    {
+      "sleep": 2
+    },
+    {
+      "shot": "usage_05"
+    },
+    {
+      "goto": "/odoo/action-innotexia_appointment.action_appointment?view_type=list"
+    },
+    {
+      "wait": ".o_data_row"
+    },
+    {
+      "click_text": [
+        ".o_data_row td",
+        "Aminata Diallo"
+      ]
+    },
+    {
+      "wait": ".o_form_view"
+    },
+    {
+      "sleep": 1
+    },
+    {
+      "shot": "usage_06"
+    },
+    {
+      "eval": "(async () => { const rpc = (model, method, args, kwargs={}) => fetch('/web/dataset/call_kw', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({jsonrpc: '2.0', method: 'call', params: {model, method, args, kwargs}})}).then(r => r.json()).then(r => { if (r.error) throw new Error(JSON.stringify(r.error)); return r.result; }); const langs = await rpc('res.lang', 'search', [[['code', '=', 'ar_001'], ['active', 'in', [true, false]]]]); const wiz = await rpc('base.language.install', 'create', [{lang_ids: [[6, 0, langs]]}]); await rpc('base.language.install', 'lang_install', [[wiz]]); await rpc('res.users', 'write', [[2], {lang: 'ar_001'}]); return true; })()"
+    },
+    {
+      "eval": "fetch('/web/session/get_session_info', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({jsonrpc: '2.0', method: 'call', params: {}})}).then(r => r.json()).then(r => fetch('/web/session/authenticate', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({jsonrpc: '2.0', method: 'call', params: {db: r.result.db, login: 'admin', password: 'admin'}})})).then(r => r.json()).then(r => r.result && r.result.user_context.lang)"
+    },
+    {
+      "sleep": 1
+    },
+    {
+      "goto": "/book"
+    },
+    {
+      "wait": ".o_innotexia_booking .card"
+    },
+    {
+      "click_text": [
+        ".o_innotexia_booking a.card",
+        "Consultation"
+      ]
+    },
+    {
+      "wait": ".o_innotexia_booking .card-header"
+    },
+    {
+      "sleep": 1
+    },
+    {
+      "shot": "usage_ar"
+    },
+    {
+      "eval": "fetch('/web/dataset/call_kw', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({jsonrpc: '2.0', method: 'call', params: {model: 'res.users', method: 'write', args: [[2], {lang: 'en_US'}], kwargs: {}}})}).then(r => r.json())"
+    }
+  ]
+}
