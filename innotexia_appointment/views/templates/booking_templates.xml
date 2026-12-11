@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="layout" name="Appointments: layout">
+        <t t-call="web.frontend_layout">
+            <t t-set="no_header" t-value="True"/>
+            <t t-set="no_footer" t-value="True"/>
+            <t t-set="body_classname" t-value="'bg-100'"/>
+            <t t-set="title" t-value="page_title or company.name"/>
+            <div class="o_innotexia_booking container py-4" style="max-width: 920px;">
+                <div class="d-flex align-items-center gap-3 mb-4">
+                    <img t-attf-src="/web/binary/company_logo?company={{ company.id }}" alt="Logo"
+                         style="max-height: 48px; max-width: 160px;"/>
+                    <div class="fs-5 fw-bold" t-out="company.name"/>
+                </div>
+                <t t-out="0"/>
+            </div>
+        </t>
+    </template>
+
+    <template id="page_index" name="Appointments: types">
+        <t t-call="innotexia_appointment.layout">
+            <h1 class="h3 mb-3">Book an appointment</h1>
+            <div t-if="not appointment_types" class="alert alert-info">No appointment can be booked online for the moment.</div>
+            <div class="row g-3">
+                <div t-foreach="appointment_types" t-as="appt_type" class="col-md-6">
+                    <a t-attf-href="/book/{{ appt_type.id }}" class="card h-100 text-decoration-none text-reset shadow-sm">
+                        <div class="card-body">
+                            <h2 class="h5 card-title" t-out="appt_type.name"/>
+                            <div class="text-muted small mb-2">
+                                <i class="fa fa-clock-o me-1"/><t t-out="int(round(appt_type.duration * 60))"/> min
+                                <t t-if="appt_type.location"><i class="fa fa-map-marker ms-3 me-1"/><t t-out="appt_type.location"/></t>
+                            </div>
+                            <div class="card-text small" t-out="appt_type.description"/>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </t>
+    </template>
+
+    <template id="type_header" name="Appointments: type header">
+        <div class="mb-3">
+            <h1 class="h3 mb-1" t-out="appt_type.name"/>
+            <div class="text-muted">
+                <i class="fa fa-clock-o me-1"/><t t-out="int(round(appt_type.duration * 60))"/> min
+                <t t-if="appt_type.location"><i class="fa fa-map-marker ms-3 me-1"/><t t-out="appt_type.location"/></t>
+                <span class="ms-3"><i class="fa fa-globe me-1"/><t t-out="appt_type.tz"/></span>
+            </div>
+        </div>
+    </template>
+
+    <template id="page_type" name="Appointments: choose a time">
+        <t t-call="innotexia_appointment.layout">
+            <t t-set="base_url" t-value="move_token and ('/book/manage/%s/move' % move_token) or ('/book/%s' % appt_type.id)"/>
+            <t t-set="res_param" t-value="resource and ('&amp;resource=%s' % resource.id) or ''"/>
+            <t t-call="innotexia_appointment.type_header"/>
+            <div t-if="move_token" class="alert alert-info">
+                Choose the new time of your appointment <strong t-out="appointment.name"/>
+                (now <t t-out="appointment.when_display"/>).
+            </div>
+            <div t-elif="appt_type.description" class="mb-3" t-out="appt_type.description"/>
+            <div t-if="error" class="alert alert-warning" t-out="error"/>
+
+            <div t-if="appt_type.assign_mode == 'choice' and not move_token and len(appt_type.resource_ids) &gt; 1" class="mb-3">
+                <div class="fw-bold mb-2">With</div>
+                <div class="d-flex flex-wrap gap-2">
+                    <a t-attf-href="/book/{{ appt_type.id }}"
+                       t-attf-class="btn btn-sm {{ 'btn-primary' if not resource else 'btn-outline-primary' }}">Anyone available</a>
+                    <t t-foreach="appt_type.resource_ids" t-as="res">
+                        <a t-attf-href="/book/{{ appt_type.id }}?resource={{ res.id }}"
+                           t-attf-class="btn btn-sm {{ 'btn-primary' if resource == res else 'btn-outline-primary' }}">
+                            <t t-out="res.name"/><small t-if="res.description" class="ms-1 opacity-75" t-out="'(%s)' % res.description"/>
+                        </a>
+                    </t>
+                </div>
+            </div>
+
+            <div class="card shadow-sm">
+                <div class="card-header d-flex justify-content-between align-items-center bg-white">
+                    <a t-if="week['prev_day']" t-attf-href="{{ base_url }}?day={{ week['prev_day'] }}{{ res_param }}"
+                       class="btn btn-sm btn-outline-secondary" aria-label="Previous week"><i class="fa fa-chevron-left"/></a>
+                    <span t-else="" class="btn btn-sm btn-outline-secondary disabled"><i class="fa fa-chevron-left"/></span>
+                    <span class="fw-bold" t-out="week['period']"/>
+                    <a t-if="week['next_day']" t-attf-href="{{ base_url }}?day={{ week['next_day'] }}{{ res_param }}"
+                       class="btn btn-sm btn-outline-secondary" aria-label="Next week"><i class="fa fa-chevron-right"/></a>
+                    <span t-else="" class="btn btn-sm btn-outline-secondary disabled"><i class="fa fa-chevron-right"/></span>
+                </div>
+                <div class="card-body">
+                    <div t-if="not week['has_slots']" class="text-center text-muted py-4">
+                        <p>No free time this week.</p>
+                        <a t-if="week['next_free']" t-attf-href="{{ base_url }}?day={{ week['next_free'] }}{{ res_param }}"
+                           class="btn btn-primary">Next free time: <t t-out="week['next_free_label']"/></a>
+                    </div>
+                    <div t-else="" class="row g-2 row-cols-2 row-cols-sm-4 row-cols-lg-7">
+                        <div t-foreach="week['days']" t-as="day" class="col">
+                            <div class="text-center mb-2">
+                                <div class="fw-bold text-capitalize" t-out="day['label']"/>
+                                <div class="small text-muted" t-out="day['date']"/>
+                            </div>
+                            <div class="d-grid gap-1">
+                                <t t-foreach="day['slots']" t-as="slot">
+                                    <a t-if="move_token" class="btn btn-sm btn-outline-primary"
+                                       t-attf-href="/book/manage/{{ move_token }}/move/confirm?start={{ slot['key'] }}" t-out="slot['label']"/>
+                                    <a t-else="" class="btn btn-sm btn-outline-primary"
+                                       t-attf-href="/book/{{ appt_type.id }}/details?start={{ slot['key'] }}{{ res_param }}" t-out="slot['label']"/>
+                                </t>
+                                <span t-if="not day['slots']" class="text-center text-muted small">-</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-3">
+                <a t-if="move_token" t-attf-href="/book/manage/{{ move_token }}" class="small">Back to my appointment</a>
+                <a t-else="" href="/book" class="small">All appointment types</a>
+            </div>
+        </t>
+    </template>
+
+    <template id="page_details" name="Appointments: your details">
+        <t t-call="innotexia_appointment.layout">
+            <t t-call="innotexia_appointment.type_header"/>
+            <div class="alert alert-primary"><i class="fa fa-calendar-check-o me-2"/><strong t-out="slot_label"/>
+                <t t-if="resource"> - <t t-out="resource.name"/></t></div>
+            <div t-if="error" class="alert alert-danger" t-out="error"/>
+            <form t-attf-action="/book/{{ appt_type.id }}/confirm" method="post" class="card card-body shadow-sm">
+                <input type="hidden" name="csrf_token" t-att-value="request.csrf_token()"/>
+                <input type="hidden" name="start" t-att-value="start"/>
+                <input t-if="resource" type="hidden" name="resource" t-att-value="resource.id"/>
+                <div class="d-none" aria-hidden="true">
+                    <label for="website_url">Leave this field empty</label>
+                    <input type="text" id="website_url" name="website_url" tabindex="-1" autocomplete="off"/>
+                </div>
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <label class="form-label" for="name">Your name *</label>
+                        <input type="text" class="form-control" id="name" name="name" required="required" maxlength="120"
+                               t-att-value="form.get('name')" autocomplete="name"/>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label" for="email">Email *</label>
+                        <input type="email" class="form-control" id="email" name="email" required="required" maxlength="120"
+                               t-att-value="form.get('email')" autocomplete="email" dir="ltr"/>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label" for="phone">Phone</label>
+                        <input type="tel" class="form-control" id="phone" name="phone" maxlength="40"
+                               t-att-value="form.get('phone')" autocomplete="tel" dir="ltr"/>
+                    </div>
+                    <div class="col-12">
+                        <label class="form-label" for="notes">Message (optional)</label>
+                        <textarea class="form-control" id="notes" name="notes" rows="3" maxlength="2000" t-out="form.get('notes') or ''"/>
+                    </div>
+                </div>
+                <div class="d-flex justify-content-between align-items-center mt-3">
+                    <a t-attf-href="/book/{{ appt_type.id }}" class="small">Choose another time</a>
+                    <button type="submit" class="btn btn-primary">Confirm the appointment</button>
+                </div>
+            </form>
+        </t>
+    </template>
+
+    <template id="page_manage" name="Appointments: my appointment">
+        <t t-call="innotexia_appointment.layout">
+            <div t-if="new and appointment.state == 'confirmed'" class="alert alert-success">
+                <i class="fa fa-check-circle me-2"/>Your appointment is confirmed. A confirmation has been sent by email.</div>
+            <div t-elif="new" class="alert alert-info">
+                <i class="fa fa-hourglass-half me-2"/>Your request has been sent. You will receive an email when it is confirmed.</div>
+            <div t-if="done == 'moved'" class="alert alert-success"><i class="fa fa-check-circle me-2"/>Your appointment has been moved.</div>
+            <div t-if="done == 'cancelled'" class="alert alert-secondary">Your appointment has been cancelled.</div>
+            <div t-if="error" class="alert alert-danger" t-out="error"/>
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-start">
+                        <h1 class="h4" t-out="appointment.type_id.name"/>
+                        <span t-attf-class="badge {{ {'confirmed': 'text-bg-success', 'pending': 'text-bg-info', 'cancelled': 'text-bg-secondary'}.get(appointment.state, 'text-bg-light') }}"
+                              t-field="appointment.state"/>
+                    </div>
+                    <dl class="row mb-0 mt-2">
+                        <dt class="col-sm-3">When</dt><dd class="col-sm-9" t-out="appointment.when_display"/>
+                        <dt class="col-sm-3">With</dt><dd class="col-sm-9" t-out="appointment.resource_id.name"/>
+                        <t t-if="appointment.location"><dt class="col-sm-3">Where</dt><dd class="col-sm-9" t-out="appointment.location"/></t>
+                        <dt class="col-sm-3">Name</dt><dd class="col-sm-9" t-out="appointment.customer_name"/>
+                        <dt class="col-sm-3">Reference</dt><dd class="col-sm-9" t-out="appointment.name"/>
+                    </dl>
+                </div>
+                <div t-if="can_change" class="card-footer bg-white d-flex flex-wrap gap-2 justify-content-end">
+                    <a t-attf-href="/book/manage/{{ token }}/move" class="btn btn-outline-primary">Move</a>
+                    <form t-attf-action="/book/manage/{{ token }}/cancel" method="post" class="d-inline">
+                        <input type="hidden" name="csrf_token" t-att-value="request.csrf_token()"/>
+                        <button type="submit" class="btn btn-outline-danger">Cancel the appointment</button>
+                    </form>
+                </div>
+                <div t-elif="appointment.state in ('pending', 'confirmed')" class="card-footer bg-white small text-muted">
+                    This appointment is too close to be changed online. Please contact us.</div>
+            </div>
+            <div class="mt-3" t-if="appointment.type_id.published">
+                <a t-attf-href="/book/{{ appointment.type_id.id }}" class="small">Book another appointment</a>
+            </div>
+        </t>
+    </template>
+
+    <template id="page_move_confirm" name="Appointments: confirm the new time">
+        <t t-call="innotexia_appointment.layout">
+            <h1 class="h4">Move your appointment</h1>
+            <div class="card card-body shadow-sm">
+                <p class="mb-1 text-muted">From: <t t-out="appointment.when_display"/></p>
+                <p class="fs-5">To: <strong t-out="slot_label"/></p>
+                <form t-attf-action="/book/manage/{{ token }}/move/confirm" method="post" class="d-flex gap-2 justify-content-end">
+                    <input type="hidden" name="csrf_token" t-att-value="request.csrf_token()"/>
+                    <input type="hidden" name="start" t-att-value="start"/>
+                    <a t-attf-href="/book/manage/{{ token }}/move" class="btn btn-outline-secondary">Choose another time</a>
+                    <button type="submit" class="btn btn-primary">Confirm the new time</button>
+                </form>
+            </div>
+        </t>
+    </template>
+</odoo>

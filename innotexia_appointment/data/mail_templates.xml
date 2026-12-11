@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="mail_template_appointment_booked" model="mail.template">
+            <field name="name">Appointment: booked or moved</field>
+            <field name="model_id" ref="model_innotexia_appointment"/>
+            <field name="subject">{{ object.type_id.name }} - {{ object.when_display }}</field>
+            <field name="email_from">{{ (object.company_id.email_formatted or object.env.company.email_formatted or user.email_formatted) }}</field>
+            <field name="partner_to">{{ object.partner_id.id or '' }}</field>
+            <field name="email_to">{{ (not object.partner_id and object.email) or '' }}</field>
+            <field name="lang">{{ object.partner_id.lang }}</field>
+            <field name="auto_delete" eval="True"/>
+            <field name="body_html" type="html">
+<div style="margin: 0; padding: 0; font-size: 14px;">
+    <p>Hello <t t-out="object.customer_name or ''">Jane</t>,</p>
+    <p t-if="object.state == 'pending'">We have received your request. We will confirm it shortly.</p>
+    <p t-else="">Your appointment is confirmed.</p>
+    <table style="margin: 16px 0; border-collapse: collapse;">
+        <tr><td style="padding: 4px 12px 4px 0; color: #666;">Appointment</td><td style="padding: 4px 0;"><strong t-out="object.type_id.name or ''">Consultation</strong></td></tr>
+        <tr><td style="padding: 4px 12px 4px 0; color: #666;">When</td><td style="padding: 4px 0;"><strong t-out="object.when_display or ''">Monday</strong></td></tr>
+        <tr><td style="padding: 4px 12px 4px 0; color: #666;">With</td><td style="padding: 4px 0;" t-out="object.resource_id.name or ''">Dr Smith</td></tr>
+        <tr t-if="object.location"><td style="padding: 4px 12px 4px 0; color: #666;">Where</td><td style="padding: 4px 0;" t-out="object.location or ''">Main office</td></tr>
+        <tr><td style="padding: 4px 12px 4px 0; color: #666;">Reference</td><td style="padding: 4px 0;" t-out="object.name or ''">APT/2026/00001</td></tr>
+    </table>
+    <p>
+        <a t-att-href="object.manage_url" style="background-color: #1f6f8b; padding: 8px 16px; color: #ffffff; text-decoration: none; border-radius: 5px;">View, move or cancel</a>
+    </p>
+    <p>See you soon,<br/><t t-out="object.company_id.name or object.env.company.name or ''">My Company</t></p>
+</div>
+            </field>
+        </record>
+
+        <record id="mail_template_appointment_reminder" model="mail.template">
+            <field name="name">Appointment: reminder</field>
+            <field name="model_id" ref="model_innotexia_appointment"/>
+            <field name="subject">Reminder: {{ object.type_id.name }} - {{ object.when_display }}</field>
+            <field name="email_from">{{ (object.company_id.email_formatted or object.env.company.email_formatted or user.email_formatted) }}</field>
+            <field name="partner_to">{{ object.partner_id.id or '' }}</field>
+            <field name="email_to">{{ (not object.partner_id and object.email) or '' }}</field>
+            <field name="lang">{{ object.partner_id.lang }}</field>
+            <field name="auto_delete" eval="True"/>
+            <field name="body_html" type="html">
+<div style="margin: 0; padding: 0; font-size: 14px;">
+    <p>Hello <t t-out="object.customer_name or ''">Jane</t>,</p>
+    <p>This is a reminder of your appointment <strong t-out="object.type_id.name or ''">Consultation</strong>
+        on <strong t-out="object.when_display or ''">Monday</strong>
+        with <t t-out="object.resource_id.name or ''">Dr Smith</t>.</p>
+    <p t-if="object.location">Where: <t t-out="object.location or ''">Main office</t></p>
+    <p>
+        <a t-att-href="object.manage_url" style="background-color: #1f6f8b; padding: 8px 16px; color: #ffffff; text-decoration: none; border-radius: 5px;">View, move or cancel</a>
+    </p>
+    <p>See you soon,<br/><t t-out="object.company_id.name or object.env.company.name or ''">My Company</t></p>
+</div>
+            </field>
+        </record>
+
+        <record id="mail_template_appointment_cancelled" model="mail.template">
+            <field name="name">Appointment: cancelled</field>
+            <field name="model_id" ref="model_innotexia_appointment"/>
+            <field name="subject">Cancelled: {{ object.type_id.name }} - {{ object.when_display }}</field>
+            <field name="email_from">{{ (object.company_id.email_formatted or object.env.company.email_formatted or user.email_formatted) }}</field>
+            <field name="partner_to">{{ object.partner_id.id or '' }}</field>
+            <field name="email_to">{{ (not object.partner_id and object.email) or '' }}</field>
+            <field name="lang">{{ object.partner_id.lang }}</field>
+            <field name="auto_delete" eval="True"/>
+            <field name="body_html" type="html">
+<div style="margin: 0; padding: 0; font-size: 14px;">
+    <p>Hello <t t-out="object.customer_name or ''">Jane</t>,</p>
+    <p>Your appointment <strong t-out="object.type_id.name or ''">Consultation</strong>
+        on <strong t-out="object.when_display or ''">Monday</strong> is cancelled.</p>
+    <p t-if="object.type_id.published">You can book a new time here:
+        <a t-att-href="object.type_id.booking_url" t-out="object.type_id.booking_url or ''">booking page</a></p>
+    <p>Best regards,<br/><t t-out="object.company_id.name or object.env.company.name or ''">My Company</t></p>
+</div>
+            </field>
+        </record>
+    </data>
+</odoo>
