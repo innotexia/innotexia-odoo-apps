@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_appointment_root"
+              name="Appointments"
+              web_icon="innotexia_appointment,static/description/icon.png"
+              groups="group_appointment_user"
+              sequence="50"/>
+    <menuitem id="menu_appointment_list" name="Appointments" parent="menu_appointment_root"
+              action="action_appointment" sequence="10"/>
+    <menuitem id="menu_appointment_config" name="Configuration" parent="menu_appointment_root"
+              sequence="90" groups="group_appointment_manager"/>
+    <menuitem id="menu_appointment_type" name="Appointment types" parent="menu_appointment_config"
+              action="action_appointment_type" sequence="10"/>
+    <menuitem id="menu_appointment_resource" name="Resources" parent="menu_appointment_config"
+              action="action_appointment_resource" sequence="20"/>
+</odoo>

@@ -1,0 +1,12 @@
+id,name,model_id,group_id/id,operation,domain
+access_appointment_type_user,Appointment types: users read,innotexia.appointment.type,group_appointment_user,r,
+access_appointment_type_manager,Appointment types: managers,innotexia.appointment.type,group_appointment_manager,crud,
+access_appointment_slot_user,Opening hours: users read,innotexia.appointment.slot,group_appointment_user,r,
+access_appointment_slot_manager,Opening hours: managers,innotexia.appointment.slot,group_appointment_manager,crud,
+access_appointment_resource_user,Resources: users read,innotexia.appointment.resource,group_appointment_user,r,
+access_appointment_resource_manager,Resources: managers,innotexia.appointment.resource,group_appointment_manager,crud,
+access_appointment_user,Appointments: users,innotexia.appointment,group_appointment_user,cru,
+access_appointment_manager,Appointments: managers,innotexia.appointment,group_appointment_manager,crud,
+restrict_appointment_company,Appointments: multi-company,innotexia.appointment,,crud,"['|', ('company_id', '=', False), ('company_id', 'in', company_ids)]"
+restrict_appointment_type_company,Appointment types: multi-company,innotexia.appointment.type,,crud,"['|', ('company_id', '=', False), ('company_id', 'in', company_ids)]"
+restrict_appointment_resource_company,Appointment resources: multi-company,innotexia.appointment.resource,,crud,"['|', ('company_id', '=', False), ('company_id', 'in', company_ids)]"

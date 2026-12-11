@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="demo_resource_sarah" model="innotexia.appointment.resource">
+        <field name="name">Sarah Diallo</field>
+        <field name="kind">person</field>
+        <field name="user_id" ref="base.user_admin"/>
+        <field name="description">Senior advisor</field>
+        <field name="color">4</field>
+    </record>
+    <record id="demo_resource_omar" model="innotexia.appointment.resource">
+        <field name="name">Omar Benali</field>
+        <field name="kind">person</field>
+        <field name="user_id" ref="base.user_demo"/>
+        <field name="description">Advisor</field>
+        <field name="color">10</field>
+    </record>
+    <record id="demo_resource_room" model="innotexia.appointment.resource">
+        <field name="name">Meeting room A</field>
+        <field name="kind">room</field>
+        <field name="color">2</field>
+    </record>
+
+    <record id="demo_type_consultation" model="innotexia.appointment.type">
+        <field name="name">Consultation</field>
+        <field name="sequence">1</field>
+        <field name="duration">0.5</field>
+        <field name="min_notice_hours">1</field>
+        <field name="max_days">30</field>
+        <field name="tz">Africa/Nouakchott</field>
+        <field name="location">12 Avenue Gamal Abdel Nasser, Nouakchott</field>
+        <field name="assign_mode">choice</field>
+        <field name="description" type="html"><p>A 30-minute meeting with one of our advisors to study your needs.</p></field>
+        <field name="resource_ids" eval="[(6, 0, [ref('demo_resource_sarah'), ref('demo_resource_omar')])]"/>
+        <field name="slot_ids" eval="[(5, 0, 0)] + [(0, 0, {'weekday': str(d), 'hour_from': 9.0, 'hour_to': 12.5}) for d in range(5)] + [(0, 0, {'weekday': str(d), 'hour_from': 14.0, 'hour_to': 17.5}) for d in range(5)]"/>
+    </record>
+    <record id="demo_type_call" model="innotexia.appointment.type">
+        <field name="name">Discovery call</field>
+        <field name="sequence">2</field>
+        <field name="duration">0.25</field>
+        <field name="buffer_minutes">5</field>
+        <field name="min_notice_hours">2</field>
+        <field name="max_days">14</field>
+        <field name="tz">Africa/Nouakchott</field>
+        <field name="location">Phone or video call</field>
+        <field name="assign_mode">auto</field>
+        <field name="description" type="html"><p>A short call to answer your first questions.</p></field>
+        <field name="resource_ids" eval="[(6, 0, [ref('demo_resource_sarah'), ref('demo_resource_omar')])]"/>
+        <field name="slot_ids" eval="[(5, 0, 0)] + [(0, 0, {'weekday': str(d), 'hour_from': 10.0, 'hour_to': 16.0}) for d in range(6)]"/>
+    </record>
+    <record id="demo_type_room" model="innotexia.appointment.type">
+        <field name="name">Meeting room booking</field>
+        <field name="sequence">3</field>
+        <field name="duration">1.0</field>
+        <field name="tz">Africa/Nouakchott</field>
+        <field name="confirm_mode">manual</field>
+        <field name="description" type="html"><p>Book our meeting room for one hour. The team confirms your request.</p></field>
+        <field name="resource_ids" eval="[(6, 0, [ref('demo_resource_room')])]"/>
+        <field name="slot_ids" eval="[(5, 0, 0)] + [(0, 0, {'weekday': str(d), 'hour_from': 8.0, 'hour_to': 18.0}) for d in range(5)]"/>
+    </record>
+
+    <record id="demo_appointment_1" model="innotexia.appointment" context="{'appointment_no_mail': True}">
+        <field name="type_id" ref="demo_type_consultation"/>
+        <field name="resource_id" ref="demo_resource_sarah"/>
+        <field name="customer_name">Aminata Sow</field>
+        <field name="email">aminata.sow@example.com</field>
+        <field name="phone">+222 36 45 12 78</field>
+        <field name="start" eval="(DateTime.today() + relativedelta(days=1, hour=9, minute=30)).strftime('%Y-%m-%d %H:%M:%S')"/>
+        <field name="notes">First visit, I would like to discuss a new project.</field>
+    </record>
+    <record id="demo_appointment_2" model="innotexia.appointment" context="{'appointment_no_mail': True}">
+        <field name="type_id" ref="demo_type_consultation"/>
+        <field name="resource_id" ref="demo_resource_omar"/>
+        <field name="customer_name">Karim Haddad</field>
+        <field name="email">karim.haddad@example.com</field>
+        <field name="phone">+222 22 31 40 55</field>
+        <field name="start" eval="(DateTime.today() + relativedelta(days=1, hour=10)).strftime('%Y-%m-%d %H:%M:%S')"/>
+    </record>
+    <record id="demo_appointment_3" model="innotexia.appointment" context="{'appointment_no_mail': True}">
+        <field name="type_id" ref="demo_type_call"/>
+        <field name="resource_id" ref="demo_resource_sarah"/>
+        <field name="customer_name">Fatou Ndiaye</field>
+        <field name="email">fatou.ndiaye@example.com</field>
+        <field name="start" eval="(DateTime.today() + relativedelta(days=2, hour=11)).strftime('%Y-%m-%d %H:%M:%S')"/>
+    </record>
+    <record id="demo_appointment_4" model="innotexia.appointment" context="{'appointment_no_mail': True}">
+        <field name="type_id" ref="demo_type_room"/>
+        <field name="resource_id" ref="demo_resource_room"/>
+        <field name="customer_name">Youssef El Amrani</field>
+        <field name="email">youssef.elamrani@example.com</field>
+        <field name="start" eval="(DateTime.today() + relativedelta(days=2, hour=14)).strftime('%Y-%m-%d %H:%M:%S')"/>
+    </record>
+    <record id="demo_appointment_5" model="innotexia.appointment" context="{'appointment_no_mail': True}">
+        <field name="type_id" ref="demo_type_consultation"/>
+        <field name="resource_id" ref="demo_resource_omar"/>
+        <field name="customer_name">Lucie Martin</field>
+        <field name="email">lucie.martin@example.com</field>
+        <field name="start" eval="(DateTime.today() + relativedelta(days=3, hour=15)).strftime('%Y-%m-%d %H:%M:%S')"/>
+    </record>
+    <record id="demo_appointment_6" model="innotexia.appointment" context="{'appointment_no_mail': True}">
+        <field name="type_id" ref="demo_type_consultation"/>
+        <field name="resource_id" ref="demo_resource_sarah"/>
+        <field name="customer_name">Moussa Ba</field>
+        <field name="email">moussa.ba@example.com</field>
+        <field name="state">done</field>
+        <field name="start" eval="(DateTime.today() - relativedelta(days=1) + relativedelta(hour=11)).strftime('%Y-%m-%d %H:%M:%S')"/>
+    </record>
+</odoo>
