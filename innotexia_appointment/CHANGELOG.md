@@ -2,6 +2,11 @@
 
 All notable changes to this module are documented here.
 
+## [19.0.1.0.2] - 2026-12-11
+
+### Changed
+- Documentation: the WhatsApp Appointment Reminders option (WhatsApp confirmation, reminder and cancellation).
+
 ## [19.0.1.0.1] - 2026-12-11
 
 ### Fixed
