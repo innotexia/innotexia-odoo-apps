@@ -28,6 +28,43 @@ class BarcodeMobile(models.AbstractModel):
         return [("company_id", "in", self.env.companies.ids + [False])]
 
     @api.model
+    def _tracking(self, product):
+        """Tracking of a product as "none" / "lot" / "serial" (20.0 uses False for none)."""
+        return product.tracking or "none"
+
+    @api.model
+    def _find_packaging(self, code):
+        """Packaging barcode -> {"product", "qty"}: product.packaging up to 18.0, product.uom after."""
+        domain = [("barcode", "=", code), ("product_id", "!=", False)] + self._company_domain()
+        if "product.packaging" in self.env:
+            packaging = self.env["product.packaging"].search(domain, limit=1)
+            if packaging:
+                return {"product": packaging.product_id, "qty": packaging.qty or 1.0}
+        elif "product.uom" in self.env:
+            link = self.env["product.uom"].search(domain, limit=1)
+            if link:
+                qty = link.uom_id._compute_quantity(1.0, link.product_id.uom_id, round=False)
+                return {"product": link.product_id, "qty": qty or 1.0}
+        return None
+
+    @api.model
+    def _move_vals(self, product, vals):
+        """stock.move values; the ``name`` field only exists up to 18.0."""
+        if "name" in self.env["stock.move"]._fields:
+            vals = dict(vals, name=product.display_name)
+        return vals
+
+    @api.model
+    def _create_packaging(self, product, name, qty, barcode):
+        """Create a packaging of ``qty`` units with its own barcode (demo data and tests)."""
+        if "product.packaging" in self.env:
+            return self.env["product.packaging"].create(
+                {"name": name, "product_id": product.id, "qty": qty, "barcode": barcode})
+        uom = self.env["uom.uom"].create(
+            {"name": name, "relative_factor": qty, "relative_uom_id": product.uom_id.id})
+        return self.env["product.uom"].create({"product_id": product.id, "uom_id": uom.id, "barcode": barcode})
+
+    @api.model
     def _resolve(self, code):
         """Find what a scanned code points to.
 
@@ -42,12 +79,9 @@ class BarcodeMobile(models.AbstractModel):
         product = Product.search([("barcode", "=", code)] + self._company_domain(), limit=1)
         if product:
             return {"type": "product", "product": product, "qty": 1.0, "code": code}
-        packaging = self.env["product.packaging"].search(
-            [("barcode", "=", code), ("product_id", "!=", False)] + self._company_domain(), limit=1
-        )
+        packaging = self._find_packaging(code)
         if packaging:
-            return {"type": "product", "product": packaging.product_id, "qty": packaging.qty or 1.0,
-                    "packaging": packaging, "code": code}
+            return dict(packaging, type="product", code=code)
         lot = self.env["stock.lot"].search([("name", "=", code)] + self._company_domain(), limit=2)
         if len(lot) == 1:
             return {"type": "lot", "lot": lot, "product": lot.product_id, "qty": 1.0, "code": code}
@@ -73,7 +107,7 @@ class BarcodeMobile(models.AbstractModel):
             "name": product.display_name,
             "default_code": product.default_code or "",
             "barcode": product.barcode or "",
-            "tracking": product.tracking,
+            "tracking": self._tracking(product),
             "uom": product.uom_id.name,
         }
 
@@ -213,14 +247,14 @@ class BarcodeMobile(models.AbstractModel):
                 lot = self.env["stock.lot"].search(
                     [("name", "=", found["code"]), ("product_id", "=", pending.id)] + self._company_domain(), limit=1)
             if not lot:
-                if not ptype.use_create_lots:
+                if not (ptype.use_create_lots and ptype.code == "incoming"):
                     raise UserError(_("Lot/serial number %(lot)s does not exist for %(product)s.",
                                       lot=found["code"], product=pending.display_name))
                 lot_name = found["code"]
         if not product:
             raise UserError(_("Unknown barcode: %s", found["code"]))
 
-        if product.tracking != "none" and not lot and not lot_name:
+        if self._tracking(product) != "none" and not lot and not lot_name:
             return self._picking_data(picking, self._msg("lot", ""), need_lot=product)
         if product.tracking == "serial":
             qty = 1.0
@@ -231,8 +265,7 @@ class BarcodeMobile(models.AbstractModel):
             if not picking.company_id.barcode_mobile_allow_extra:
                 raise UserError(_("%(product)s is not planned in %(picking)s.",
                                   product=product.display_name, picking=picking.name))
-            move = self.env["stock.move"].create({
-                "name": product.display_name,
+            move = self.env["stock.move"].create(self._move_vals(product, {
                 "product_id": product.id,
                 "product_uom": product.uom_id.id,
                 "product_uom_qty": qty,
@@ -241,7 +274,7 @@ class BarcodeMobile(models.AbstractModel):
                 "location_dest_id": picking.location_dest_id.id,
                 "company_id": picking.company_id.id,
                 "picking_type_id": ptype.id,
-            })
+            }))
             move._action_confirm()
         qty_move = product.uom_id._compute_quantity(qty, move.product_uom)
 
@@ -292,7 +325,7 @@ class BarcodeMobile(models.AbstractModel):
         move = picking.move_ids.filtered(lambda m: m.id == int(move_id))
         if not move:
             raise UserError(_("This line no longer exists."))
-        if move.product_id.tracking != "none":
+        if self._tracking(move.product_id) != "none":
             raise UserError(_("Scan the lot/serial numbers of %s.", move.product_id.display_name))
         quantity = max(float(quantity), 0.0)
         scans = picking.barcode_scan_ids.filtered(lambda s: s.move_id == move)
@@ -329,7 +362,7 @@ class BarcodeMobile(models.AbstractModel):
         self._check_access()
         picking = self._get_picking(picking_id)
         for move in picking.move_ids.filtered(
-                lambda m: m.state not in ("done", "cancel") and m.product_id.tracking == "none"):
+                lambda m: m.state not in ("done", "cancel") and self._tracking(m.product_id) == "none"):
             self.set_move_qty(picking.id, move.id, move.product_uom_qty)
         return self._picking_data(picking)
 
@@ -374,7 +407,7 @@ class BarcodeMobile(models.AbstractModel):
         for move in picking.move_ids.filtered(lambda m: m.state not in ("done", "cancel")):
             scans = picking.barcode_scan_ids.filtered(lambda s: s.move_id == move)
             total = sum(scans.mapped("quantity"))
-            if move.product_id.tracking == "none":
+            if self._tracking(move.product_id) == "none":
                 move.quantity = total
                 move.picked = bool(total)
                 continue
@@ -472,7 +505,7 @@ class BarcodeMobile(models.AbstractModel):
             raise UserError(_("Unknown barcode: %s", found["code"]))
         if not product.is_storable:
             raise UserError(_("%s is not tracked in stock.", product.display_name))
-        if product.tracking != "none" and not lot:
+        if self._tracking(product) != "none" and not lot:
             return self.get_inventory(location.id, self._msg("lot", ""), need_lot=product)
         if product.tracking == "serial":
             qty = 1.0

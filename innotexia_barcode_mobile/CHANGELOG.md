@@ -2,6 +2,15 @@
 
 All notable changes to this module are documented here.
 
+## [18.0.1.0.1] - 2026-12-11
+
+### Fixed
+- A lot/serial number that does not exist is refused on deliveries and internal transfers
+  (it was created when the operation type allowed new lots); new lots are created on receipts only.
+
+### Changed
+- Packagings, tracking and stock move values read through small helpers, so the code is the same on 17.0 to 20.0.
+
 ## [18.0.1.0.0] - 2026-12-10
 
 ### Added

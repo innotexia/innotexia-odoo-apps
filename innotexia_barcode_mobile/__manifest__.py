@@ -1,6 +1,6 @@
 {
     "name": "Mobile Barcode for Community",
-    "version": "18.0.1.0.0",
+    "version": "18.0.1.0.1",
     "summary": "Scan with the phone camera: receipts, deliveries, inventory counts and product lookup",
     "description": "See static/description/index.html",
     "author": "Innotexia",

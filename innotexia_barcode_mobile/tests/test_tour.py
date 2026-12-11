@@ -13,11 +13,11 @@ class TestTour(HttpCase):
             "origin": "IBM-TOUR-1",
             "location_id": supplier.id,
             "location_dest_id": warehouse.lot_stock_id.id,
-            "move_ids": [(0, 0, {
-                "name": product.name, "product_id": product.id, "product_uom": product.uom_id.id,
+            "move_ids": [(0, 0, self.env["innotexia.barcode.mobile"]._move_vals(product, {
+                "product_id": product.id, "product_uom": product.uom_id.id,
                 "product_uom_qty": 1, "location_id": supplier.id,
                 "location_dest_id": warehouse.lot_stock_id.id,
-            })],
+            }))],
         })
         picking.action_confirm()
         self.start_tour("/odoo/action-innotexia_barcode_mobile.action_barcode_mobile",

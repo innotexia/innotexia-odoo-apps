@@ -18,18 +18,18 @@ class BarcodeMobileDemo(models.AbstractModel):
         if not stock.barcode:
             stock.barcode = "WH-STOCK"
 
-        def product(name, code, barcode, price, tracking="none"):
-            return Product.create({
-                "name": name, "is_storable": True, "default_code": code, "barcode": barcode,
-                "list_price": price, "standard_price": round(price / 2, 2), "tracking": tracking,
-            })
+        def product(name, code, barcode, price, tracking=None):
+            vals = {"name": name, "is_storable": True, "default_code": code, "barcode": barcode,
+                    "list_price": price, "standard_price": round(price / 2, 2)}
+            if tracking:
+                vals["tracking"] = tracking
+            return Product.create(vals)
 
         cable = product("USB-C Cable 1 m", "CAB-USBC-1", "6291041500213", 4.5)
         charger = product("Wall Charger 20 W", "CHG-20W", "6291041500220", 12.0)
         milk = product("Powdered Milk 400 g", "MLK-400", "6291041500237", 3.2, "lot")
         phone = product("Smartphone X2", "PHN-X2", "6291041500244", 189.0, "serial")
-        self.env["product.packaging"].create({
-            "name": "Box of 10", "product_id": cable.id, "qty": 10, "barcode": "16291041500210"})
+        self._create_packaging(cable, "Box of 10", 10, "16291041500210")
         lot = self.env["stock.lot"].create({
             "name": "MLK-2612-A", "product_id": milk.id, "company_id": self.env.company.id})
 
@@ -48,10 +48,10 @@ class BarcodeMobileDemo(models.AbstractModel):
                 "origin": origin,
                 "location_id": src.id,
                 "location_dest_id": dest.id,
-                "move_ids": [(0, 0, {
-                    "name": prod.name, "product_id": prod.id, "product_uom": unit.id,
+                "move_ids": [(0, 0, self._move_vals(prod, {
+                    "product_id": prod.id, "product_uom": unit.id,
                     "product_uom_qty": qty, "location_id": src.id, "location_dest_id": dest.id,
-                }) for prod, qty in lines],
+                })) for prod, qty in lines],
             })
             pick.action_confirm()
             pick.action_assign()

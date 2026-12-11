@@ -26,8 +26,7 @@ class BarcodeMobileCase(TransactionCase):
             "name": "IBM Lot", "is_storable": True, "barcode": "IBM0003", "tracking": "lot"})
         cls.p_serial = Product.create({
             "name": "IBM Serial", "is_storable": True, "barcode": "IBM0004", "tracking": "serial"})
-        cls.packaging = cls.env["product.packaging"].create({
-            "name": "IBM box", "product_id": cls.p_plain.id, "qty": 6, "barcode": "IBM-BOX-6"})
+        cls.packaging = cls.env["innotexia.barcode.mobile"]._create_packaging(cls.p_plain, "IBM box", 6, "IBM-BOX-6")
         cls.lot_a = cls.env["stock.lot"].create({
             "name": "IBM-LOT-A", "product_id": cls.p_lot.id, "company_id": cls.env.company.id})
         cls.api = cls.env["innotexia.barcode.mobile"].with_user(cls.user)
@@ -41,14 +40,13 @@ class BarcodeMobileCase(TransactionCase):
             "partner_id": cls.partner.id,
             "location_id": src.id,
             "location_dest_id": dest.id,
-            "move_ids": [(0, 0, {
-                "name": product.name,
+            "move_ids": [(0, 0, cls.env["innotexia.barcode.mobile"]._move_vals(product, {
                 "product_id": product.id,
                 "product_uom": product.uom_id.id,
                 "product_uom_qty": qty,
                 "location_id": src.id,
                 "location_dest_id": dest.id,
-            }) for product, qty in lines],
+            })) for product, qty in lines],
         })
         picking.action_confirm()
         if assign:
