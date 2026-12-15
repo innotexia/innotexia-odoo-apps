@@ -2,7 +2,7 @@
 MCP Server for Community
 ========================
 
-**Connect Claude, ChatGPT, Cursor and other AI assistants to Odoo with MCP, read-only by default**
+**Connect Claude, Cursor, VS Code and other AI assistants to Odoo with MCP, read-only by default**
 
 .. contents::
    :local:

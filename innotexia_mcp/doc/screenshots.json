@@ -1,0 +1,147 @@
+{
+ "viewport": [
+  1440,
+  900
+ ],
+ "steps": [
+  {
+   "goto": "/odoo/apps"
+  },
+  {
+   "wait": ".o_searchview_input"
+  },
+  {
+   "click": ".o_searchview_facet .o_facet_remove"
+  },
+  {
+   "sleep": 2
+  },
+  {
+   "fill": [
+    ".o_searchview_input",
+    "MCP Server for Community"
+   ]
+  },
+  {
+   "key": "Enter"
+  },
+  {
+   "sleep": 2
+  },
+  {
+   "highlight": ".o_kanban_record button[name='button_immediate_install']"
+  },
+  {
+   "shot": "install_01"
+  },
+  {
+   "click": ".o_kanban_record button[name='button_immediate_install']"
+  },
+  {
+   "sleep": 40
+  },
+  {
+   "goto": "/odoo"
+  },
+  {
+   "wait": ".o_main_navbar",
+   "timeout": 120
+  },
+  {
+   "eval": "(async () => { const rpc = (model, method, args, kwargs={}) => fetch('/web/dataset/call_kw', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({jsonrpc: '2.0', method: 'call', params: {model, method, args, kwargs}})}).then(r => r.json()).then(r => { if (r.error) throw new Error(JSON.stringify(r.error)); return r.result; }); await rpc('ir.config_parameter', 'set_param', ['innotexia_mcp.enabled', 'True']); await rpc('ir.config_parameter', 'set_param', ['web.base.url', 'https://erp.example.com']); await rpc('ir.config_parameter', 'set_param', ['web.base.url.freeze', 'True']); return true; })()"
+  },
+  {
+   "goto": "/odoo/action-innotexia_mcp.action_mcp_settings"
+  },
+  {
+   "wait": ".o_setting_box, .o_setting_container"
+  },
+  {
+   "sleep": 2
+  },
+  {
+   "shot": "config_01"
+  },
+  {
+   "goto": "/odoo/action-innotexia_mcp.action_mcp_connect"
+  },
+  {
+   "wait": ".o_form_view"
+  },
+  {
+   "sleep": 2
+  },
+  {
+   "shot": "config_02"
+  },
+  {
+   "eval": "document.querySelector('.o_form_view .o_notebook, .o_form_view .o_field_html:last-of-type') && document.querySelector('.o_form_view .o_notebook, .o_form_view .o_field_html:last-of-type').scrollIntoView({block: 'start'})"
+  },
+  {
+   "sleep": 1
+  },
+  {
+   "shot": "config_02b"
+  },
+  {
+   "goto": "/odoo/action-innotexia_mcp.action_mcp_model"
+  },
+  {
+   "wait": ".o_data_row"
+  },
+  {
+   "sleep": 1
+  },
+  {
+   "shot": "config_03"
+  },
+  {
+   "goto": "/odoo/action-innotexia_mcp.action_mcp_log"
+  },
+  {
+   "wait": ".o_data_row"
+  },
+  {
+   "sleep": 1
+  },
+  {
+   "shot": "usage_01"
+  },
+  {
+   "click": ".o_data_row td.o_data_cell"
+  },
+  {
+   "wait": ".o_form_view"
+  },
+  {
+   "sleep": 1
+  },
+  {
+   "shot": "usage_02"
+  },
+  {
+   "eval": "(async () => { const rpc = (model, method, args, kwargs={}) => fetch('/web/dataset/call_kw', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({jsonrpc: '2.0', method: 'call', params: {model, method, args, kwargs}})}).then(r => r.json()).then(r => { if (r.error) throw new Error(JSON.stringify(r.error)); return r.result; }); const langs = await rpc('res.lang', 'search', [[['code', '=', 'ar_001'], ['active', 'in', [true, false]]]]); const wiz = await rpc('base.language.install', 'create', [{lang_ids: [[6, 0, langs]]}]); await rpc('base.language.install', 'lang_install', [[wiz]]); await rpc('res.users', 'write', [[2], {lang: 'ar_001'}]); return true; })()"
+  },
+  {
+   "eval": "fetch('/web/session/get_session_info', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({jsonrpc: '2.0', method: 'call', params: {}})}).then(r => r.json()).then(r => fetch('/web/session/authenticate', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({jsonrpc: '2.0', method: 'call', params: {db: r.result.db, login: 'admin', password: 'admin'}})})).then(r => r.json()).then(r => r.result && r.result.user_context.lang)"
+  },
+  {
+   "sleep": 1
+  },
+  {
+   "goto": "/odoo/action-innotexia_mcp.action_mcp_connect"
+  },
+  {
+   "wait": ".o_form_view"
+  },
+  {
+   "sleep": 2
+  },
+  {
+   "shot": "usage_ar"
+  },
+  {
+   "eval": "(async () => { const rpc = (model, method, args, kwargs={}) => fetch('/web/dataset/call_kw', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({jsonrpc: '2.0', method: 'call', params: {model, method, args, kwargs}})}).then(r => r.json()).then(r => { if (r.error) throw new Error(JSON.stringify(r.error)); return r.result; }); await rpc('res.users', 'write', [[2], {lang: 'en_US'}]); return true; })()"
+  }
+ ]
+}

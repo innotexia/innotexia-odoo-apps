@@ -9,7 +9,7 @@
                 <app data-string="MCP Server" string="MCP Server" name="innotexia_mcp" groups="innotexia_mcp.group_mcp_manager">
                     <block title="Server" id="innotexia_mcp_server">
                         <setting id="innotexia_mcp_setting_enabled" string="MCP server"
-                                 help="Let AI assistants (Claude, ChatGPT, Cursor…) connect at /mcp with an Odoo API key. Each call uses the rights of the key's owner.">
+                                 help="Let AI assistants (Claude, Cursor, VS Code…) connect at /mcp with an Odoo API key. Each call uses the rights of the key's owner.">
                             <field name="innotexia_mcp_enabled"/>
                             <div class="mt8">
                                 <button name="%(innotexia_mcp.action_mcp_connect)d" type="action" string="Connect an assistant"

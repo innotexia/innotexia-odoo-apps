@@ -11,7 +11,7 @@ class InnotexiaMcpLog(models.Model):
     _order = "id desc"
 
     user_id = fields.Many2one("res.users", string="User", readonly=True, index=True, ondelete="cascade")
-    client = fields.Char("Assistant", readonly=True, help="Name sent by the AI client (Claude, ChatGPT, Cursor…)")
+    client = fields.Char("Assistant", readonly=True, help="Name sent by the AI client (Claude, Cursor, VS Code…)")
     tool = fields.Char(readonly=True, index=True)
     kind = fields.Selection([("read", "Read"), ("create", "Create"), ("write", "Update"),
                              ("delete", "Delete"), ("post", "Chatter")], readonly=True)
