@@ -9,7 +9,7 @@
         <field name="name">User</field>
         <field name="category_id" ref="module_category_mcp"/>
         <field name="implied_ids" eval="[(4, ref('base.group_user'))]"/>
-        <field name="comment">May connect an AI assistant (Claude, ChatGPT, Cursor…) to Odoo with an API key. The assistant only gets this user's rights.</field>
+        <field name="comment">May connect an AI assistant (Claude, Cursor, VS Code…) to Odoo with an API key. The assistant only gets this user's rights.</field>
     </record>
 
     <record id="group_mcp_manager" model="res.groups">
