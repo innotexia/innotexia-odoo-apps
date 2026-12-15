@@ -82,7 +82,11 @@ class TestMcpTools(McpCase):
         groups = self.ok("aggregate", model="res.partner", domain=[["name", "like", "Visible"]],
                          group_by=["city"], measures=["id:count"])["groups"]
         self.assertEqual({g["city"]: g["count"] for g in groups}, {"Nouakchott": 1, "Nouadhibou": 1})
+        self.env["res.partner"].create({"name": "Visible Gamma", "city": "Nouakchott"})
+        groups = self.ok("aggregate", model="res.partner", domain=[["name", "like", "Visible"]], group_by=["city"])["groups"]
+        self.assertEqual(groups[0], {"city": "Nouakchott", "count": 2}, "biggest group first")
         self.assertIn("Cannot group", self.ko("aggregate", model="res.partner", group_by=["nope"]))
+        self.assertIn("order", self.ko("aggregate", model="res.partner", group_by=["city"], order="email"))
 
     def test_user_rights_apply(self):
         """A record rule on the user's group limits what the assistant sees: no sudo anywhere."""

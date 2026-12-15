@@ -218,7 +218,8 @@ class InnotexiaMcpServer(models.AbstractModel):
                  "model": model, "domain": domain,
                  "group_by": {"type": "array", "items": {"type": "string"}},
                  "measures": {"type": "array", "items": {"type": "string"}},
-                 "limit": {"type": "integer", "description": "Max groups (default 100)"}},
+                 "limit": {"type": "integer", "description": "Max groups (default 100)"},
+                 "order": {"type": "string", "description": "'count desc' (default), 'count asc' or a group_by field"}},
                  "required": ["model", "group_by"]},
              "annotations": ro},
             {"name": "create_record", "kind": "create", "title": "Create a record",
@@ -544,7 +545,7 @@ class InnotexiaMcpServer(models.AbstractModel):
         return {"model": model, "count": count, "_count": count}
 
     @api.model
-    def _mcp_tool_aggregate(self, model, group_by, domain=None, measures=None, limit=100):
+    def _mcp_tool_aggregate(self, model, group_by, domain=None, measures=None, limit=100, order="count desc"):
         Model = self._mcp_get_model(model)
         info = self._mcp_fields_info(Model)
         domain = self._mcp_check_domain(domain, info)
@@ -567,7 +568,16 @@ class InnotexiaMcpServer(models.AbstractModel):
                 raise McpToolError(_("%s is not a number.", fname))
             aggregates.append("%s:%s" % (fname, func))
         limit = max(1, min(int(limit or 100), 500))
-        rows = Model._read_group(domain, groupby=list(group_by), aggregates=["__count"] + aggregates, limit=limit)
+        key, _sep, direction = str(order or "count desc").strip().partition(" ")
+        direction = "asc" if direction.strip().lower() == "asc" else "desc"
+        if key == "count":
+            order_spec = "__count %s" % direction
+        elif key in group_by:
+            order_spec = "%s %s" % (key, direction)
+        else:
+            raise McpToolError(_("order must be 'count desc', 'count asc' or one of the group_by fields."))
+        rows = Model._read_group(domain, groupby=list(group_by), aggregates=["__count"] + aggregates,
+                                 limit=limit, order=order_spec)
         groups = []
         for row in rows:
             entry = {}
