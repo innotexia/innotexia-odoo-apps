@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_mcp_root" name="MCP Server" web_icon="innotexia_mcp,static/description/icon.png"
+              groups="group_mcp_user" sequence="50"/>
+    <menuitem id="menu_mcp_connect" name="Connect an assistant" parent="menu_mcp_root"
+              action="action_mcp_connect" sequence="10"/>
+    <menuitem id="menu_mcp_log" name="Activity log" parent="menu_mcp_root" action="action_mcp_log" sequence="20"/>
+    <menuitem id="menu_mcp_config" name="Configuration" parent="menu_mcp_root" groups="group_mcp_manager" sequence="90"/>
+    <menuitem id="menu_mcp_model" name="Write access" parent="menu_mcp_config" action="action_mcp_model" sequence="10"/>
+    <menuitem id="menu_mcp_settings" name="Settings" parent="menu_mcp_config" action="action_mcp_settings"
+              groups="base.group_system" sequence="20"/>
+</odoo>

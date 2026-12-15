@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="mcp_log_view_list" model="ir.ui.view">
+        <field name="name">innotexia.mcp.log.list</field>
+        <field name="model">innotexia.mcp.log</field>
+        <field name="arch" type="xml">
+            <tree string="MCP calls" create="0" edit="0" decoration-danger="state == 'error'" decoration-info="kind not in ('read', False)">
+                <field name="create_date" string="Date"/>
+                <field name="user_id" widget="many2one_avatar_user"/>
+                <field name="client"/>
+                <field name="tool"/>
+                <field name="model"/>
+                <field name="record_count"/>
+                <field name="duration_ms" optional="hide"/>
+                <field name="kind" optional="hide"/>
+                <field name="state" widget="badge" decoration-success="state == 'done'" decoration-danger="state == 'error'"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="mcp_log_view_form" model="ir.ui.view">
+        <field name="name">innotexia.mcp.log.form</field>
+        <field name="model">innotexia.mcp.log</field>
+        <field name="arch" type="xml">
+            <form string="MCP call" create="0" edit="0">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="create_date" string="Date"/>
+                            <field name="user_id"/>
+                            <field name="client"/>
+                            <field name="state"/>
+                        </group>
+                        <group>
+                            <field name="tool"/>
+                            <field name="kind"/>
+                            <field name="model"/>
+                            <field name="record_count"/>
+                            <field name="duration_ms"/>
+                        </group>
+                    </group>
+                    <label for="arguments"/>
+                    <field name="arguments" class="font-monospace"/>
+                    <label for="error" invisible="not error"/>
+                    <field name="error" invisible="not error"/>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="mcp_log_view_search" model="ir.ui.view">
+        <field name="name">innotexia.mcp.log.search</field>
+        <field name="model">innotexia.mcp.log</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="user_id"/>
+                <field name="tool"/>
+                <field name="model"/>
+                <field name="client"/>
+                <filter name="filter_write" string="Changes" domain="[('kind', '!=', 'read')]"/>
+                <filter name="filter_error" string="Errors" domain="[('state', '=', 'error')]"/>
+                <separator/>
+                <filter name="filter_today" string="Today" domain="[('create_date', '&gt;=', context_today().strftime('%Y-%m-%d'))]"/>
+                <group>
+                    <filter name="group_user" string="User" context="{'group_by': 'user_id'}"/>
+                    <filter name="group_tool" string="Tool" context="{'group_by': 'tool'}"/>
+                    <filter name="group_model" string="Model" context="{'group_by': 'model'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="mcp_log_view_pivot" model="ir.ui.view">
+        <field name="name">innotexia.mcp.log.pivot</field>
+        <field name="model">innotexia.mcp.log</field>
+        <field name="arch" type="xml">
+            <pivot string="MCP calls">
+                <field name="user_id" type="row"/>
+                <field name="tool" type="col"/>
+            </pivot>
+        </field>
+    </record>
+
+    <record id="action_mcp_log" model="ir.actions.act_window">
+        <field name="name">Activity log</field>
+        <field name="res_model">innotexia.mcp.log</field>
+        <field name="view_mode">tree,form,pivot</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_empty_folder">No call yet</p>
+            <p>Every question an AI assistant asks Odoo, and every change it makes, appears here.</p>
+        </field>
+    </record>
+</odoo>

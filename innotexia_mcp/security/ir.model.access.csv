@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_mcp_model_user,mcp.model user,model_innotexia_mcp_model,group_mcp_user,1,0,0,0
+access_mcp_model_manager,mcp.model manager,model_innotexia_mcp_model,group_mcp_manager,1,1,1,1
+access_mcp_log_user,mcp.log user,model_innotexia_mcp_log,group_mcp_user,1,0,0,0
+access_mcp_log_manager,mcp.log manager,model_innotexia_mcp_log,group_mcp_manager,1,0,0,1
+access_mcp_connect_user,mcp.connect user,model_innotexia_mcp_connect,group_mcp_user,1,1,1,0
