@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="mcp_connect_view_form" model="ir.ui.view">
+        <field name="name">innotexia.mcp.connect.form</field>
+        <field name="model">innotexia.mcp.connect</field>
+        <field name="arch" type="xml">
+            <form string="Connect an AI assistant" create="0" delete="0">
+                <header>
+                    <button name="action_new_api_key" type="object" string="Create my API key" class="btn-primary" icon="fa-key"/>
+                    <button name="action_test" type="object" string="Test" icon="fa-plug" invisible="not enabled"/>
+                </header>
+                <sheet>
+                    <div class="alert alert-warning" role="alert" invisible="enabled">
+                        The MCP server is disabled. An administrator turns it on in Settings &gt; MCP Server.
+                    </div>
+                    <div class="alert alert-success" role="status" invisible="not test_result">
+                        <field name="test_result" nolabel="1"/>
+                    </div>
+                    <div class="oe_title">
+                        <h1>Connect an AI assistant</h1>
+                    </div>
+                    <group>
+                        <field name="enabled" invisible="1"/>
+                        <field name="url" widget="CopyClipboardChar"/>
+                    </group>
+                    <div class="text-muted mb-3">
+                        1. Create an API key (button above) and copy it: Odoo shows it only once.<br/>
+                        2. Paste the address and the key in your assistant (examples below).<br/>
+                        3. The assistant works with <b>your</b> access rights: it sees and changes only what you may.
+                        Writing is limited to the models your administrator opened.
+                    </div>
+                    <field name="examples" nolabel="1" readonly="1"/>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_mcp_connect" model="ir.actions.act_window">
+        <field name="name">Connect an assistant</field>
+        <field name="res_model">innotexia.mcp.connect</field>
+        <field name="view_mode">form</field>
+        <field name="target">current</field>
+    </record>
+</odoo>
