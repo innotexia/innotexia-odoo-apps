@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="module_category_mcp" model="ir.module.category">
+        <field name="name">MCP Server</field>
+        <field name="sequence">50</field>
+    </record>
+
+    <record id="res_groups_privilege_mcp" model="res.groups.privilege">
+        <field name="name">MCP Server</field>
+        <field name="category_id" ref="module_category_mcp"/>
+    </record>
+
+    <record id="group_mcp_user" model="res.groups">
+        <field name="name">User</field>
+        <field name="privilege_id" ref="res_groups_privilege_mcp"/>
+        <field name="implied_ids" eval="[(4, ref('base.group_user'))]"/>
+        <field name="comment">May connect an AI assistant (Claude, ChatGPT, Cursor…) to Odoo with an API key. The assistant only gets this user's rights.</field>
+    </record>
+
+    <record id="group_mcp_manager" model="res.groups">
+        <field name="name">Manager</field>
+        <field name="privilege_id" ref="res_groups_privilege_mcp"/>
+        <field name="implied_ids" eval="[(4, ref('group_mcp_user'))]"/>
+        <field name="user_ids" eval="[Command.link(ref('base.user_root')), Command.link(ref('base.user_admin'))]"/>
+        <field name="comment">Opens models to writing over MCP and sees every call of every user.</field>
+    </record>
+
+</odoo>

@@ -1,0 +1,12 @@
+# Changelog
+
+All notable changes to this module are documented here.
+
+## [20.0.1.0.0] - 2026-12-15
+
+### Added
+- MCP server at `/mcp` (Streamable HTTP, JSON responses), protocol versions 2024-11-05 to 2025-11-25.
+- Authentication with Odoo API keys; calls run with the key owner's rights; group "MCP Server / User".
+- Read tools: list_models, describe_model, search_records, read_records, count_records, aggregate.
+- Write tools opened model by model: create_record, update_record, delete_record, post_message.
+- Resource `odoo://context`, three prompts, activity log with daily purge, "Connect an assistant" screen.

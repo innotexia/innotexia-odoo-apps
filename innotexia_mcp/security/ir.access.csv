@@ -1,0 +1,6 @@
+id,name,model_id,group_id/id,operation,domain
+access_mcp_model_user,MCP write access: users read,innotexia.mcp.model,group_mcp_user,r,
+access_mcp_model_manager,MCP write access: managers,innotexia.mcp.model,group_mcp_manager,crud,
+access_mcp_log_user,MCP log: own calls,innotexia.mcp.log,group_mcp_user,r,"[('user_id', '=', user.id)]"
+access_mcp_log_manager,MCP log: all calls,innotexia.mcp.log,group_mcp_manager,rd,
+access_mcp_connect_user,Connect screen: users,innotexia.mcp.connect,group_mcp_user,cru,
