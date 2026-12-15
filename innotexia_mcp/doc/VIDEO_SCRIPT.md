@@ -2,7 +2,7 @@
 
 | Time | On screen | Voice-over / caption |
 |---|---|---|
-| 0–5 s | Banner | "Ask Claude, ChatGPT or Cursor about your Odoo — safely." |
+| 0–5 s | Banner | "Ask Claude, Cursor or VS Code about your Odoo — safely." |
 | 5–15 s | Settings > MCP Server, tick the box | "One setting. Odoo becomes an MCP server at /mcp." |
 | 15–25 s | Connect an assistant > Create my API key, copy the address | "Each user connects with their own key: the assistant gets their rights, nothing more." |
 | 25–40 s | Terminal: Claude Code asks "Top 5 customers this year?", answer appears | "Read-only by default: search, read, group and total." |

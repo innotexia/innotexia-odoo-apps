@@ -1,113 +1,588 @@
-<!-- App Store page: HTML + Bootstrap classes only. No JavaScript. Relative image paths. -->
-<section class="container mt-4">
-    <div class="row">
-        <div class="col-12 text-center">
-            <img src="banner.png" alt="MCP Server for Community" class="img-fluid mb-4"/>
-            <h1 style="color:#1F3A5F;">MCP Server for Community</h1>
-            <p class="lead">Connect Claude, ChatGPT, Cursor and other AI assistants to Odoo with MCP, read-only by default</p>
-            <p><span class="badge bg-success">Free</span> <span class="badge bg-primary">LGPL-3</span> <span class="badge bg-secondary">Odoo 18.0</span></p>
-        </div>
-    </div>
-</section>
-
-<section class="container mt-5">
-    <h2 class="text-center mb-4" style="color:#1F3A5F;">Key features</h2>
-    <div class="row">
-        <div class="col-md-4 mb-3"><div class="card h-100 p-3"><h4>Feature one</h4><p>TODO</p></div></div>
-        <div class="col-md-4 mb-3"><div class="card h-100 p-3"><h4>Feature two</h4><p>TODO</p></div></div>
-        <div class="col-md-4 mb-3"><div class="card h-100 p-3"><h4>Feature three</h4><p>TODO</p></div></div>
-        <div class="col-md-4 mb-3"><div class="card h-100 p-3"><h4>Feature four</h4><p>TODO</p></div></div>
-        <div class="col-md-4 mb-3"><div class="card h-100 p-3"><h4>Feature five</h4><p>TODO</p></div></div>
-        <div class="col-md-4 mb-3"><div class="card h-100 p-3"><h4>Feature six</h4><p>TODO</p></div></div>
-    </div>
-</section>
-
-<section class="container mt-5">
-    <h2 class="text-center mb-4" style="color:#1F3A5F;">Screenshots</h2>
-    <!-- 4 to 6 screenshots, each with a caption. -->
-    <div class="row mb-4">
-        <div class="col-12">
-            <h4>1. TODO caption</h4>
-            <img src="screenshots/01.png" alt="TODO" class="img-fluid border shadow-sm"/>
-        </div>
-    </div>
-</section>
-
-<section class="container mt-5">
-    <h2 style="color:#1F3A5F;">Installation</h2>
-    <ol>
-        <li>Download the module and copy the <code>innotexia_mcp</code> folder into your addons path.</li>
-        <li>Restart the Odoo server.</li>
-        <li>Go to <b>Apps</b>, click <b>Update Apps List</b>.</li>
-        <li>Search for <b>MCP Server for Community</b> and click <b>Activate</b>.</li>
-    </ol>
-</section>
-
-<section class="container mt-5">
-    <h2 style="color:#1F3A5F;">Configuration</h2>
-    <p>TODO</p>
-</section>
-
-<section class="container mt-5">
-    <h2 style="color:#1F3A5F;">User guide</h2>
-    <p>TODO</p>
-</section>
-
-<section class="container mt-5">
-    <h2 style="color:#1F3A5F;">FAQ</h2>
-    <h5>Is it really free?</h5>
-    <p>Yes. The module is free and released under the LGPL-3 license.</p>
-    <h5>Which Odoo editions are supported?</h5>
-    <p>Odoo Community (and it also installs on other editions).</p>
-    <h5>Does it send data to external services?</h5>
-    <p>TODO (state clearly every network call and how to disable it).</p>
-    <h5>Can I uninstall it safely?</h5>
-    <p>Yes. Uninstalling removes the module's own data and leaves standard records untouched.</p>
-    <h5>Can you adapt it to my needs?</h5>
-    <p>Yes &#8212; see the support section below.</p>
-</section>
-
-<section class="container mt-5">
-    <h2 style="color:#1F3A5F;">Compatibility</h2>
-    <p>Available for Odoo 18.0 (Community).</p>
-</section>
-
-<!-- SUPPORT_BLOCK:START -->
-<section class="container mt-5 mb-5">
-    <div class="row">
-        <div class="col-12 text-center">
-            <h2 class="mb-3" style="color:#1F3A5F;">Support by Innotexia</h2>
-            <p class="lead">Free, open-source (LGPL-3) and maintained. Questions, bugs or ideas? We answer.</p>
-        </div>
-    </div>
-    <div class="row mt-3">
-        <div class="col-md-4 mb-3">
-            <div class="card h-100 text-center p-3">
-                <h4>Website</h4>
-                <p><a href="https://innotexia.com/support" target="_blank" rel="noopener">https://innotexia.com/support</a></p>
-            </div>
-        </div>
-        <div class="col-md-4 mb-3">
-            <div class="card h-100 text-center p-3">
-                <h4>E-mail</h4>
-                <p><a href="mailto:support@innotexia.com">support@innotexia.com</a></p>
-            </div>
-        </div>
-        <div class="col-md-4 mb-3">
-            <div class="card h-100 text-center p-3">
-                <h4>Need customization?</h4>
-                <p><a href="mailto:support@innotexia.com?subject=Customization%20request">Contact us</a> for integration, custom features and training.</p>
-            </div>
-        </div>
-    </div>
-    <div class="row mt-4">
-        <div class="col-12">
-            <h3 class="text-center mb-3" style="color:#1F3A5F;">More free apps from Innotexia</h3>
-        </div>
-        <div class="col-md-4 mb-3"><div class="card h-100 p-3"><h5><a href="https://apps.odoo.com/apps/modules/18.0/innotexia_map_view" target="_blank" rel="noopener">Map View for Community</a></h5><p class="small mb-0">Leaflet &amp; OpenStreetMap view for any model with an address</p></div></div>
-        <div class="col-md-4 mb-3"><div class="card h-100 p-3"><h5><a href="https://apps.odoo.com/apps/modules/18.0/innotexia_ai_fields" target="_blank" rel="noopener">AI Fields for Community</a></h5><p class="small mb-0">Generate text with OpenAI, Gemini, Anthropic or Ollama</p></div></div>
-        <div class="col-md-4 mb-3"><div class="card h-100 p-3"><h5><a href="https://apps.odoo.com/apps/modules/18.0/innotexia_approvals" target="_blank" rel="noopener">Approvals for Community</a></h5><p class="small mb-0">Multi-level approval requests with kanban and activities</p></div></div>
-        <div class="col-md-4 mb-3"><div class="card h-100 p-3"><h5><a href="https://apps.odoo.com/apps/modules/18.0/innotexia_barcode_mobile" target="_blank" rel="noopener">Mobile Barcode for Community</a></h5><p class="small mb-0">Camera barcode scanning for receipts, picking and inventory</p></div></div>
-    </div>
-</section>
-<!-- SUPPORT_BLOCK:END -->
+<!-- App Store page generated by tools/make_store_page.py: HTML + Bootstrap only, no JavaScript. -->
+<section class="container mt-4 mb-5">
+<img src="banner.png" alt="MCP Server for Community" class="img-fluid mb-4" style="border-radius:14px;"/>
+<ul class="nav nav-pills justify-content-center mb-4" role="tablist">
+<li class="nav-item"><a class="nav-link px-4 active" data-bs-toggle="tab" href="#imcp-en" role="tab" style="font-weight:600;">English</a></li>
+<li class="nav-item"><a class="nav-link px-4" data-bs-toggle="tab" href="#imcp-fr" role="tab" style="font-weight:600;">Fran&#231;ais</a></li>
+<li class="nav-item"><a class="nav-link px-4" data-bs-toggle="tab" href="#imcp-ar" role="tab" style="font-weight:600;">&#1575;&#1604;&#1593;&#1585;&#1576;&#1610;&#1577;</a></li>
+</ul><div class="tab-content">
+<div class="tab-pane fade show active" id="imcp-en" role="tabpanel">
+<div class="p-4 p-md-5 mb-4 bg-secondary" style="background:#4B3B8F;border-radius:14px;">
+<p class="mb-2" style="color:#E8A33D;letter-spacing:.12em;font-size:.8rem;font-weight:700;">INNOTEXIA &#183; FREE &#183; ODOO 17 / 18 / 19 / 20</p>
+<h2 class="mb-3" style="color:#fff;font-weight:700;">MCP Server for Community</h2>
+<p class="lead mb-4" style="color:#fff;">Turn Odoo Community into an MCP server. Claude, Cursor, VS Code and other AI assistants answer questions on your data, with the rights of the connected user, read-only by default.</p><div class="row g-3">
+<div class="col-6 col-md-3"><div style="border-top:3px solid #E8A33D;padding-top:10px;"><div style="font-weight:700;color:#fff;">Ask your data</div><div class="small" style="color:#cfe9e4;">Search, read, group and total</div></div></div>
+<div class="col-6 col-md-3"><div style="border-top:3px solid #E8A33D;padding-top:10px;"><div style="font-weight:700;color:#fff;">Your rights, nothing more</div><div class="small" style="color:#cfe9e4;">Every call runs as the key owner</div></div></div>
+<div class="col-6 col-md-3"><div style="border-top:3px solid #E8A33D;padding-top:10px;"><div style="font-weight:700;color:#fff;">Read-only by default</div><div class="small" style="color:#cfe9e4;">Writing opened model by model</div></div></div>
+<div class="col-6 col-md-3"><div style="border-top:3px solid #E8A33D;padding-top:10px;"><div style="font-weight:700;color:#fff;">Everything is logged</div><div class="small" style="color:#cfe9e4;">User, assistant, tool, records</div></div></div>
+</div><div class="mt-4 pt-3" style="border-top:1px solid rgba(255,255,255,.25);"><span class="badge me-2 text-bg-success" style="background:#E8A33D;color:#4B3B8F;letter-spacing:.08em;">3 LANGUAGES</span><span style="color:#fff;">Interface, field labels and answers in English, French and Arabic, right-to-left included.</span></div></div>
+<ul class="nav nav-tabs mb-4" role="tablist">
+<li class="nav-item"><a class="nav-link active" data-bs-toggle="tab" href="#imcp-en-overview" role="tab" style="font-weight:600;">Overview</a></li>
+<li class="nav-item"><a class="nav-link" data-bs-toggle="tab" href="#imcp-en-setup" role="tab" style="font-weight:600;">Setup</a></li>
+<li class="nav-item"><a class="nav-link" data-bs-toggle="tab" href="#imcp-en-guide" role="tab" style="font-weight:600;">User manual</a></li>
+<li class="nav-item"><a class="nav-link" data-bs-toggle="tab" href="#imcp-en-faq" role="tab" style="font-weight:600;">FAQ</a></li>
+<li class="nav-item"><a class="nav-link" data-bs-toggle="tab" href="#imcp-en-support" role="tab" style="font-weight:600;">Support</a></li>
+</ul><div class="tab-content">
+<div class="tab-pane fade show active" id="imcp-en-overview" role="tabpanel">
+<div class="p-3 mb-4 bg-success-subtle" style="border:1px solid #E8A33D;background:#F1EEFA;border-radius:10px;"><h5 class="mb-1" style="color:#4B3B8F;">Where this module runs</h5><p class="mb-0"><strong>Odoo 20.0, on Odoo.sh or on your own server.</strong> The assistant must reach your Odoo address (HTTPS on the Internet). Free and open source (LGPL-3).</p></div>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">Ask Odoo in plain words, from the assistant you already use.</h3>
+<p style="font-size:1.05rem;">The <strong>Model Context Protocol (MCP)</strong> is the open standard AI assistants use to reach outside tools. With this module, your Odoo answers at <code>/mcp</code>: the assistant can list your models, read your records and compute totals, then answer &#8220;Who are my 5 best customers this year?&#8221; or &#8220;Which invoices are overdue, by customer?&#8221;.</p>
+<p style="font-size:1.05rem;">Security comes first: each person connects with <strong>their own Odoo API key</strong>, and the assistant gets <strong>exactly their rights and record rules</strong>, never more. Nothing is written until an administrator opens a model to writing.</p>
+<figure class="my-4"><img src="demo.webp" alt="The assistant asks Odoo through MCP; every call lands in the Activity log." class="img-fluid shadow-sm" style="border-radius:12px;"/>
+<figcaption class="text-muted small mt-2">The assistant asks Odoo through MCP; every call lands in the Activity log.</figcaption>
+</figure>
+<div class="row g-3 mt-3">
+<div class="col-md-6"><div class="p-4 h-100" style="border:1px solid #dee2e6;background:#fff;border-radius:10px;">
+<p class="mb-1" style="color:#6c757d;letter-spacing:.1em;font-size:.75rem;font-weight:700;">WITHOUT THIS MODULE</p><h4 class="mb-3" style="color:#4B3B8F;">Export, copy, paste</h4><ul class="mb-0" style="padding-inline-start:1.2rem;">
+<li class="mb-2" style="color:#6c757d;">Export a list to a spreadsheet, then paste it into the chat.</li>
+<li class="mb-2" style="color:#6c757d;">The data is already old when the answer comes.</li>
+<li class="mb-2" style="color:#6c757d;">Sharing a password or a database dump with a tool.</li>
+<li class="mb-2" style="color:#6c757d;">No trace of what the assistant saw.</li>
+</ul></div></div>
+<div class="col-md-6"><div class="p-4 h-100 bg-success-subtle" style="border:2px solid #E8A33D;background:#F1EEFA;border-radius:10px;">
+<p class="mb-1" style="color:#4B3B8F;letter-spacing:.1em;font-size:.75rem;font-weight:700;">WITH THIS MODULE</p><h4 class="mb-3" style="color:#4B3B8F;">The assistant asks Odoo</h4><ul class="mb-0" style="padding-inline-start:1.2rem;">
+<li class="mb-2">Live answers from <strong>your Odoo</strong>, with filters and totals.</li>
+<li class="mb-2"><strong>Per-user API key</strong>: the user's rights, nothing more.</li>
+<li class="mb-2"><strong>Read-only</strong> until you open a model.</li>
+<li class="mb-2"><strong>Activity log</strong> of every call.</li>
+</ul></div></div>
+</div>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">What you get</h3>
+<div class="row g-3">
+<div class="col-md-6"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><div style="font-size:1.6rem;line-height:1;">&#128268;</div><h5 class="mt-2 mb-1" style="color:#4B3B8F;">MCP server in Odoo</h5><p class="mb-0 text-muted">One address, <code>/mcp</code>, following the MCP standard (Streamable HTTP). Nothing to install next to Odoo.</p></div></div>
+<div class="col-md-6"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><div style="font-size:1.6rem;line-height:1;">&#128273;</div><h5 class="mt-2 mb-1" style="color:#4B3B8F;">Odoo API keys</h5><p class="mb-0 text-muted">Users create their key in one click. Revoke it from the user's preferences at any time.</p></div></div>
+<div class="col-md-6"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><div style="font-size:1.6rem;line-height:1;">&#128269;</div><h5 class="mt-2 mb-1" style="color:#4B3B8F;">Read tools</h5><p class="mb-0 text-muted">List models, describe fields, search, read, count, group and total (pivot-like).</p></div></div>
+<div class="col-md-6"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><div style="font-size:1.6rem;line-height:1;">&#9997;&#65039;</div><h5 class="mt-2 mb-1" style="color:#4B3B8F;">Write tools, on request</h5><p class="mb-0 text-muted">Create, update, chatter note, delete: opened model by model by an administrator.</p></div></div>
+<div class="col-md-6"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><div style="font-size:1.6rem;line-height:1;">&#128737;&#65039;</div><h5 class="mt-2 mb-1" style="color:#4B3B8F;">Safe by design</h5><p class="mb-0 text-muted">Users, groups, settings, keys and passwords can never be read or changed; secret fields are hidden.</p></div></div>
+<div class="col-md-6"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><div style="font-size:1.6rem;line-height:1;">&#128220;</div><h5 class="mt-2 mb-1" style="color:#4B3B8F;">Activity log</h5><p class="mb-0 text-muted">Who asked, with which assistant, which tool, which model, how many records, errors.</p></div></div>
+<div class="col-md-6"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><div style="font-size:1.6rem;line-height:1;">&#128172;</div><h5 class="mt-2 mb-1" style="color:#4B3B8F;">Marked in the chatter</h5><p class="mb-0 text-muted">What the assistant writes carries &#8220;through MCP&#8221; and the assistant's name.</p></div></div>
+<div class="col-md-6"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><div style="font-size:1.6rem;line-height:1;">&#127760;</div><h5 class="mt-2 mb-1" style="color:#4B3B8F;">Your language</h5><p class="mb-0 text-muted">Field labels and values in the user's language: English, French, Arabic&#8230;</p></div></div>
+</div>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">How it works</h3>
+<div class="row g-3">
+<div class="col-md-3"><div class="p-3 h-100 bg-light" style="background:#f8f9fa;border-radius:10px;"><div class="text-bg-secondary" style="width:34px;height:34px;border-radius:50%;background:#4B3B8F;color:#fff;font-weight:700;text-align:center;line-height:34px;">1</div>
+<p class="mb-0 mt-2">An administrator turns the MCP server on in Settings.</p></div></div>
+<div class="col-md-3"><div class="p-3 h-100 bg-light" style="background:#f8f9fa;border-radius:10px;"><div class="text-bg-secondary" style="width:34px;height:34px;border-radius:50%;background:#4B3B8F;color:#fff;font-weight:700;text-align:center;line-height:34px;">2</div>
+<p class="mb-0 mt-2">A user creates their API key in MCP Server &#8250; Connect an assistant.</p></div></div>
+<div class="col-md-3"><div class="p-3 h-100 bg-light" style="background:#f8f9fa;border-radius:10px;"><div class="text-bg-secondary" style="width:34px;height:34px;border-radius:50%;background:#4B3B8F;color:#fff;font-weight:700;text-align:center;line-height:34px;">3</div>
+<p class="mb-0 mt-2">They paste the address and the key in Claude Code, Cursor or VS Code.</p></div></div>
+<div class="col-md-3"><div class="p-3 h-100 bg-light" style="background:#f8f9fa;border-radius:10px;"><div class="text-bg-secondary" style="width:34px;height:34px;border-radius:50%;background:#4B3B8F;color:#fff;font-weight:700;text-align:center;line-height:34px;">4</div>
+<p class="mb-0 mt-2">They ask their question; the assistant calls Odoo; the call is logged.</p></div></div>
+</div>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">A tour in six screens</h3>
+<div class="my-4" style="border:1px solid #e9ecef;border-radius:10px; overflow:hidden;"><div class="tab-content">
+<div class="tab-pane fade show active" id="imcp-en-gtour-0" role="tabpanel"><img src="screenshots/s_settings.webp" alt="Settings &#8250; MCP Server: on/off, write access, limits, log" class="img-fluid d-block w-100"/><div class="px-3 py-2 text-bg-secondary" style="background:#4B3B8F;color:#fff;font-weight:600;">Settings &#8250; MCP Server: on/off, write access, limits, log</div></div>
+<div class="tab-pane fade" id="imcp-en-gtour-1" role="tabpanel"><img src="screenshots/s_connect.webp" alt="Address, API key and ready-to-copy setups" class="img-fluid d-block w-100"/><div class="px-3 py-2 text-bg-secondary" style="background:#4B3B8F;color:#fff;font-weight:600;">Address, API key and ready-to-copy setups</div></div>
+<div class="tab-pane fade" id="imcp-en-gtour-2" role="tabpanel"><img src="screenshots/s_model.webp" alt="Writing opened model by model" class="img-fluid d-block w-100"/><div class="px-3 py-2 text-bg-secondary" style="background:#4B3B8F;color:#fff;font-weight:600;">Writing opened model by model</div></div>
+<div class="tab-pane fade" id="imcp-en-gtour-3" role="tabpanel"><img src="screenshots/s_chat.webp" alt="A question answered from live Odoo data" class="img-fluid d-block w-100"/><div class="px-3 py-2 text-bg-secondary" style="background:#4B3B8F;color:#fff;font-weight:600;">A question answered from live Odoo data</div></div>
+<div class="tab-pane fade" id="imcp-en-gtour-4" role="tabpanel"><img src="screenshots/s_log.webp" alt="Every call, by user and assistant" class="img-fluid d-block w-100"/><div class="px-3 py-2 text-bg-secondary" style="background:#4B3B8F;color:#fff;font-weight:600;">Every call, by user and assistant</div></div>
+<div class="tab-pane fade" id="imcp-en-gtour-5" role="tabpanel"><img src="screenshots/s_ar.webp" alt="The interface in Arabic, right to left" class="img-fluid d-block w-100"/><div class="px-3 py-2 text-bg-secondary" style="background:#4B3B8F;color:#fff;font-weight:600;">The interface in Arabic, right to left</div></div>
+</div><ul class="nav nav-pills p-2 gap-2 bg-light" role="tablist" style="background:#f8f9fa;">
+<li class="nav-item"><a class="nav-link py-1 px-3 active" data-bs-toggle="tab" href="#imcp-en-gtour-0" role="tab" style="font-size:.9rem;font-weight:600;">Settings</a></li>
+<li class="nav-item"><a class="nav-link py-1 px-3" data-bs-toggle="tab" href="#imcp-en-gtour-1" role="tab" style="font-size:.9rem;font-weight:600;">Connect an assistant</a></li>
+<li class="nav-item"><a class="nav-link py-1 px-3" data-bs-toggle="tab" href="#imcp-en-gtour-2" role="tab" style="font-size:.9rem;font-weight:600;">Write access</a></li>
+<li class="nav-item"><a class="nav-link py-1 px-3" data-bs-toggle="tab" href="#imcp-en-gtour-3" role="tab" style="font-size:.9rem;font-weight:600;">In the assistant</a></li>
+<li class="nav-item"><a class="nav-link py-1 px-3" data-bs-toggle="tab" href="#imcp-en-gtour-4" role="tab" style="font-size:.9rem;font-weight:600;">Activity log</a></li>
+<li class="nav-item"><a class="nav-link py-1 px-3" data-bs-toggle="tab" href="#imcp-en-gtour-5" role="tab" style="font-size:.9rem;font-weight:600;">In Arabic</a></li>
+</ul></div>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">Questions people ask their Odoo</h3>
+<div class="row g-3">
+<div class="col-md-6"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><div style="font-size:1.6rem;line-height:1;">&#128200;</div><h5 class="mt-2 mb-1" style="color:#4B3B8F;">Sales</h5><p class="mb-0 text-muted">&#8220;Sales of this month by salesperson, compared with last month.&#8221;</p></div></div>
+<div class="col-md-6"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><div style="font-size:1.6rem;line-height:1;">&#128176;</div><h5 class="mt-2 mb-1" style="color:#4B3B8F;">Receivables</h5><p class="mb-0 text-muted">&#8220;Overdue invoices grouped by customer, oldest first.&#8221;</p></div></div>
+<div class="col-md-6"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><div style="font-size:1.6rem;line-height:1;">&#128230;</div><h5 class="mt-2 mb-1" style="color:#4B3B8F;">Stock</h5><p class="mb-0 text-muted">&#8220;Products below zero or below their minimum.&#8221;</p></div></div>
+<div class="col-md-6"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><div style="font-size:1.6rem;line-height:1;">&#129534;</div><h5 class="mt-2 mb-1" style="color:#4B3B8F;">Data quality</h5><p class="mb-0 text-muted">&#8220;Customers without e-mail or phone&#8221; &#8212; and, if allowed, fix them.</p></div></div>
+</div>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">Requirements</h3>
+<ul style="padding-inline-start:1.2rem;"><li class="mb-2">Odoo 20.0 (Contacts and Discuss are enough; the assistant sees every app you have).</li><li class="mb-2">An MCP client: Claude Code, Claude Desktop, Cursor, VS Code, or any client that supports HTTP servers with a header.</li><li class="mb-2">Your Odoo reachable by the assistant, and one database per address (dbfilter).</li></ul>
+<div class="p-3 mb-4 bg-success-subtle" style="border:1px solid #E8A33D;background:#F1EEFA;border-radius:10px;"><h5 class="mb-1" style="color:#4B3B8F;">Web assistants</h5><p class="mb-0">ChatGPT and Claude.ai connect with a sign-in (OAuth) instead of a key: that is what <strong>MCP Server Pro</strong> adds, with per-assistant policies, approval of changes and business tools.</p></div>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">Works well with</h3>
+<div class="row g-3">
+<div class="col-md-4"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><span class="badge mb-2 text-bg-dark" style="background:#E8A33D;">FREE</span><h6><a href="https://apps.odoo.com/apps/modules/20.0/innotexia_ai_fields" target="_blank" rel="noopener">AI Fields</a></h6><p class="small text-muted mb-0">Generate texts with OpenAI, Gemini, Anthropic or Ollama on any field.</p></div></div>
+<div class="col-md-4"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><span class="badge mb-2 text-bg-dark" style="background:#E8A33D;">FREE</span><h6><a href="https://apps.odoo.com/apps/modules/20.0/innotexia_approvals" target="_blank" rel="noopener">Approvals</a></h6><p class="small text-muted mb-0">Request, approve or refuse: purchases, expenses, leave, documents.</p></div></div>
+<div class="col-md-4"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><span class="badge mb-2 text-bg-dark" style="background:#E8A33D;">FREE</span><h6><a href="https://apps.odoo.com/apps/modules/20.0/innotexia_barcode_mobile" target="_blank" rel="noopener">Mobile Barcode</a></h6><p class="small text-muted mb-0">Receipts, deliveries and inventory with the phone camera.</p></div></div>
+</div>
+</div>
+<div class="tab-pane fade" id="imcp-en-setup" role="tabpanel">
+<h3 class="mt-0 mb-2" style="color:#4B3B8F;font-weight:700;">Ready in about five minutes</h3>
+<p class="text-muted mb-4">Three steps, then ask your first question.</p>
+<h4 class="mt-4 mb-2" style="color:#4B3B8F;font-weight:700;">1 &#183; Turn the server on</h4>
+<p style="font-size:1.05rem;"><strong>Settings &#8250; MCP Server</strong>: tick <strong>MCP server</strong>. Give the group <strong>MCP Server / User</strong> to the people allowed to connect an assistant (administrators have it).</p>
+<figure class="my-4"><img src="screenshots/s_settings.webp" alt="1 Server on &#183; 2 Write access &#183; 3 Limits and log" class="img-fluid shadow-sm" style="border-radius:12px;"/>
+<figcaption class="text-muted small mt-2">1 Server on &#183; 2 Write access &#183; 3 Limits and log</figcaption>
+</figure>
+<h4 class="mt-4 mb-2" style="color:#4B3B8F;font-weight:700;">2 &#183; Create an API key</h4>
+<p style="font-size:1.05rem;"><strong>MCP Server &#8250; Connect an assistant &#8250; Create my API key</strong>. Odoo asks for your password, then shows the key <strong>once</strong>: copy it.</p>
+<figure class="my-4"><img src="screenshots/s_connect.webp" alt="The address of your server and ready-to-copy setups" class="img-fluid shadow-sm" style="border-radius:12px;"/>
+<figcaption class="text-muted small mt-2">The address of your server and ready-to-copy setups</figcaption>
+</figure>
+<h4 class="mt-4 mb-2" style="color:#4B3B8F;font-weight:700;">3 &#183; Add the server to your assistant</h4>
+<p style="font-size:1.05rem;">Claude Code:</p>
+<pre class="p-3 my-3 bg-900" dir="ltr" style="background:#0f2622;color:#d3f9d8;border-radius:10px;text-align:left;white-space:pre-wrap;font-size:.88rem;">claude mcp add --transport http odoo https://YOUR-ODOO/mcp \
+  --header &quot;Authorization: Bearer YOUR_API_KEY&quot;</pre>
+<p style="font-size:1.05rem;">Claude Desktop, Cursor, VS Code (<code>mcp.json</code>):</p>
+<pre class="p-3 my-3 bg-900" dir="ltr" style="background:#0f2622;color:#d3f9d8;border-radius:10px;text-align:left;white-space:pre-wrap;font-size:.88rem;">{&quot;mcpServers&quot;: {&quot;odoo&quot;: {&quot;type&quot;: &quot;http&quot;, &quot;url&quot;: &quot;https://YOUR-ODOO/mcp&quot;,
+  &quot;headers&quot;: {&quot;Authorization&quot;: &quot;Bearer YOUR_API_KEY&quot;}}}}</pre>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">Optional: let the assistant write</h3>
+<p style="font-size:1.05rem;"><strong>MCP Server &#8250; Configuration &#8250; Write access</strong>: add a model and tick Create, Update, Chatter or Delete. Deletion also needs <strong>Allow deletion</strong> in the settings. The user's own rights still apply.</p>
+<figure class="my-4"><img src="screenshots/s_model.webp" alt="Contacts opened to update and chatter notes; everything else stays read-only" class="img-fluid shadow-sm" style="border-radius:12px;"/>
+<figcaption class="text-muted small mt-2">Contacts opened to update and chatter notes; everything else stays read-only</figcaption>
+</figure>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">Who can do what</h3>
+<div class="table-responsive my-3"><table class="table table-sm align-middle" style="border:1px solid #e9ecef;border-radius:10px;">
+<thead><tr><th class="text-bg-secondary" style="background:#4B3B8F;color:#fff;">Role</th><th class="text-bg-secondary" style="background:#4B3B8F;color:#fff;">Can</th></tr></thead><tbody>
+<tr><td>MCP Server / User</td><td>Connect an assistant with their key, see their own calls.</td></tr>
+<tr><td>MCP Server / Manager</td><td>Open models to writing, see every call.</td></tr>
+<tr><td>Settings administrator</td><td>Turn the server on, limits, deletion, origins.</td></tr>
+</tbody></table></div>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">Privacy and safety</h3>
+<ul style="padding-inline-start:1.2rem;"><li class="mb-2">Odoo never calls an AI provider: it only answers the assistant, which runs on your side.</li><li class="mb-2">Calls run with the key owner's rights and record rules; no superuser call.</li><li class="mb-2">Security and technical models (users, groups, settings, API keys, logs) are never reachable; password, token and secret fields are hidden.</li><li class="mb-2">At most 200 records per answer (setting); the log keeps 90 days by default.</li></ul>
+</div>
+<div class="tab-pane fade" id="imcp-en-guide" role="tabpanel">
+<h3 class="mt-0 mb-2" style="color:#4B3B8F;font-weight:700;">The tools the assistant gets</h3>
+<p class="text-muted mb-4">Read tools are always there; write tools only when opened.</p>
+<div class="table-responsive my-3"><table class="table table-sm align-middle" style="border:1px solid #e9ecef;border-radius:10px;">
+<thead><tr><th class="text-bg-secondary" style="background:#4B3B8F;color:#fff;">Tool</th><th class="text-bg-secondary" style="background:#4B3B8F;color:#fff;">What it does</th></tr></thead><tbody>
+<tr><td>list_models</td><td>Models the user can read.</td></tr>
+<tr><td>describe_model</td><td>Fields, types, labels, choices.</td></tr>
+<tr><td>search_records</td><td>Search with filters, sort, pages.</td></tr>
+<tr><td>read_records</td><td>Read records by id, long texts included.</td></tr>
+<tr><td>count_records</td><td>Count records.</td></tr>
+<tr><td>aggregate</td><td>Group and total, biggest first.</td></tr>
+<tr><td>create_record / update_record</td><td>Only on models opened to writing.</td></tr>
+<tr><td>delete_record</td><td>Only if deletion is allowed.</td></tr>
+<tr><td>post_message</td><td>Note or message in the chatter, marked &#8220;through MCP&#8221;.</td></tr>
+</tbody></table></div>
+<p style="font-size:1.05rem;">Also: the resource <code>odoo://context</code> (user, companies, currency, installed apps) and three ready prompts &#8212; sales of the month, overdue invoices, products to reorder.</p>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">In the assistant</h3>
+<figure class="my-4"><img src="screenshots/s_chat.webp" alt="The assistant chains describe_model, aggregate and search_records to answer" class="img-fluid shadow-sm" style="border-radius:12px;"/>
+<figcaption class="text-muted small mt-2">The assistant chains describe_model, aggregate and search_records to answer</figcaption>
+</figure>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">The activity log</h3>
+<figure class="my-4"><img src="screenshots/s_log.webp" alt="MCP Server &#8250; Activity log: filters Changes and Errors, group by user, tool or model" class="img-fluid shadow-sm" style="border-radius:12px;"/>
+<figcaption class="text-muted small mt-2">MCP Server &#8250; Activity log: filters Changes and Errors, group by user, tool or model</figcaption>
+</figure>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">Troubleshooting</h3>
+<div class="table-responsive my-3"><table class="table table-sm align-middle" style="border:1px solid #e9ecef;border-radius:10px;">
+<thead><tr><th class="text-bg-secondary" style="background:#4B3B8F;color:#fff;">Symptom</th><th class="text-bg-secondary" style="background:#4B3B8F;color:#fff;">Likely cause</th><th class="text-bg-secondary" style="background:#4B3B8F;color:#fff;">What to do</th></tr></thead><tbody>
+<tr><td>401 Missing or invalid API key</td><td>Key mistyped, revoked or expired.</td><td>Create a new key and paste it again.</td></tr>
+<tr><td>403 not allowed to use MCP</td><td>The user lacks the MCP group.</td><td>Give MCP Server / User.</td></tr>
+<tr><td>503 disabled</td><td>Server off.</td><td>Settings &#8250; MCP Server &#8250; tick MCP server.</td></tr>
+<tr><td>400 No database selected</td><td>Several databases on the address.</td><td>Set dbfilter so the address serves one database.</td></tr>
+<tr><td>&#8220;not allowed to update&#8221;</td><td>Model not opened to writing.</td><td>MCP Server &#8250; Configuration &#8250; Write access.</td></tr>
+</tbody></table></div>
+</div>
+<div class="tab-pane fade" id="imcp-en-faq" role="tabpanel">
+<h3 class="mt-0 mb-2" style="color:#4B3B8F;font-weight:700;">Frequently asked questions</h3>
+<p class="text-muted mb-4">Click a question to open it.</p>
+<div class="mb-2" style="border:1px solid #e9ecef;border-radius:10px;"><a class="d-block p-3 text-decoration-none" data-bs-toggle="collapse" href="#imcp-en-faq-0" role="button" aria-expanded="false" style="color:#4B3B8F;font-weight:600;">Which assistants work?</a><div class="collapse" id="imcp-en-faq-0"><div class="px-3 pb-3">Any MCP client that can call an HTTP server with an <code>Authorization</code> header: Claude Code, Claude Desktop, Cursor, VS Code, Windsurf and others. Web assistants that need a sign-in (ChatGPT, Claude.ai) need MCP Server Pro.</div></div></div>
+<div class="mb-2" style="border:1px solid #e9ecef;border-radius:10px;"><a class="d-block p-3 text-decoration-none" data-bs-toggle="collapse" href="#imcp-en-faq-1" role="button" aria-expanded="false" style="color:#4B3B8F;font-weight:600;">Does Odoo send my data to an AI?</a><div class="collapse" id="imcp-en-faq-1"><div class="px-3 pb-3">Odoo never calls an AI itself. The assistant you choose asks Odoo for data and receives only what the connected user may see.</div></div></div>
+<div class="mb-2" style="border:1px solid #e9ecef;border-radius:10px;"><a class="d-block p-3 text-decoration-none" data-bs-toggle="collapse" href="#imcp-en-faq-2" role="button" aria-expanded="false" style="color:#4B3B8F;font-weight:600;">Can the assistant change or delete data?</a><div class="collapse" id="imcp-en-faq-2"><div class="px-3 pb-3">Not by default. An administrator opens writing model by model; deletion needs a separate setting. Users, groups, settings and keys can never be changed.</div></div></div>
+<div class="mb-2" style="border:1px solid #e9ecef;border-radius:10px;"><a class="d-block p-3 text-decoration-none" data-bs-toggle="collapse" href="#imcp-en-faq-3" role="button" aria-expanded="false" style="color:#4B3B8F;font-weight:600;">Can a user see more through the assistant?</a><div class="collapse" id="imcp-en-faq-3"><div class="px-3 pb-3">No. Each call runs with the rights and record rules of the key's owner, exactly like in the Odoo screens.</div></div></div>
+<div class="mb-2" style="border:1px solid #e9ecef;border-radius:10px;"><a class="d-block p-3 text-decoration-none" data-bs-toggle="collapse" href="#imcp-en-faq-4" role="button" aria-expanded="false" style="color:#4B3B8F;font-weight:600;">How do I cut access?</a><div class="collapse" id="imcp-en-faq-4"><div class="px-3 pb-3">Revoke the key (user preferences &#8250; API keys), remove the MCP group, or untick MCP server in Settings.</div></div></div>
+<div class="mb-2" style="border:1px solid #e9ecef;border-radius:10px;"><a class="d-block p-3 text-decoration-none" data-bs-toggle="collapse" href="#imcp-en-faq-5" role="button" aria-expanded="false" style="color:#4B3B8F;font-weight:600;">Is it really free?</a><div class="collapse" id="imcp-en-faq-5"><div class="px-3 pb-3">Yes, free and open source (LGPL-3), for Odoo 17, 18, 19 and 20.</div></div></div>
+<div class="mb-2" style="border:1px solid #e9ecef;border-radius:10px;"><a class="d-block p-3 text-decoration-none" data-bs-toggle="collapse" href="#imcp-en-faq-6" role="button" aria-expanded="false" style="color:#4B3B8F;font-weight:600;">Does it work with Odoo Online?</a><div class="collapse" id="imcp-en-faq-6"><div class="px-3 pb-3">Only if your plan allows custom modules and your assistant can reach the address. Odoo.sh and your own server are the usual setups.</div></div></div>
+</div>
+<div class="tab-pane fade" id="imcp-en-support" role="tabpanel">
+<h3 class="mt-0 mb-2" style="color:#4B3B8F;font-weight:700;">Support by Innotexia</h3>
+<p class="text-muted mb-4">Questions, bugs or ideas? We answer in English, French and Arabic.</p>
+<div class="row g-3">
+<div class="col-md-4"><div class="p-3 h-100 text-center" style="border:1px solid #e9ecef;border-radius:10px;"><h5 style="color:#4B3B8F;">Website</h5><a href="https://innotexia.com/support" target="_blank" rel="noopener">innotexia.com/support</a></div></div>
+<div class="col-md-4"><div class="p-3 h-100 text-center" style="border:1px solid #e9ecef;border-radius:10px;"><h5 style="color:#4B3B8F;">E-mail</h5><a href="mailto:support@innotexia.com" target="_blank" rel="noopener">support@innotexia.com</a></div></div>
+<div class="col-md-4"><div class="p-3 h-100 text-center" style="border:1px solid #e9ecef;border-radius:10px;"><h5 style="color:#4B3B8F;">Need customization?</h5><a href="mailto:support@innotexia.com?subject=Customization%20request" target="_blank" rel="noopener">Contact us</a></div></div>
+</div>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">Free apps from Innotexia</h3>
+<div class="row g-3">
+<div class="col-md-4"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><h6><a href="https://apps.odoo.com/apps/modules/20.0/innotexia_map_view" target="_blank" rel="noopener">Map View for Community</a></h6><p class="small text-muted mb-0">Leaflet &amp; OpenStreetMap view for any model with an address</p></div></div>
+<div class="col-md-4"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><h6><a href="https://apps.odoo.com/apps/modules/20.0/innotexia_ai_fields" target="_blank" rel="noopener">AI Fields for Community</a></h6><p class="small text-muted mb-0">Generate text with OpenAI, Gemini, Anthropic or Ollama</p></div></div>
+<div class="col-md-4"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><h6><a href="https://apps.odoo.com/apps/modules/20.0/innotexia_approvals" target="_blank" rel="noopener">Approvals for Community</a></h6><p class="small text-muted mb-0">Multi-level approval requests with kanban and activities</p></div></div>
+<div class="col-md-4"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><h6><a href="https://apps.odoo.com/apps/modules/20.0/innotexia_barcode_mobile" target="_blank" rel="noopener">Mobile Barcode for Community</a></h6><p class="small text-muted mb-0">Camera barcode scanning for receipts, picking and inventory</p></div></div>
+</div>
+</div>
+</div></div>
+<div class="tab-pane fade" id="imcp-fr" role="tabpanel">
+<div class="p-4 p-md-5 mb-4 bg-secondary" style="background:#4B3B8F;border-radius:14px;">
+<p class="mb-2" style="color:#E8A33D;letter-spacing:.12em;font-size:.8rem;font-weight:700;">INNOTEXIA &#183; GRATUIT &#183; ODOO 17 / 18 / 19 / 20</p>
+<h2 class="mb-3" style="color:#fff;font-weight:700;">MCP Server for Community</h2>
+<p class="lead mb-4" style="color:#fff;">Odoo Community devient un serveur MCP. Claude, Cursor, VS Code et d'autres assistants IA r&#233;pondent sur vos donn&#233;es, avec les droits de l'utilisateur connect&#233;, en lecture seule par d&#233;faut.</p><div class="row g-3">
+<div class="col-6 col-md-3"><div style="border-top:3px solid #E8A33D;padding-top:10px;"><div style="font-weight:700;color:#fff;">Interrogez vos donn&#233;es</div><div class="small" style="color:#cfe9e4;">Chercher, lire, regrouper, totaliser</div></div></div>
+<div class="col-6 col-md-3"><div style="border-top:3px solid #E8A33D;padding-top:10px;"><div style="font-weight:700;color:#fff;">Vos droits, rien de plus</div><div class="small" style="color:#cfe9e4;">Chaque appel au nom du titulaire de la cl&#233;</div></div></div>
+<div class="col-6 col-md-3"><div style="border-top:3px solid #E8A33D;padding-top:10px;"><div style="font-weight:700;color:#fff;">Lecture seule par d&#233;faut</div><div class="small" style="color:#cfe9e4;">&#201;criture ouverte mod&#232;le par mod&#232;le</div></div></div>
+<div class="col-6 col-md-3"><div style="border-top:3px solid #E8A33D;padding-top:10px;"><div style="font-weight:700;color:#fff;">Tout est journalis&#233;</div><div class="small" style="color:#cfe9e4;">Utilisateur, assistant, outil, enregistrements</div></div></div>
+</div><div class="mt-4 pt-3" style="border-top:1px solid rgba(255,255,255,.25);"><span class="badge me-2 text-bg-success" style="background:#E8A33D;color:#4B3B8F;letter-spacing:.08em;">3 LANGUES</span><span style="color:#fff;">Interface, libell&#233;s des champs et r&#233;ponses en anglais, fran&#231;ais et arabe, de droite &#224; gauche compris.</span></div></div>
+<ul class="nav nav-tabs mb-4" role="tablist">
+<li class="nav-item"><a class="nav-link active" data-bs-toggle="tab" href="#imcp-fr-overview" role="tab" style="font-weight:600;">Pr&#233;sentation</a></li>
+<li class="nav-item"><a class="nav-link" data-bs-toggle="tab" href="#imcp-fr-setup" role="tab" style="font-weight:600;">Installation</a></li>
+<li class="nav-item"><a class="nav-link" data-bs-toggle="tab" href="#imcp-fr-guide" role="tab" style="font-weight:600;">Mode d'emploi</a></li>
+<li class="nav-item"><a class="nav-link" data-bs-toggle="tab" href="#imcp-fr-faq" role="tab" style="font-weight:600;">FAQ</a></li>
+<li class="nav-item"><a class="nav-link" data-bs-toggle="tab" href="#imcp-fr-support" role="tab" style="font-weight:600;">Support</a></li>
+</ul><div class="tab-content">
+<div class="tab-pane fade show active" id="imcp-fr-overview" role="tabpanel">
+<div class="p-3 mb-4 bg-success-subtle" style="border:1px solid #E8A33D;background:#F1EEFA;border-radius:10px;"><h5 class="mb-1" style="color:#4B3B8F;">O&#249; ce module fonctionne</h5><p class="mb-0"><strong>Odoo 20.0, sur Odoo.sh ou sur votre serveur.</strong> L'assistant doit joindre l'adresse de votre Odoo (HTTPS sur Internet). Gratuit et open source (LGPL-3).</p></div>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">Posez vos questions &#224; Odoo, depuis l'assistant que vous utilisez d&#233;j&#224;.</h3>
+<p style="font-size:1.05rem;">Le <strong>Model Context Protocol (MCP)</strong> est le standard ouvert qui permet aux assistants IA d'utiliser des outils. Avec ce module, votre Odoo r&#233;pond sur <code>/mcp</code> : l'assistant liste vos mod&#232;les, lit vos enregistrements et calcule des totaux, puis r&#233;pond &#224; &#171; Quels sont mes 5 meilleurs clients cette ann&#233;e ? &#187; ou &#171; Quelles factures sont en retard, par client ? &#187;.</p>
+<p style="font-size:1.05rem;">La s&#233;curit&#233; d'abord : chacun se connecte avec <strong>sa propre cl&#233; API Odoo</strong>, et l'assistant re&#231;oit <strong>exactement ses droits et ses r&#232;gles d'acc&#232;s</strong>, jamais plus. Rien n'est &#233;crit tant qu'un administrateur n'a pas ouvert un mod&#232;le &#224; l'&#233;criture.</p>
+<figure class="my-4"><img src="demo.webp" alt="L'assistant interroge Odoo par MCP ; chaque appel est inscrit dans le journal." class="img-fluid shadow-sm" style="border-radius:12px;"/>
+<figcaption class="text-muted small mt-2">L'assistant interroge Odoo par MCP ; chaque appel est inscrit dans le journal.</figcaption>
+</figure>
+<div class="row g-3 mt-3">
+<div class="col-md-6"><div class="p-4 h-100" style="border:1px solid #dee2e6;background:#fff;border-radius:10px;">
+<p class="mb-1" style="color:#6c757d;letter-spacing:.1em;font-size:.75rem;font-weight:700;">SANS CE MODULE</p><h4 class="mb-3" style="color:#4B3B8F;">Exporter, copier, coller</h4><ul class="mb-0" style="padding-inline-start:1.2rem;">
+<li class="mb-2" style="color:#6c757d;">Exporter une liste dans un tableur, puis la coller dans la conversation.</li>
+<li class="mb-2" style="color:#6c757d;">Les donn&#233;es sont d&#233;j&#224; vieilles quand la r&#233;ponse arrive.</li>
+<li class="mb-2" style="color:#6c757d;">Donner un mot de passe ou une copie de la base &#224; un outil.</li>
+<li class="mb-2" style="color:#6c757d;">Aucune trace de ce que l'assistant a vu.</li>
+</ul></div></div>
+<div class="col-md-6"><div class="p-4 h-100 bg-success-subtle" style="border:2px solid #E8A33D;background:#F1EEFA;border-radius:10px;">
+<p class="mb-1" style="color:#4B3B8F;letter-spacing:.1em;font-size:.75rem;font-weight:700;">AVEC CE MODULE</p><h4 class="mb-3" style="color:#4B3B8F;">L'assistant interroge Odoo</h4><ul class="mb-0" style="padding-inline-start:1.2rem;">
+<li class="mb-2">Des r&#233;ponses en direct depuis <strong>votre Odoo</strong>, avec filtres et totaux.</li>
+<li class="mb-2"><strong>Cl&#233; API par utilisateur</strong> : ses droits, rien de plus.</li>
+<li class="mb-2"><strong>Lecture seule</strong> tant que vous n'ouvrez pas un mod&#232;le.</li>
+<li class="mb-2"><strong>Journal</strong> de chaque appel.</li>
+</ul></div></div>
+</div>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">Ce que vous obtenez</h3>
+<div class="row g-3">
+<div class="col-md-6"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><div style="font-size:1.6rem;line-height:1;">&#128268;</div><h5 class="mt-2 mb-1" style="color:#4B3B8F;">Serveur MCP dans Odoo</h5><p class="mb-0 text-muted">Une adresse, <code>/mcp</code>, selon le standard MCP (Streamable HTTP). Rien &#224; installer &#224; c&#244;t&#233; d'Odoo.</p></div></div>
+<div class="col-md-6"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><div style="font-size:1.6rem;line-height:1;">&#128273;</div><h5 class="mt-2 mb-1" style="color:#4B3B8F;">Cl&#233;s API Odoo</h5><p class="mb-0 text-muted">Chaque utilisateur cr&#233;e sa cl&#233; en un clic, et la r&#233;voque &#224; tout moment dans ses pr&#233;f&#233;rences.</p></div></div>
+<div class="col-md-6"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><div style="font-size:1.6rem;line-height:1;">&#128269;</div><h5 class="mt-2 mb-1" style="color:#4B3B8F;">Outils de lecture</h5><p class="mb-0 text-muted">Lister les mod&#232;les, d&#233;crire les champs, chercher, lire, compter, regrouper et totaliser.</p></div></div>
+<div class="col-md-6"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><div style="font-size:1.6rem;line-height:1;">&#9997;&#65039;</div><h5 class="mt-2 mb-1" style="color:#4B3B8F;">&#201;criture, sur demande</h5><p class="mb-0 text-muted">Cr&#233;er, modifier, noter dans le fil, supprimer : ouvert mod&#232;le par mod&#232;le par un administrateur.</p></div></div>
+<div class="col-md-6"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><div style="font-size:1.6rem;line-height:1;">&#128737;&#65039;</div><h5 class="mt-2 mb-1" style="color:#4B3B8F;">S&#251;r par conception</h5><p class="mb-0 text-muted">Utilisateurs, groupes, param&#232;tres, cl&#233;s et mots de passe ne sont jamais lus ni modifi&#233;s ; les champs secrets sont cach&#233;s.</p></div></div>
+<div class="col-md-6"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><div style="font-size:1.6rem;line-height:1;">&#128220;</div><h5 class="mt-2 mb-1" style="color:#4B3B8F;">Journal d'activit&#233;</h5><p class="mb-0 text-muted">Qui a demand&#233;, avec quel assistant, quel outil, quel mod&#232;le, combien d'enregistrements, quelles erreurs.</p></div></div>
+<div class="col-md-6"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><div style="font-size:1.6rem;line-height:1;">&#128172;</div><h5 class="mt-2 mb-1" style="color:#4B3B8F;">Signal&#233; dans le fil</h5><p class="mb-0 text-muted">Ce que l'assistant &#233;crit porte &#171; through MCP &#187; et le nom de l'assistant.</p></div></div>
+<div class="col-md-6"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><div style="font-size:1.6rem;line-height:1;">&#127760;</div><h5 class="mt-2 mb-1" style="color:#4B3B8F;">Votre langue</h5><p class="mb-0 text-muted">Libell&#233;s et valeurs dans la langue de l'utilisateur : anglais, fran&#231;ais, arabe&#8230;</p></div></div>
+</div>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">Comment &#231;a marche</h3>
+<div class="row g-3">
+<div class="col-md-3"><div class="p-3 h-100 bg-light" style="background:#f8f9fa;border-radius:10px;"><div class="text-bg-secondary" style="width:34px;height:34px;border-radius:50%;background:#4B3B8F;color:#fff;font-weight:700;text-align:center;line-height:34px;">1</div>
+<p class="mb-0 mt-2">Un administrateur active le serveur MCP dans les Param&#232;tres.</p></div></div>
+<div class="col-md-3"><div class="p-3 h-100 bg-light" style="background:#f8f9fa;border-radius:10px;"><div class="text-bg-secondary" style="width:34px;height:34px;border-radius:50%;background:#4B3B8F;color:#fff;font-weight:700;text-align:center;line-height:34px;">2</div>
+<p class="mb-0 mt-2">L'utilisateur cr&#233;e sa cl&#233; API dans MCP Server &#8250; Connect an assistant.</p></div></div>
+<div class="col-md-3"><div class="p-3 h-100 bg-light" style="background:#f8f9fa;border-radius:10px;"><div class="text-bg-secondary" style="width:34px;height:34px;border-radius:50%;background:#4B3B8F;color:#fff;font-weight:700;text-align:center;line-height:34px;">3</div>
+<p class="mb-0 mt-2">Il colle l'adresse et la cl&#233; dans Claude Code, Cursor ou VS Code.</p></div></div>
+<div class="col-md-3"><div class="p-3 h-100 bg-light" style="background:#f8f9fa;border-radius:10px;"><div class="text-bg-secondary" style="width:34px;height:34px;border-radius:50%;background:#4B3B8F;color:#fff;font-weight:700;text-align:center;line-height:34px;">4</div>
+<p class="mb-0 mt-2">Il pose sa question ; l'assistant interroge Odoo ; l'appel est journalis&#233;.</p></div></div>
+</div>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">Visite en six &#233;crans</h3>
+<div class="my-4" style="border:1px solid #e9ecef;border-radius:10px; overflow:hidden;"><div class="tab-content">
+<div class="tab-pane fade show active" id="imcp-fr-gtour-0" role="tabpanel"><img src="screenshots/s_settings.webp" alt="Param&#232;tres &#8250; MCP Server : activation, &#233;criture, limites, journal" class="img-fluid d-block w-100"/><div class="px-3 py-2 text-bg-secondary" style="background:#4B3B8F;color:#fff;font-weight:600;">Param&#232;tres &#8250; MCP Server : activation, &#233;criture, limites, journal</div></div>
+<div class="tab-pane fade" id="imcp-fr-gtour-1" role="tabpanel"><img src="screenshots/s_connect.webp" alt="Adresse, cl&#233; API et configurations pr&#234;tes &#224; copier" class="img-fluid d-block w-100"/><div class="px-3 py-2 text-bg-secondary" style="background:#4B3B8F;color:#fff;font-weight:600;">Adresse, cl&#233; API et configurations pr&#234;tes &#224; copier</div></div>
+<div class="tab-pane fade" id="imcp-fr-gtour-2" role="tabpanel"><img src="screenshots/s_model.webp" alt="&#201;criture ouverte mod&#232;le par mod&#232;le" class="img-fluid d-block w-100"/><div class="px-3 py-2 text-bg-secondary" style="background:#4B3B8F;color:#fff;font-weight:600;">&#201;criture ouverte mod&#232;le par mod&#232;le</div></div>
+<div class="tab-pane fade" id="imcp-fr-gtour-3" role="tabpanel"><img src="screenshots/s_chat.webp" alt="Une question trait&#233;e avec les donn&#233;es Odoo en direct" class="img-fluid d-block w-100"/><div class="px-3 py-2 text-bg-secondary" style="background:#4B3B8F;color:#fff;font-weight:600;">Une question trait&#233;e avec les donn&#233;es Odoo en direct</div></div>
+<div class="tab-pane fade" id="imcp-fr-gtour-4" role="tabpanel"><img src="screenshots/s_log.webp" alt="Chaque appel, par utilisateur et par assistant" class="img-fluid d-block w-100"/><div class="px-3 py-2 text-bg-secondary" style="background:#4B3B8F;color:#fff;font-weight:600;">Chaque appel, par utilisateur et par assistant</div></div>
+<div class="tab-pane fade" id="imcp-fr-gtour-5" role="tabpanel"><img src="screenshots/s_ar.webp" alt="L'interface en arabe, de droite &#224; gauche" class="img-fluid d-block w-100"/><div class="px-3 py-2 text-bg-secondary" style="background:#4B3B8F;color:#fff;font-weight:600;">L'interface en arabe, de droite &#224; gauche</div></div>
+</div><ul class="nav nav-pills p-2 gap-2 bg-light" role="tablist" style="background:#f8f9fa;">
+<li class="nav-item"><a class="nav-link py-1 px-3 active" data-bs-toggle="tab" href="#imcp-fr-gtour-0" role="tab" style="font-size:.9rem;font-weight:600;">Param&#232;tres</a></li>
+<li class="nav-item"><a class="nav-link py-1 px-3" data-bs-toggle="tab" href="#imcp-fr-gtour-1" role="tab" style="font-size:.9rem;font-weight:600;">Connecter un assistant</a></li>
+<li class="nav-item"><a class="nav-link py-1 px-3" data-bs-toggle="tab" href="#imcp-fr-gtour-2" role="tab" style="font-size:.9rem;font-weight:600;">Droits d'&#233;criture</a></li>
+<li class="nav-item"><a class="nav-link py-1 px-3" data-bs-toggle="tab" href="#imcp-fr-gtour-3" role="tab" style="font-size:.9rem;font-weight:600;">Dans l'assistant</a></li>
+<li class="nav-item"><a class="nav-link py-1 px-3" data-bs-toggle="tab" href="#imcp-fr-gtour-4" role="tab" style="font-size:.9rem;font-weight:600;">Journal</a></li>
+<li class="nav-item"><a class="nav-link py-1 px-3" data-bs-toggle="tab" href="#imcp-fr-gtour-5" role="tab" style="font-size:.9rem;font-weight:600;">En arabe</a></li>
+</ul></div>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">Ce qu'on demande &#224; son Odoo</h3>
+<div class="row g-3">
+<div class="col-md-6"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><div style="font-size:1.6rem;line-height:1;">&#128200;</div><h5 class="mt-2 mb-1" style="color:#4B3B8F;">Ventes</h5><p class="mb-0 text-muted">&#171; Ventes du mois par commercial, compar&#233;es au mois dernier. &#187;</p></div></div>
+<div class="col-md-6"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><div style="font-size:1.6rem;line-height:1;">&#128176;</div><h5 class="mt-2 mb-1" style="color:#4B3B8F;">Cr&#233;ances</h5><p class="mb-0 text-muted">&#171; Factures en retard regroup&#233;es par client, les plus anciennes d'abord. &#187;</p></div></div>
+<div class="col-md-6"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><div style="font-size:1.6rem;line-height:1;">&#128230;</div><h5 class="mt-2 mb-1" style="color:#4B3B8F;">Stock</h5><p class="mb-0 text-muted">&#171; Produits sous z&#233;ro ou sous leur minimum. &#187;</p></div></div>
+<div class="col-md-6"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><div style="font-size:1.6rem;line-height:1;">&#129534;</div><h5 class="mt-2 mb-1" style="color:#4B3B8F;">Qualit&#233; des donn&#233;es</h5><p class="mb-0 text-muted">&#171; Clients sans e-mail ni t&#233;l&#233;phone &#187; &#8212; et, si c'est permis, les corriger.</p></div></div>
+</div>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">Pr&#233;requis</h3>
+<ul style="padding-inline-start:1.2rem;"><li class="mb-2">Odoo 20.0 (Contacts et Discussion suffisent ; l'assistant voit toutes vos applications).</li><li class="mb-2">Un client MCP : Claude Code, Claude Desktop, Cursor, VS Code, ou tout client qui accepte un serveur HTTP avec un en-t&#234;te.</li><li class="mb-2">Votre Odoo joignable par l'assistant, une base par adresse (dbfilter).</li></ul>
+<div class="p-3 mb-4 bg-success-subtle" style="border:1px solid #E8A33D;background:#F1EEFA;border-radius:10px;"><h5 class="mb-1" style="color:#4B3B8F;">Assistants web</h5><p class="mb-0">ChatGPT et Claude.ai se connectent par une connexion (OAuth) au lieu d'une cl&#233; : c'est ce qu'ajoute <strong>MCP Server Pro</strong>, avec des r&#232;gles par assistant, la validation des modifications et des outils m&#233;tier.</p></div>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">Va bien avec</h3>
+<div class="row g-3">
+<div class="col-md-4"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><span class="badge mb-2 text-bg-dark" style="background:#E8A33D;">GRATUIT</span><h6><a href="https://apps.odoo.com/apps/modules/20.0/innotexia_ai_fields" target="_blank" rel="noopener">AI Fields</a></h6><p class="small text-muted mb-0">G&#233;n&#233;rer des textes avec OpenAI, Gemini, Anthropic ou Ollama sur n'importe quel champ.</p></div></div>
+<div class="col-md-4"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><span class="badge mb-2 text-bg-dark" style="background:#E8A33D;">GRATUIT</span><h6><a href="https://apps.odoo.com/apps/modules/20.0/innotexia_approvals" target="_blank" rel="noopener">Approvals</a></h6><p class="small text-muted mb-0">Demander, approuver ou refuser : achats, d&#233;penses, cong&#233;s, documents.</p></div></div>
+<div class="col-md-4"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><span class="badge mb-2 text-bg-dark" style="background:#E8A33D;">GRATUIT</span><h6><a href="https://apps.odoo.com/apps/modules/20.0/innotexia_barcode_mobile" target="_blank" rel="noopener">Mobile Barcode</a></h6><p class="small text-muted mb-0">R&#233;ceptions, livraisons et inventaire avec l'appareil photo du t&#233;l&#233;phone.</p></div></div>
+</div>
+</div>
+<div class="tab-pane fade" id="imcp-fr-setup" role="tabpanel">
+<h3 class="mt-0 mb-2" style="color:#4B3B8F;font-weight:700;">Pr&#234;t en cinq minutes environ</h3>
+<p class="text-muted mb-4">Trois &#233;tapes, puis votre premi&#232;re question.</p>
+<h4 class="mt-4 mb-2" style="color:#4B3B8F;font-weight:700;">1 &#183; Activer le serveur</h4>
+<p style="font-size:1.05rem;"><strong>Param&#232;tres &#8250; MCP Server</strong> : cochez <strong>MCP server</strong>. Donnez le groupe <strong>MCP Server / User</strong> aux personnes autoris&#233;es &#224; connecter un assistant (les administrateurs l'ont).</p>
+<figure class="my-4"><img src="screenshots/s_settings.webp" alt="1 Activation &#183; 2 Droits d'&#233;criture &#183; 3 Limites et journal" class="img-fluid shadow-sm" style="border-radius:12px;"/>
+<figcaption class="text-muted small mt-2">1 Activation &#183; 2 Droits d'&#233;criture &#183; 3 Limites et journal</figcaption>
+</figure>
+<h4 class="mt-4 mb-2" style="color:#4B3B8F;font-weight:700;">2 &#183; Cr&#233;er une cl&#233; API</h4>
+<p style="font-size:1.05rem;"><strong>MCP Server &#8250; Connect an assistant &#8250; Create my API key</strong>. Odoo demande votre mot de passe, puis affiche la cl&#233; <strong>une seule fois</strong> : copiez-la.</p>
+<figure class="my-4"><img src="screenshots/s_connect.webp" alt="L'adresse de votre serveur et les configurations pr&#234;tes &#224; copier" class="img-fluid shadow-sm" style="border-radius:12px;"/>
+<figcaption class="text-muted small mt-2">L'adresse de votre serveur et les configurations pr&#234;tes &#224; copier</figcaption>
+</figure>
+<h4 class="mt-4 mb-2" style="color:#4B3B8F;font-weight:700;">3 &#183; Ajouter le serveur &#224; l'assistant</h4>
+<p style="font-size:1.05rem;">Claude Code :</p>
+<pre class="p-3 my-3 bg-900" dir="ltr" style="background:#0f2622;color:#d3f9d8;border-radius:10px;text-align:left;white-space:pre-wrap;font-size:.88rem;">claude mcp add --transport http odoo https://YOUR-ODOO/mcp \
+  --header &quot;Authorization: Bearer YOUR_API_KEY&quot;</pre>
+<p style="font-size:1.05rem;">Claude Desktop, Cursor, VS Code (<code>mcp.json</code>) :</p>
+<pre class="p-3 my-3 bg-900" dir="ltr" style="background:#0f2622;color:#d3f9d8;border-radius:10px;text-align:left;white-space:pre-wrap;font-size:.88rem;">{&quot;mcpServers&quot;: {&quot;odoo&quot;: {&quot;type&quot;: &quot;http&quot;, &quot;url&quot;: &quot;https://YOUR-ODOO/mcp&quot;,
+  &quot;headers&quot;: {&quot;Authorization&quot;: &quot;Bearer YOUR_API_KEY&quot;}}}}</pre>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">Facultatif : laisser l'assistant &#233;crire</h3>
+<p style="font-size:1.05rem;"><strong>MCP Server &#8250; Configuration &#8250; Write access</strong> : ajoutez un mod&#232;le et cochez Create, Update, Chatter ou Delete. La suppression demande aussi <strong>Allow deletion</strong> dans les param&#232;tres. Les droits de l'utilisateur s'appliquent toujours.</p>
+<figure class="my-4"><img src="screenshots/s_model.webp" alt="Les contacts ouverts &#224; la modification et aux notes ; tout le reste en lecture seule" class="img-fluid shadow-sm" style="border-radius:12px;"/>
+<figcaption class="text-muted small mt-2">Les contacts ouverts &#224; la modification et aux notes ; tout le reste en lecture seule</figcaption>
+</figure>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">Qui peut faire quoi</h3>
+<div class="table-responsive my-3"><table class="table table-sm align-middle" style="border:1px solid #e9ecef;border-radius:10px;">
+<thead><tr><th class="text-bg-secondary" style="background:#4B3B8F;color:#fff;">R&#244;le</th><th class="text-bg-secondary" style="background:#4B3B8F;color:#fff;">Peut</th></tr></thead><tbody>
+<tr><td>MCP Server / User</td><td>Connecter un assistant avec sa cl&#233;, voir ses propres appels.</td></tr>
+<tr><td>MCP Server / Manager</td><td>Ouvrir des mod&#232;les &#224; l'&#233;criture, voir tous les appels.</td></tr>
+<tr><td>Administrateur des param&#232;tres</td><td>Activer le serveur, limites, suppression, origines.</td></tr>
+</tbody></table></div>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">Confidentialit&#233; et s&#233;curit&#233;</h3>
+<ul style="padding-inline-start:1.2rem;"><li class="mb-2">Odoo n'appelle jamais un fournisseur d'IA : il r&#233;pond seulement &#224; l'assistant, qui tourne chez vous.</li><li class="mb-2">Les appels utilisent les droits et r&#232;gles du titulaire de la cl&#233; ; aucun appel en super-utilisateur.</li><li class="mb-2">Les mod&#232;les de s&#233;curit&#233; et techniques (utilisateurs, groupes, param&#232;tres, cl&#233;s API, journaux) ne sont jamais accessibles ; les champs mot de passe, jeton et secret sont cach&#233;s.</li><li class="mb-2">200 enregistrements au plus par r&#233;ponse (r&#233;glable) ; le journal garde 90 jours par d&#233;faut.</li></ul>
+</div>
+<div class="tab-pane fade" id="imcp-fr-guide" role="tabpanel">
+<h3 class="mt-0 mb-2" style="color:#4B3B8F;font-weight:700;">Les outils de l'assistant</h3>
+<p class="text-muted mb-4">Les outils de lecture sont toujours l&#224; ; ceux d'&#233;criture seulement s'ils sont ouverts.</p>
+<div class="table-responsive my-3"><table class="table table-sm align-middle" style="border:1px solid #e9ecef;border-radius:10px;">
+<thead><tr><th class="text-bg-secondary" style="background:#4B3B8F;color:#fff;">Outil</th><th class="text-bg-secondary" style="background:#4B3B8F;color:#fff;">Ce qu'il fait</th></tr></thead><tbody>
+<tr><td>list_models</td><td>Les mod&#232;les que l'utilisateur peut lire.</td></tr>
+<tr><td>describe_model</td><td>Champs, types, libell&#233;s, choix.</td></tr>
+<tr><td>search_records</td><td>Recherche avec filtres, tri, pages.</td></tr>
+<tr><td>read_records</td><td>Lecture par id, textes longs compris.</td></tr>
+<tr><td>count_records</td><td>Compter.</td></tr>
+<tr><td>aggregate</td><td>Regrouper et totaliser, le plus grand d'abord.</td></tr>
+<tr><td>create_record / update_record</td><td>Seulement sur les mod&#232;les ouverts &#224; l'&#233;criture.</td></tr>
+<tr><td>delete_record</td><td>Seulement si la suppression est permise.</td></tr>
+<tr><td>post_message</td><td>Note ou message dans le fil, marqu&#233; &#171; through MCP &#187;.</td></tr>
+</tbody></table></div>
+<p style="font-size:1.05rem;">Aussi : la ressource <code>odoo://context</code> (utilisateur, soci&#233;t&#233;s, devise, applications install&#233;es) et trois invites pr&#234;tes &#8212; ventes du mois, factures en retard, produits &#224; r&#233;approvisionner.</p>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">Dans l'assistant</h3>
+<figure class="my-4"><img src="screenshots/s_chat.webp" alt="L'assistant encha&#238;ne describe_model, aggregate et search_records pour r&#233;pondre" class="img-fluid shadow-sm" style="border-radius:12px;"/>
+<figcaption class="text-muted small mt-2">L'assistant encha&#238;ne describe_model, aggregate et search_records pour r&#233;pondre</figcaption>
+</figure>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">Le journal d'activit&#233;</h3>
+<figure class="my-4"><img src="screenshots/s_log.webp" alt="MCP Server &#8250; Activity log : filtres Modifications et Erreurs, regroupement par utilisateur, outil ou mod&#232;le" class="img-fluid shadow-sm" style="border-radius:12px;"/>
+<figcaption class="text-muted small mt-2">MCP Server &#8250; Activity log : filtres Modifications et Erreurs, regroupement par utilisateur, outil ou mod&#232;le</figcaption>
+</figure>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">D&#233;pannage</h3>
+<div class="table-responsive my-3"><table class="table table-sm align-middle" style="border:1px solid #e9ecef;border-radius:10px;">
+<thead><tr><th class="text-bg-secondary" style="background:#4B3B8F;color:#fff;">Sympt&#244;me</th><th class="text-bg-secondary" style="background:#4B3B8F;color:#fff;">Cause probable</th><th class="text-bg-secondary" style="background:#4B3B8F;color:#fff;">Que faire</th></tr></thead><tbody>
+<tr><td>401 Missing or invalid API key</td><td>Cl&#233; mal copi&#233;e, r&#233;voqu&#233;e ou expir&#233;e.</td><td>Cr&#233;er une nouvelle cl&#233; et la recoller.</td></tr>
+<tr><td>403 not allowed to use MCP</td><td>L'utilisateur n'a pas le groupe MCP.</td><td>Donner MCP Server / User.</td></tr>
+<tr><td>503 disabled</td><td>Serveur coup&#233;.</td><td>Param&#232;tres &#8250; MCP Server &#8250; cocher MCP server.</td></tr>
+<tr><td>400 No database selected</td><td>Plusieurs bases sur l'adresse.</td><td>R&#233;gler dbfilter pour une base par adresse.</td></tr>
+<tr><td>&#171; not allowed to update &#187;</td><td>Mod&#232;le non ouvert &#224; l'&#233;criture.</td><td>MCP Server &#8250; Configuration &#8250; Write access.</td></tr>
+</tbody></table></div>
+</div>
+<div class="tab-pane fade" id="imcp-fr-faq" role="tabpanel">
+<h3 class="mt-0 mb-2" style="color:#4B3B8F;font-weight:700;">Questions fr&#233;quentes</h3>
+<p class="text-muted mb-4">Cliquez sur une question pour l'ouvrir.</p>
+<div class="mb-2" style="border:1px solid #e9ecef;border-radius:10px;"><a class="d-block p-3 text-decoration-none" data-bs-toggle="collapse" href="#imcp-fr-faq-0" role="button" aria-expanded="false" style="color:#4B3B8F;font-weight:600;">Quels assistants fonctionnent ?</a><div class="collapse" id="imcp-fr-faq-0"><div class="px-3 pb-3">Tout client MCP capable d'appeler un serveur HTTP avec un en-t&#234;te <code>Authorization</code> : Claude Code, Claude Desktop, Cursor, VS Code, Windsurf et d'autres. Les assistants web qui demandent une connexion (ChatGPT, Claude.ai) demandent MCP Server Pro.</div></div></div>
+<div class="mb-2" style="border:1px solid #e9ecef;border-radius:10px;"><a class="d-block p-3 text-decoration-none" data-bs-toggle="collapse" href="#imcp-fr-faq-1" role="button" aria-expanded="false" style="color:#4B3B8F;font-weight:600;">Odoo envoie-t-il mes donn&#233;es &#224; une IA ?</a><div class="collapse" id="imcp-fr-faq-1"><div class="px-3 pb-3">Odoo n'appelle jamais d'IA lui-m&#234;me. L'assistant que vous choisissez demande des donn&#233;es &#224; Odoo et ne re&#231;oit que ce que l'utilisateur connect&#233; peut voir.</div></div></div>
+<div class="mb-2" style="border:1px solid #e9ecef;border-radius:10px;"><a class="d-block p-3 text-decoration-none" data-bs-toggle="collapse" href="#imcp-fr-faq-2" role="button" aria-expanded="false" style="color:#4B3B8F;font-weight:600;">L'assistant peut-il modifier ou supprimer ?</a><div class="collapse" id="imcp-fr-faq-2"><div class="px-3 pb-3">Pas par d&#233;faut. Un administrateur ouvre l'&#233;criture mod&#232;le par mod&#232;le ; la suppression demande un r&#233;glage s&#233;par&#233;. Utilisateurs, groupes, param&#232;tres et cl&#233;s ne sont jamais modifiables.</div></div></div>
+<div class="mb-2" style="border:1px solid #e9ecef;border-radius:10px;"><a class="d-block p-3 text-decoration-none" data-bs-toggle="collapse" href="#imcp-fr-faq-3" role="button" aria-expanded="false" style="color:#4B3B8F;font-weight:600;">Un utilisateur peut-il voir plus par l'assistant ?</a><div class="collapse" id="imcp-fr-faq-3"><div class="px-3 pb-3">Non. Chaque appel utilise les droits et r&#232;gles du titulaire de la cl&#233;, exactement comme dans les &#233;crans d'Odoo.</div></div></div>
+<div class="mb-2" style="border:1px solid #e9ecef;border-radius:10px;"><a class="d-block p-3 text-decoration-none" data-bs-toggle="collapse" href="#imcp-fr-faq-4" role="button" aria-expanded="false" style="color:#4B3B8F;font-weight:600;">Comment couper l'acc&#232;s ?</a><div class="collapse" id="imcp-fr-faq-4"><div class="px-3 pb-3">R&#233;voquer la cl&#233; (pr&#233;f&#233;rences &#8250; cl&#233;s API), retirer le groupe MCP, ou d&#233;cocher MCP server dans les Param&#232;tres.</div></div></div>
+<div class="mb-2" style="border:1px solid #e9ecef;border-radius:10px;"><a class="d-block p-3 text-decoration-none" data-bs-toggle="collapse" href="#imcp-fr-faq-5" role="button" aria-expanded="false" style="color:#4B3B8F;font-weight:600;">Est-ce vraiment gratuit ?</a><div class="collapse" id="imcp-fr-faq-5"><div class="px-3 pb-3">Oui, gratuit et open source (LGPL-3), pour Odoo 17, 18, 19 et 20.</div></div></div>
+<div class="mb-2" style="border:1px solid #e9ecef;border-radius:10px;"><a class="d-block p-3 text-decoration-none" data-bs-toggle="collapse" href="#imcp-fr-faq-6" role="button" aria-expanded="false" style="color:#4B3B8F;font-weight:600;">Fonctionne-t-il avec Odoo Online ?</a><div class="collapse" id="imcp-fr-faq-6"><div class="px-3 pb-3">Seulement si votre formule accepte les modules personnalis&#233;s et si l'assistant joint l'adresse. Odoo.sh et votre propre serveur sont les cas habituels.</div></div></div>
+</div>
+<div class="tab-pane fade" id="imcp-fr-support" role="tabpanel">
+<h3 class="mt-0 mb-2" style="color:#4B3B8F;font-weight:700;">Support par Innotexia</h3>
+<p class="text-muted mb-4">Questions, bugs ou id&#233;es ? Nous r&#233;pondons en fran&#231;ais, anglais et arabe.</p>
+<div class="row g-3">
+<div class="col-md-4"><div class="p-3 h-100 text-center" style="border:1px solid #e9ecef;border-radius:10px;"><h5 style="color:#4B3B8F;">Site web</h5><a href="https://innotexia.com/support" target="_blank" rel="noopener">innotexia.com/support</a></div></div>
+<div class="col-md-4"><div class="p-3 h-100 text-center" style="border:1px solid #e9ecef;border-radius:10px;"><h5 style="color:#4B3B8F;">E-mail</h5><a href="mailto:support@innotexia.com" target="_blank" rel="noopener">support@innotexia.com</a></div></div>
+<div class="col-md-4"><div class="p-3 h-100 text-center" style="border:1px solid #e9ecef;border-radius:10px;"><h5 style="color:#4B3B8F;">Besoin d'une adaptation ?</h5><a href="mailto:support@innotexia.com?subject=Customization%20request" target="_blank" rel="noopener">Contactez-nous</a></div></div>
+</div>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">Applications gratuites d'Innotexia</h3>
+<div class="row g-3">
+<div class="col-md-4"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><h6><a href="https://apps.odoo.com/apps/modules/20.0/innotexia_map_view" target="_blank" rel="noopener">Map View for Community</a></h6><p class="small text-muted mb-0">Leaflet &amp; OpenStreetMap view for any model with an address</p></div></div>
+<div class="col-md-4"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><h6><a href="https://apps.odoo.com/apps/modules/20.0/innotexia_ai_fields" target="_blank" rel="noopener">AI Fields for Community</a></h6><p class="small text-muted mb-0">Generate text with OpenAI, Gemini, Anthropic or Ollama</p></div></div>
+<div class="col-md-4"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><h6><a href="https://apps.odoo.com/apps/modules/20.0/innotexia_approvals" target="_blank" rel="noopener">Approvals for Community</a></h6><p class="small text-muted mb-0">Multi-level approval requests with kanban and activities</p></div></div>
+<div class="col-md-4"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><h6><a href="https://apps.odoo.com/apps/modules/20.0/innotexia_barcode_mobile" target="_blank" rel="noopener">Mobile Barcode for Community</a></h6><p class="small text-muted mb-0">Camera barcode scanning for receipts, picking and inventory</p></div></div>
+</div>
+</div>
+</div></div>
+<div class="tab-pane fade" id="imcp-ar" role="tabpanel" dir="rtl" style="text-align:right;">
+<div class="p-4 p-md-5 mb-4 bg-secondary" style="background:#4B3B8F;border-radius:14px;">
+<p class="mb-2" style="color:#E8A33D;letter-spacing:.12em;font-size:.8rem;font-weight:700;">INNOTEXIA &#183; &#1605;&#1580;&#1575;&#1606;&#1610; &#183; ODOO 17 / 18 / 19 / 20</p>
+<h2 class="mb-3" style="color:#fff;font-weight:700;">MCP Server for Community</h2>
+<p class="lead mb-4" style="color:#fff;">&#1581;&#1608;&#1616;&#1617;&#1604; Odoo Community &#1573;&#1604;&#1609; &#1582;&#1575;&#1583;&#1605; MCP. &#1610;&#1580;&#1610;&#1576; Claude &#1608;Cursor &#1608;VS Code &#1608;&#1594;&#1610;&#1585;&#1607;&#1575; &#1605;&#1606; &#1605;&#1587;&#1575;&#1593;&#1583;&#1610; &#1575;&#1604;&#1584;&#1603;&#1575;&#1569; &#1575;&#1604;&#1575;&#1589;&#1591;&#1606;&#1575;&#1593;&#1610; &#1593;&#1606; &#1576;&#1610;&#1575;&#1606;&#1575;&#1578;&#1603;&#1548; &#1576;&#1589;&#1604;&#1575;&#1581;&#1610;&#1575;&#1578; &#1575;&#1604;&#1605;&#1587;&#1578;&#1582;&#1583;&#1605; &#1575;&#1604;&#1605;&#1578;&#1589;&#1604;&#1548; &#1608;&#1604;&#1604;&#1602;&#1585;&#1575;&#1569;&#1577; &#1601;&#1602;&#1591; &#1575;&#1601;&#1578;&#1585;&#1575;&#1590;&#1610;&#1611;&#1575;.</p><div class="row g-3">
+<div class="col-6 col-md-3"><div style="border-top:3px solid #E8A33D;padding-top:10px;"><div style="font-weight:700;color:#fff;">&#1575;&#1587;&#1571;&#1604; &#1576;&#1610;&#1575;&#1606;&#1575;&#1578;&#1603;</div><div class="small" style="color:#cfe9e4;">&#1576;&#1581;&#1579; &#1608;&#1602;&#1585;&#1575;&#1569;&#1577; &#1608;&#1578;&#1580;&#1605;&#1610;&#1593; &#1608;&#1573;&#1580;&#1605;&#1575;&#1604;&#1610;&#1575;&#1578;</div></div></div>
+<div class="col-6 col-md-3"><div style="border-top:3px solid #E8A33D;padding-top:10px;"><div style="font-weight:700;color:#fff;">&#1589;&#1604;&#1575;&#1581;&#1610;&#1575;&#1578;&#1603; &#1601;&#1602;&#1591;</div><div class="small" style="color:#cfe9e4;">&#1603;&#1604; &#1575;&#1587;&#1578;&#1583;&#1593;&#1575;&#1569; &#1576;&#1575;&#1587;&#1605; &#1589;&#1575;&#1581;&#1576; &#1575;&#1604;&#1605;&#1601;&#1578;&#1575;&#1581;</div></div></div>
+<div class="col-6 col-md-3"><div style="border-top:3px solid #E8A33D;padding-top:10px;"><div style="font-weight:700;color:#fff;">&#1604;&#1604;&#1602;&#1585;&#1575;&#1569;&#1577; &#1601;&#1602;&#1591; &#1575;&#1601;&#1578;&#1585;&#1575;&#1590;&#1610;&#1611;&#1575;</div><div class="small" style="color:#cfe9e4;">&#1575;&#1604;&#1603;&#1578;&#1575;&#1576;&#1577; &#1578;&#1615;&#1601;&#1578;&#1581; &#1606;&#1605;&#1608;&#1584;&#1580;&#1611;&#1575; &#1606;&#1605;&#1608;&#1584;&#1580;&#1611;&#1575;</div></div></div>
+<div class="col-6 col-md-3"><div style="border-top:3px solid #E8A33D;padding-top:10px;"><div style="font-weight:700;color:#fff;">&#1603;&#1604; &#1588;&#1610;&#1569; &#1605;&#1587;&#1580;&#1614;&#1617;&#1604;</div><div class="small" style="color:#cfe9e4;">&#1575;&#1604;&#1605;&#1587;&#1578;&#1582;&#1583;&#1605; &#1608;&#1575;&#1604;&#1605;&#1587;&#1575;&#1593;&#1583; &#1608;&#1575;&#1604;&#1571;&#1583;&#1575;&#1577; &#1608;&#1575;&#1604;&#1587;&#1580;&#1604;&#1575;&#1578;</div></div></div>
+</div><div class="mt-4 pt-3" style="border-top:1px solid rgba(255,255,255,.25);"><span class="badge me-2 text-bg-success" style="background:#E8A33D;color:#4B3B8F;letter-spacing:.08em;">3 &#1604;&#1594;&#1575;&#1578;</span><span style="color:#fff;">&#1575;&#1604;&#1608;&#1575;&#1580;&#1607;&#1577; &#1608;&#1571;&#1587;&#1605;&#1575;&#1569; &#1575;&#1604;&#1581;&#1602;&#1608;&#1604; &#1608;&#1575;&#1604;&#1573;&#1580;&#1575;&#1576;&#1575;&#1578; &#1576;&#1575;&#1604;&#1573;&#1606;&#1580;&#1604;&#1610;&#1586;&#1610;&#1577; &#1608;&#1575;&#1604;&#1601;&#1585;&#1606;&#1587;&#1610;&#1577; &#1608;&#1575;&#1604;&#1593;&#1585;&#1576;&#1610;&#1577;&#1548; &#1605;&#1593; &#1575;&#1604;&#1603;&#1578;&#1575;&#1576;&#1577; &#1605;&#1606; &#1575;&#1604;&#1610;&#1605;&#1610;&#1606; &#1573;&#1604;&#1609; &#1575;&#1604;&#1610;&#1587;&#1575;&#1585;.</span></div></div>
+<ul class="nav nav-tabs mb-4" role="tablist">
+<li class="nav-item"><a class="nav-link active" data-bs-toggle="tab" href="#imcp-ar-overview" role="tab" style="font-weight:600;">&#1606;&#1592;&#1585;&#1577; &#1593;&#1575;&#1605;&#1577;</a></li>
+<li class="nav-item"><a class="nav-link" data-bs-toggle="tab" href="#imcp-ar-setup" role="tab" style="font-weight:600;">&#1575;&#1604;&#1573;&#1593;&#1583;&#1575;&#1583;</a></li>
+<li class="nav-item"><a class="nav-link" data-bs-toggle="tab" href="#imcp-ar-guide" role="tab" style="font-weight:600;">&#1583;&#1604;&#1610;&#1604; &#1575;&#1604;&#1575;&#1587;&#1578;&#1582;&#1583;&#1575;&#1605;</a></li>
+<li class="nav-item"><a class="nav-link" data-bs-toggle="tab" href="#imcp-ar-faq" role="tab" style="font-weight:600;">&#1575;&#1604;&#1571;&#1587;&#1574;&#1604;&#1577; &#1575;&#1604;&#1588;&#1575;&#1574;&#1593;&#1577;</a></li>
+<li class="nav-item"><a class="nav-link" data-bs-toggle="tab" href="#imcp-ar-support" role="tab" style="font-weight:600;">&#1575;&#1604;&#1583;&#1593;&#1605;</a></li>
+</ul><div class="tab-content">
+<div class="tab-pane fade show active" id="imcp-ar-overview" role="tabpanel">
+<div class="p-3 mb-4 bg-success-subtle" style="border:1px solid #E8A33D;background:#F1EEFA;border-radius:10px;"><h5 class="mb-1" style="color:#4B3B8F;">&#1571;&#1610;&#1606; &#1610;&#1593;&#1605;&#1604; &#1607;&#1584;&#1575; &#1575;&#1604;&#1578;&#1591;&#1576;&#1610;&#1602;</h5><p class="mb-0"><strong>Odoo 20.0&#1548; &#1593;&#1604;&#1609; Odoo.sh &#1571;&#1608; &#1593;&#1604;&#1609; &#1582;&#1575;&#1583;&#1605;&#1603;.</strong> &#1610;&#1580;&#1576; &#1571;&#1606; &#1610;&#1589;&#1604; &#1575;&#1604;&#1605;&#1587;&#1575;&#1593;&#1583; &#1573;&#1604;&#1609; &#1593;&#1606;&#1608;&#1575;&#1606; Odoo (HTTPS &#1593;&#1576;&#1585; &#1575;&#1604;&#1573;&#1606;&#1578;&#1585;&#1606;&#1578;). &#1605;&#1580;&#1575;&#1606;&#1610; &#1608;&#1605;&#1601;&#1578;&#1608;&#1581; &#1575;&#1604;&#1605;&#1589;&#1583;&#1585; (LGPL-3).</p></div>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">&#1575;&#1587;&#1571;&#1604; Odoo &#1576;&#1603;&#1604;&#1605;&#1575;&#1578; &#1576;&#1587;&#1610;&#1591;&#1577;&#1548; &#1605;&#1606; &#1575;&#1604;&#1605;&#1587;&#1575;&#1593;&#1583; &#1575;&#1604;&#1584;&#1610; &#1578;&#1587;&#1578;&#1582;&#1583;&#1605;&#1607; &#1571;&#1589;&#1604;&#1611;&#1575;.</h3>
+<p style="font-size:1.05rem;"><strong>&#1576;&#1585;&#1608;&#1578;&#1608;&#1603;&#1608;&#1604; &#1587;&#1610;&#1575;&#1602; &#1575;&#1604;&#1606;&#1605;&#1575;&#1584;&#1580; (MCP)</strong> &#1607;&#1608; &#1575;&#1604;&#1605;&#1593;&#1610;&#1575;&#1585; &#1575;&#1604;&#1605;&#1601;&#1578;&#1608;&#1581; &#1575;&#1604;&#1584;&#1610; &#1610;&#1587;&#1578;&#1582;&#1583;&#1605;&#1607; &#1605;&#1587;&#1575;&#1593;&#1583;&#1608; &#1575;&#1604;&#1584;&#1603;&#1575;&#1569; &#1575;&#1604;&#1575;&#1589;&#1591;&#1606;&#1575;&#1593;&#1610; &#1604;&#1604;&#1608;&#1589;&#1608;&#1604; &#1573;&#1604;&#1609; &#1575;&#1604;&#1571;&#1583;&#1608;&#1575;&#1578;. &#1605;&#1593; &#1607;&#1584;&#1575; &#1575;&#1604;&#1578;&#1591;&#1576;&#1610;&#1602; &#1610;&#1580;&#1610;&#1576; Odoo &#1593;&#1604;&#1609; <code>/mcp</code>: &#1610;&#1587;&#1585;&#1583; &#1575;&#1604;&#1605;&#1587;&#1575;&#1593;&#1583; &#1606;&#1605;&#1575;&#1584;&#1580;&#1603; &#1608;&#1610;&#1602;&#1585;&#1571; &#1587;&#1580;&#1604;&#1575;&#1578;&#1603; &#1608;&#1610;&#1581;&#1587;&#1576; &#1575;&#1604;&#1573;&#1580;&#1605;&#1575;&#1604;&#1610;&#1575;&#1578;&#1548; &#1579;&#1605; &#1610;&#1580;&#1610;&#1576; &#1593;&#1606; &#171;&#1605;&#1606; &#1607;&#1605; &#1571;&#1601;&#1590;&#1604; 5 &#1593;&#1605;&#1604;&#1575;&#1569; &#1607;&#1584;&#1575; &#1575;&#1604;&#1593;&#1575;&#1605;&#1567;&#187; &#1571;&#1608; &#171;&#1605;&#1575; &#1575;&#1604;&#1601;&#1608;&#1575;&#1578;&#1610;&#1585; &#1575;&#1604;&#1605;&#1578;&#1571;&#1582;&#1585;&#1577; &#1581;&#1587;&#1576; &#1575;&#1604;&#1593;&#1605;&#1610;&#1604;&#1567;&#187;.</p>
+<p style="font-size:1.05rem;">&#1575;&#1604;&#1571;&#1605;&#1575;&#1606; &#1571;&#1608;&#1604;&#1611;&#1575;: &#1610;&#1578;&#1589;&#1604; &#1603;&#1604; &#1588;&#1582;&#1589; <strong>&#1576;&#1605;&#1601;&#1578;&#1575;&#1581; API &#1575;&#1604;&#1582;&#1575;&#1589; &#1576;&#1607; &#1601;&#1610; Odoo</strong>&#1548; &#1608;&#1610;&#1581;&#1589;&#1604; &#1575;&#1604;&#1605;&#1587;&#1575;&#1593;&#1583; &#1593;&#1604;&#1609; <strong>&#1589;&#1604;&#1575;&#1581;&#1610;&#1575;&#1578;&#1607; &#1608;&#1602;&#1608;&#1575;&#1593;&#1583; &#1575;&#1604;&#1608;&#1589;&#1608;&#1604; &#1575;&#1604;&#1582;&#1575;&#1589;&#1577; &#1576;&#1607; &#1576;&#1575;&#1604;&#1590;&#1576;&#1591;</strong>&#1548; &#1604;&#1575; &#1571;&#1603;&#1579;&#1585;. &#1604;&#1575; &#1610;&#1615;&#1603;&#1578;&#1576; &#1588;&#1610;&#1569; &#1605;&#1575; &#1604;&#1605; &#1610;&#1601;&#1578;&#1581; &#1575;&#1604;&#1605;&#1587;&#1572;&#1608;&#1604; &#1606;&#1605;&#1608;&#1584;&#1580;&#1611;&#1575; &#1604;&#1604;&#1603;&#1578;&#1575;&#1576;&#1577;.</p>
+<figure class="my-4"><img src="demo.webp" alt="&#1610;&#1587;&#1571;&#1604; &#1575;&#1604;&#1605;&#1587;&#1575;&#1593;&#1583; Odoo &#1593;&#1576;&#1585; MCP&#1563; &#1608;&#1610;&#1615;&#1587;&#1580;&#1614;&#1617;&#1604; &#1603;&#1604; &#1575;&#1587;&#1578;&#1583;&#1593;&#1575;&#1569; &#1601;&#1610; &#1575;&#1604;&#1587;&#1580;&#1604;." class="img-fluid shadow-sm" style="border-radius:12px;"/>
+<figcaption class="text-muted small mt-2">&#1610;&#1587;&#1571;&#1604; &#1575;&#1604;&#1605;&#1587;&#1575;&#1593;&#1583; Odoo &#1593;&#1576;&#1585; MCP&#1563; &#1608;&#1610;&#1615;&#1587;&#1580;&#1614;&#1617;&#1604; &#1603;&#1604; &#1575;&#1587;&#1578;&#1583;&#1593;&#1575;&#1569; &#1601;&#1610; &#1575;&#1604;&#1587;&#1580;&#1604;.</figcaption>
+</figure>
+<div class="row g-3 mt-3">
+<div class="col-md-6"><div class="p-4 h-100" style="border:1px solid #dee2e6;background:#fff;border-radius:10px;">
+<p class="mb-1" style="color:#6c757d;letter-spacing:.1em;font-size:.75rem;font-weight:700;">&#1576;&#1583;&#1608;&#1606; &#1607;&#1584;&#1575; &#1575;&#1604;&#1578;&#1591;&#1576;&#1610;&#1602;</p><h4 class="mb-3" style="color:#4B3B8F;">&#1578;&#1589;&#1583;&#1610;&#1585; &#1608;&#1606;&#1587;&#1582; &#1608;&#1604;&#1589;&#1602;</h4><ul class="mb-0" style="padding-inline-start:1.2rem;">
+<li class="mb-2" style="color:#6c757d;">&#1578;&#1589;&#1583;&#1610;&#1585; &#1602;&#1575;&#1574;&#1605;&#1577; &#1573;&#1604;&#1609; &#1580;&#1583;&#1608;&#1604; &#1579;&#1605; &#1604;&#1589;&#1602;&#1607;&#1575; &#1601;&#1610; &#1575;&#1604;&#1605;&#1581;&#1575;&#1583;&#1579;&#1577;.</li>
+<li class="mb-2" style="color:#6c757d;">&#1575;&#1604;&#1576;&#1610;&#1575;&#1606;&#1575;&#1578; &#1602;&#1583;&#1610;&#1605;&#1577; &#1593;&#1606;&#1583; &#1608;&#1589;&#1608;&#1604; &#1575;&#1604;&#1573;&#1580;&#1575;&#1576;&#1577;.</li>
+<li class="mb-2" style="color:#6c757d;">&#1573;&#1593;&#1591;&#1575;&#1569; &#1603;&#1604;&#1605;&#1577; &#1605;&#1585;&#1608;&#1585; &#1571;&#1608; &#1606;&#1587;&#1582;&#1577; &#1605;&#1606; &#1575;&#1604;&#1602;&#1575;&#1593;&#1583;&#1577; &#1604;&#1571;&#1583;&#1575;&#1577;.</li>
+<li class="mb-2" style="color:#6c757d;">&#1604;&#1575; &#1571;&#1579;&#1585; &#1604;&#1605;&#1575; &#1585;&#1570;&#1607; &#1575;&#1604;&#1605;&#1587;&#1575;&#1593;&#1583;.</li>
+</ul></div></div>
+<div class="col-md-6"><div class="p-4 h-100 bg-success-subtle" style="border:2px solid #E8A33D;background:#F1EEFA;border-radius:10px;">
+<p class="mb-1" style="color:#4B3B8F;letter-spacing:.1em;font-size:.75rem;font-weight:700;">&#1605;&#1593; &#1607;&#1584;&#1575; &#1575;&#1604;&#1578;&#1591;&#1576;&#1610;&#1602;</p><h4 class="mb-3" style="color:#4B3B8F;">&#1575;&#1604;&#1605;&#1587;&#1575;&#1593;&#1583; &#1610;&#1587;&#1571;&#1604; Odoo</h4><ul class="mb-0" style="padding-inline-start:1.2rem;">
+<li class="mb-2">&#1573;&#1580;&#1575;&#1576;&#1575;&#1578; &#1605;&#1576;&#1575;&#1588;&#1585;&#1577; &#1605;&#1606; <strong>Odoo &#1575;&#1604;&#1582;&#1575;&#1589; &#1576;&#1603;</strong>&#1548; &#1605;&#1593; &#1593;&#1608;&#1575;&#1605;&#1604; &#1575;&#1604;&#1578;&#1589;&#1601;&#1610;&#1577; &#1608;&#1575;&#1604;&#1573;&#1580;&#1605;&#1575;&#1604;&#1610;&#1575;&#1578;.</li>
+<li class="mb-2"><strong>&#1605;&#1601;&#1578;&#1575;&#1581; API &#1604;&#1603;&#1604; &#1605;&#1587;&#1578;&#1582;&#1583;&#1605;</strong>: &#1589;&#1604;&#1575;&#1581;&#1610;&#1575;&#1578;&#1607; &#1601;&#1602;&#1591;.</li>
+<li class="mb-2"><strong>&#1604;&#1604;&#1602;&#1585;&#1575;&#1569;&#1577; &#1601;&#1602;&#1591;</strong> &#1581;&#1578;&#1609; &#1578;&#1601;&#1578;&#1581; &#1606;&#1605;&#1608;&#1584;&#1580;&#1611;&#1575;.</li>
+<li class="mb-2"><strong>&#1587;&#1580;&#1604;</strong> &#1604;&#1603;&#1604; &#1575;&#1587;&#1578;&#1583;&#1593;&#1575;&#1569;.</li>
+</ul></div></div>
+</div>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">&#1605;&#1575; &#1578;&#1581;&#1589;&#1604; &#1593;&#1604;&#1610;&#1607;</h3>
+<div class="row g-3">
+<div class="col-md-6"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><div style="font-size:1.6rem;line-height:1;">&#128268;</div><h5 class="mt-2 mb-1" style="color:#4B3B8F;">&#1582;&#1575;&#1583;&#1605; MCP &#1583;&#1575;&#1582;&#1604; Odoo</h5><p class="mb-0 text-muted">&#1593;&#1606;&#1608;&#1575;&#1606; &#1608;&#1575;&#1581;&#1583; <code>/mcp</code> &#1608;&#1601;&#1602; &#1605;&#1593;&#1610;&#1575;&#1585; MCP (Streamable HTTP). &#1604;&#1575; &#1588;&#1610;&#1569; &#1610;&#1615;&#1579;&#1576;&#1614;&#1617;&#1578; &#1576;&#1580;&#1575;&#1606;&#1576; Odoo.</p></div></div>
+<div class="col-md-6"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><div style="font-size:1.6rem;line-height:1;">&#128273;</div><h5 class="mt-2 mb-1" style="color:#4B3B8F;">&#1605;&#1601;&#1575;&#1578;&#1610;&#1581; API &#1601;&#1610; Odoo</h5><p class="mb-0 text-muted">&#1610;&#1606;&#1588;&#1574; &#1603;&#1604; &#1605;&#1587;&#1578;&#1582;&#1583;&#1605; &#1605;&#1601;&#1578;&#1575;&#1581;&#1607; &#1576;&#1606;&#1602;&#1585;&#1577;&#1548; &#1608;&#1610;&#1604;&#1594;&#1610;&#1607; &#1605;&#1578;&#1609; &#1588;&#1575;&#1569; &#1605;&#1606; &#1578;&#1601;&#1590;&#1610;&#1604;&#1575;&#1578;&#1607;.</p></div></div>
+<div class="col-md-6"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><div style="font-size:1.6rem;line-height:1;">&#128269;</div><h5 class="mt-2 mb-1" style="color:#4B3B8F;">&#1571;&#1583;&#1608;&#1575;&#1578; &#1575;&#1604;&#1602;&#1585;&#1575;&#1569;&#1577;</h5><p class="mb-0 text-muted">&#1587;&#1585;&#1583; &#1575;&#1604;&#1606;&#1605;&#1575;&#1584;&#1580; &#1608;&#1608;&#1589;&#1601; &#1575;&#1604;&#1581;&#1602;&#1608;&#1604; &#1608;&#1575;&#1604;&#1576;&#1581;&#1579; &#1608;&#1575;&#1604;&#1602;&#1585;&#1575;&#1569;&#1577; &#1608;&#1575;&#1604;&#1593;&#1583; &#1608;&#1575;&#1604;&#1578;&#1580;&#1605;&#1610;&#1593; &#1608;&#1575;&#1604;&#1573;&#1580;&#1605;&#1575;&#1604;&#1610;&#1575;&#1578;.</p></div></div>
+<div class="col-md-6"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><div style="font-size:1.6rem;line-height:1;">&#9997;&#65039;</div><h5 class="mt-2 mb-1" style="color:#4B3B8F;">&#1575;&#1604;&#1603;&#1578;&#1575;&#1576;&#1577; &#1593;&#1606;&#1583; &#1575;&#1604;&#1591;&#1604;&#1576;</h5><p class="mb-0 text-muted">&#1573;&#1606;&#1588;&#1575;&#1569; &#1608;&#1578;&#1593;&#1583;&#1610;&#1604; &#1608;&#1605;&#1604;&#1575;&#1581;&#1592;&#1577; &#1601;&#1610; &#1575;&#1604;&#1587;&#1580;&#1604; &#1608;&#1581;&#1584;&#1601;: &#1610;&#1601;&#1578;&#1581;&#1607;&#1575; &#1575;&#1604;&#1605;&#1587;&#1572;&#1608;&#1604; &#1606;&#1605;&#1608;&#1584;&#1580;&#1611;&#1575; &#1606;&#1605;&#1608;&#1584;&#1580;&#1611;&#1575;.</p></div></div>
+<div class="col-md-6"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><div style="font-size:1.6rem;line-height:1;">&#128737;&#65039;</div><h5 class="mt-2 mb-1" style="color:#4B3B8F;">&#1570;&#1605;&#1606; &#1576;&#1575;&#1604;&#1578;&#1589;&#1605;&#1610;&#1605;</h5><p class="mb-0 text-muted">&#1575;&#1604;&#1605;&#1587;&#1578;&#1582;&#1583;&#1605;&#1608;&#1606; &#1608;&#1575;&#1604;&#1605;&#1580;&#1605;&#1608;&#1593;&#1575;&#1578; &#1608;&#1575;&#1604;&#1573;&#1593;&#1583;&#1575;&#1583;&#1575;&#1578; &#1608;&#1575;&#1604;&#1605;&#1601;&#1575;&#1578;&#1610;&#1581; &#1608;&#1603;&#1604;&#1605;&#1575;&#1578; &#1575;&#1604;&#1605;&#1585;&#1608;&#1585; &#1604;&#1575; &#1578;&#1615;&#1602;&#1585;&#1571; &#1608;&#1604;&#1575; &#1578;&#1615;&#1593;&#1583;&#1614;&#1617;&#1604; &#1571;&#1576;&#1583;&#1611;&#1575;&#1563; &#1575;&#1604;&#1581;&#1602;&#1608;&#1604; &#1575;&#1604;&#1587;&#1585;&#1610;&#1577; &#1605;&#1582;&#1601;&#1610;&#1577;.</p></div></div>
+<div class="col-md-6"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><div style="font-size:1.6rem;line-height:1;">&#128220;</div><h5 class="mt-2 mb-1" style="color:#4B3B8F;">&#1587;&#1580;&#1604; &#1575;&#1604;&#1606;&#1588;&#1575;&#1591;</h5><p class="mb-0 text-muted">&#1605;&#1606; &#1587;&#1571;&#1604;&#1548; &#1608;&#1576;&#1571;&#1610; &#1605;&#1587;&#1575;&#1593;&#1583;&#1548; &#1608;&#1571;&#1610; &#1571;&#1583;&#1575;&#1577;&#1548; &#1608;&#1571;&#1610; &#1606;&#1605;&#1608;&#1584;&#1580;&#1548; &#1608;&#1603;&#1605; &#1587;&#1580;&#1604;&#1611;&#1575;&#1548; &#1608;&#1605;&#1575; &#1575;&#1604;&#1571;&#1582;&#1591;&#1575;&#1569;.</p></div></div>
+<div class="col-md-6"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><div style="font-size:1.6rem;line-height:1;">&#128172;</div><h5 class="mt-2 mb-1" style="color:#4B3B8F;">&#1605;&#1615;&#1593;&#1604;&#1614;&#1617;&#1605; &#1601;&#1610; &#1575;&#1604;&#1587;&#1580;&#1604;</h5><p class="mb-0 text-muted">&#1605;&#1575; &#1610;&#1603;&#1578;&#1576;&#1607; &#1575;&#1604;&#1605;&#1587;&#1575;&#1593;&#1583; &#1610;&#1581;&#1605;&#1604; &#171;through MCP&#187; &#1608;&#1575;&#1587;&#1605; &#1575;&#1604;&#1605;&#1587;&#1575;&#1593;&#1583;.</p></div></div>
+<div class="col-md-6"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><div style="font-size:1.6rem;line-height:1;">&#127760;</div><h5 class="mt-2 mb-1" style="color:#4B3B8F;">&#1604;&#1594;&#1578;&#1603;</h5><p class="mb-0 text-muted">&#1571;&#1587;&#1605;&#1575;&#1569; &#1575;&#1604;&#1581;&#1602;&#1608;&#1604; &#1608;&#1575;&#1604;&#1602;&#1610;&#1605; &#1576;&#1604;&#1594;&#1577; &#1575;&#1604;&#1605;&#1587;&#1578;&#1582;&#1583;&#1605;: &#1575;&#1604;&#1573;&#1606;&#1580;&#1604;&#1610;&#1586;&#1610;&#1577; &#1608;&#1575;&#1604;&#1601;&#1585;&#1606;&#1587;&#1610;&#1577; &#1608;&#1575;&#1604;&#1593;&#1585;&#1576;&#1610;&#1577;&#8230;</p></div></div>
+</div>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">&#1603;&#1610;&#1601; &#1610;&#1593;&#1605;&#1604;</h3>
+<div class="row g-3">
+<div class="col-md-3"><div class="p-3 h-100 bg-light" style="background:#f8f9fa;border-radius:10px;"><div class="text-bg-secondary" style="width:34px;height:34px;border-radius:50%;background:#4B3B8F;color:#fff;font-weight:700;text-align:center;line-height:34px;">1</div>
+<p class="mb-0 mt-2">&#1610;&#1601;&#1593;&#1617;&#1604; &#1575;&#1604;&#1605;&#1587;&#1572;&#1608;&#1604; &#1582;&#1575;&#1583;&#1605; MCP &#1605;&#1606; &#1575;&#1604;&#1573;&#1593;&#1583;&#1575;&#1583;&#1575;&#1578;.</p></div></div>
+<div class="col-md-3"><div class="p-3 h-100 bg-light" style="background:#f8f9fa;border-radius:10px;"><div class="text-bg-secondary" style="width:34px;height:34px;border-radius:50%;background:#4B3B8F;color:#fff;font-weight:700;text-align:center;line-height:34px;">2</div>
+<p class="mb-0 mt-2">&#1610;&#1606;&#1588;&#1574; &#1575;&#1604;&#1605;&#1587;&#1578;&#1582;&#1583;&#1605; &#1605;&#1601;&#1578;&#1575;&#1581;&#1607; &#1605;&#1606; MCP Server &#8250; Connect an assistant.</p></div></div>
+<div class="col-md-3"><div class="p-3 h-100 bg-light" style="background:#f8f9fa;border-radius:10px;"><div class="text-bg-secondary" style="width:34px;height:34px;border-radius:50%;background:#4B3B8F;color:#fff;font-weight:700;text-align:center;line-height:34px;">3</div>
+<p class="mb-0 mt-2">&#1610;&#1604;&#1589;&#1602; &#1575;&#1604;&#1593;&#1606;&#1608;&#1575;&#1606; &#1608;&#1575;&#1604;&#1605;&#1601;&#1578;&#1575;&#1581; &#1601;&#1610; Claude Code &#1571;&#1608; Cursor &#1571;&#1608; VS Code.</p></div></div>
+<div class="col-md-3"><div class="p-3 h-100 bg-light" style="background:#f8f9fa;border-radius:10px;"><div class="text-bg-secondary" style="width:34px;height:34px;border-radius:50%;background:#4B3B8F;color:#fff;font-weight:700;text-align:center;line-height:34px;">4</div>
+<p class="mb-0 mt-2">&#1610;&#1591;&#1585;&#1581; &#1587;&#1572;&#1575;&#1604;&#1607;&#1563; &#1610;&#1587;&#1571;&#1604; &#1575;&#1604;&#1605;&#1587;&#1575;&#1593;&#1583; Odoo&#1563; &#1608;&#1610;&#1615;&#1587;&#1580;&#1614;&#1617;&#1604; &#1575;&#1604;&#1575;&#1587;&#1578;&#1583;&#1593;&#1575;&#1569;.</p></div></div>
+</div>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">&#1580;&#1608;&#1604;&#1577; &#1601;&#1610; &#1587;&#1578; &#1588;&#1575;&#1588;&#1575;&#1578;</h3>
+<div class="my-4" style="border:1px solid #e9ecef;border-radius:10px; overflow:hidden;"><div class="tab-content">
+<div class="tab-pane fade show active" id="imcp-ar-gtour-0" role="tabpanel"><img src="screenshots/s_settings.webp" alt="&#1575;&#1604;&#1573;&#1593;&#1583;&#1575;&#1583;&#1575;&#1578; &#8250; MCP Server: &#1575;&#1604;&#1578;&#1601;&#1593;&#1610;&#1604; &#1608;&#1575;&#1604;&#1603;&#1578;&#1575;&#1576;&#1577; &#1608;&#1575;&#1604;&#1581;&#1583;&#1608;&#1583; &#1608;&#1575;&#1604;&#1587;&#1580;&#1604;" class="img-fluid d-block w-100"/><div class="px-3 py-2 text-bg-secondary" style="background:#4B3B8F;color:#fff;font-weight:600;">&#1575;&#1604;&#1573;&#1593;&#1583;&#1575;&#1583;&#1575;&#1578; &#8250; MCP Server: &#1575;&#1604;&#1578;&#1601;&#1593;&#1610;&#1604; &#1608;&#1575;&#1604;&#1603;&#1578;&#1575;&#1576;&#1577; &#1608;&#1575;&#1604;&#1581;&#1583;&#1608;&#1583; &#1608;&#1575;&#1604;&#1587;&#1580;&#1604;</div></div>
+<div class="tab-pane fade" id="imcp-ar-gtour-1" role="tabpanel"><img src="screenshots/s_connect.webp" alt="&#1575;&#1604;&#1593;&#1606;&#1608;&#1575;&#1606; &#1608;&#1605;&#1601;&#1578;&#1575;&#1581; API &#1608;&#1573;&#1593;&#1583;&#1575;&#1583;&#1575;&#1578; &#1580;&#1575;&#1607;&#1586;&#1577; &#1604;&#1604;&#1606;&#1587;&#1582;" class="img-fluid d-block w-100"/><div class="px-3 py-2 text-bg-secondary" style="background:#4B3B8F;color:#fff;font-weight:600;">&#1575;&#1604;&#1593;&#1606;&#1608;&#1575;&#1606; &#1608;&#1605;&#1601;&#1578;&#1575;&#1581; API &#1608;&#1573;&#1593;&#1583;&#1575;&#1583;&#1575;&#1578; &#1580;&#1575;&#1607;&#1586;&#1577; &#1604;&#1604;&#1606;&#1587;&#1582;</div></div>
+<div class="tab-pane fade" id="imcp-ar-gtour-2" role="tabpanel"><img src="screenshots/s_model.webp" alt="&#1575;&#1604;&#1603;&#1578;&#1575;&#1576;&#1577; &#1578;&#1615;&#1601;&#1578;&#1581; &#1606;&#1605;&#1608;&#1584;&#1580;&#1611;&#1575; &#1606;&#1605;&#1608;&#1584;&#1580;&#1611;&#1575;" class="img-fluid d-block w-100"/><div class="px-3 py-2 text-bg-secondary" style="background:#4B3B8F;color:#fff;font-weight:600;">&#1575;&#1604;&#1603;&#1578;&#1575;&#1576;&#1577; &#1578;&#1615;&#1601;&#1578;&#1581; &#1606;&#1605;&#1608;&#1584;&#1580;&#1611;&#1575; &#1606;&#1605;&#1608;&#1584;&#1580;&#1611;&#1575;</div></div>
+<div class="tab-pane fade" id="imcp-ar-gtour-3" role="tabpanel"><img src="screenshots/s_chat.webp" alt="&#1587;&#1572;&#1575;&#1604; &#1610;&#1615;&#1580;&#1575;&#1576; &#1605;&#1606; &#1576;&#1610;&#1575;&#1606;&#1575;&#1578; Odoo &#1575;&#1604;&#1605;&#1576;&#1575;&#1588;&#1585;&#1577;" class="img-fluid d-block w-100"/><div class="px-3 py-2 text-bg-secondary" style="background:#4B3B8F;color:#fff;font-weight:600;">&#1587;&#1572;&#1575;&#1604; &#1610;&#1615;&#1580;&#1575;&#1576; &#1605;&#1606; &#1576;&#1610;&#1575;&#1606;&#1575;&#1578; Odoo &#1575;&#1604;&#1605;&#1576;&#1575;&#1588;&#1585;&#1577;</div></div>
+<div class="tab-pane fade" id="imcp-ar-gtour-4" role="tabpanel"><img src="screenshots/s_log.webp" alt="&#1603;&#1604; &#1575;&#1587;&#1578;&#1583;&#1593;&#1575;&#1569; &#1581;&#1587;&#1576; &#1575;&#1604;&#1605;&#1587;&#1578;&#1582;&#1583;&#1605; &#1608;&#1575;&#1604;&#1605;&#1587;&#1575;&#1593;&#1583;" class="img-fluid d-block w-100"/><div class="px-3 py-2 text-bg-secondary" style="background:#4B3B8F;color:#fff;font-weight:600;">&#1603;&#1604; &#1575;&#1587;&#1578;&#1583;&#1593;&#1575;&#1569; &#1581;&#1587;&#1576; &#1575;&#1604;&#1605;&#1587;&#1578;&#1582;&#1583;&#1605; &#1608;&#1575;&#1604;&#1605;&#1587;&#1575;&#1593;&#1583;</div></div>
+<div class="tab-pane fade" id="imcp-ar-gtour-5" role="tabpanel"><img src="screenshots/s_ar.webp" alt="&#1575;&#1604;&#1608;&#1575;&#1580;&#1607;&#1577; &#1576;&#1575;&#1604;&#1593;&#1585;&#1576;&#1610;&#1577; &#1605;&#1606; &#1575;&#1604;&#1610;&#1605;&#1610;&#1606; &#1573;&#1604;&#1609; &#1575;&#1604;&#1610;&#1587;&#1575;&#1585;" class="img-fluid d-block w-100"/><div class="px-3 py-2 text-bg-secondary" style="background:#4B3B8F;color:#fff;font-weight:600;">&#1575;&#1604;&#1608;&#1575;&#1580;&#1607;&#1577; &#1576;&#1575;&#1604;&#1593;&#1585;&#1576;&#1610;&#1577; &#1605;&#1606; &#1575;&#1604;&#1610;&#1605;&#1610;&#1606; &#1573;&#1604;&#1609; &#1575;&#1604;&#1610;&#1587;&#1575;&#1585;</div></div>
+</div><ul class="nav nav-pills p-2 gap-2 bg-light" role="tablist" style="background:#f8f9fa;">
+<li class="nav-item"><a class="nav-link py-1 px-3 active" data-bs-toggle="tab" href="#imcp-ar-gtour-0" role="tab" style="font-size:.9rem;font-weight:600;">&#1575;&#1604;&#1573;&#1593;&#1583;&#1575;&#1583;&#1575;&#1578;</a></li>
+<li class="nav-item"><a class="nav-link py-1 px-3" data-bs-toggle="tab" href="#imcp-ar-gtour-1" role="tab" style="font-size:.9rem;font-weight:600;">&#1585;&#1576;&#1591; &#1605;&#1587;&#1575;&#1593;&#1583;</a></li>
+<li class="nav-item"><a class="nav-link py-1 px-3" data-bs-toggle="tab" href="#imcp-ar-gtour-2" role="tab" style="font-size:.9rem;font-weight:600;">&#1589;&#1604;&#1575;&#1581;&#1610;&#1575;&#1578; &#1575;&#1604;&#1603;&#1578;&#1575;&#1576;&#1577;</a></li>
+<li class="nav-item"><a class="nav-link py-1 px-3" data-bs-toggle="tab" href="#imcp-ar-gtour-3" role="tab" style="font-size:.9rem;font-weight:600;">&#1601;&#1610; &#1575;&#1604;&#1605;&#1587;&#1575;&#1593;&#1583;</a></li>
+<li class="nav-item"><a class="nav-link py-1 px-3" data-bs-toggle="tab" href="#imcp-ar-gtour-4" role="tab" style="font-size:.9rem;font-weight:600;">&#1587;&#1580;&#1604; &#1575;&#1604;&#1606;&#1588;&#1575;&#1591;</a></li>
+<li class="nav-item"><a class="nav-link py-1 px-3" data-bs-toggle="tab" href="#imcp-ar-gtour-5" role="tab" style="font-size:.9rem;font-weight:600;">&#1576;&#1575;&#1604;&#1593;&#1585;&#1576;&#1610;&#1577;</a></li>
+</ul></div>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">&#1571;&#1587;&#1574;&#1604;&#1577; &#1610;&#1591;&#1585;&#1581;&#1607;&#1575; &#1575;&#1604;&#1606;&#1575;&#1587; &#1593;&#1604;&#1609; Odoo</h3>
+<div class="row g-3">
+<div class="col-md-6"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><div style="font-size:1.6rem;line-height:1;">&#128200;</div><h5 class="mt-2 mb-1" style="color:#4B3B8F;">&#1575;&#1604;&#1605;&#1576;&#1610;&#1593;&#1575;&#1578;</h5><p class="mb-0 text-muted">&#171;&#1605;&#1576;&#1610;&#1593;&#1575;&#1578; &#1607;&#1584;&#1575; &#1575;&#1604;&#1588;&#1607;&#1585; &#1581;&#1587;&#1576; &#1575;&#1604;&#1576;&#1575;&#1574;&#1593; &#1605;&#1602;&#1575;&#1585;&#1606;&#1577; &#1576;&#1575;&#1604;&#1588;&#1607;&#1585; &#1575;&#1604;&#1605;&#1575;&#1590;&#1610;.&#187;</p></div></div>
+<div class="col-md-6"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><div style="font-size:1.6rem;line-height:1;">&#128176;</div><h5 class="mt-2 mb-1" style="color:#4B3B8F;">&#1575;&#1604;&#1605;&#1587;&#1578;&#1581;&#1602;&#1575;&#1578;</h5><p class="mb-0 text-muted">&#171;&#1575;&#1604;&#1601;&#1608;&#1575;&#1578;&#1610;&#1585; &#1575;&#1604;&#1605;&#1578;&#1571;&#1582;&#1585;&#1577; &#1605;&#1580;&#1605;&#1617;&#1593;&#1577; &#1581;&#1587;&#1576; &#1575;&#1604;&#1593;&#1605;&#1610;&#1604;&#1548; &#1575;&#1604;&#1571;&#1602;&#1583;&#1605; &#1571;&#1608;&#1604;&#1611;&#1575;.&#187;</p></div></div>
+<div class="col-md-6"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><div style="font-size:1.6rem;line-height:1;">&#128230;</div><h5 class="mt-2 mb-1" style="color:#4B3B8F;">&#1575;&#1604;&#1605;&#1582;&#1586;&#1608;&#1606;</h5><p class="mb-0 text-muted">&#171;&#1575;&#1604;&#1605;&#1606;&#1578;&#1580;&#1575;&#1578; &#1578;&#1581;&#1578; &#1575;&#1604;&#1589;&#1601;&#1585; &#1571;&#1608; &#1578;&#1581;&#1578; &#1581;&#1583;&#1607;&#1575; &#1575;&#1604;&#1571;&#1583;&#1606;&#1609;.&#187;</p></div></div>
+<div class="col-md-6"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><div style="font-size:1.6rem;line-height:1;">&#129534;</div><h5 class="mt-2 mb-1" style="color:#4B3B8F;">&#1580;&#1608;&#1583;&#1577; &#1575;&#1604;&#1576;&#1610;&#1575;&#1606;&#1575;&#1578;</h5><p class="mb-0 text-muted">&#171;&#1593;&#1605;&#1604;&#1575;&#1569; &#1576;&#1604;&#1575; &#1576;&#1585;&#1610;&#1583; &#1608;&#1604;&#1575; &#1607;&#1575;&#1578;&#1601;&#187; &#8212; &#1608;&#1578;&#1589;&#1581;&#1610;&#1581;&#1607;&#1575; &#1573;&#1606; &#1587;&#1615;&#1605;&#1581; &#1576;&#1584;&#1604;&#1603;.</p></div></div>
+</div>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">&#1575;&#1604;&#1605;&#1578;&#1591;&#1604;&#1576;&#1575;&#1578;</h3>
+<ul style="padding-inline-start:1.2rem;"><li class="mb-2">Odoo 20.0 (&#1580;&#1607;&#1575;&#1578; &#1575;&#1604;&#1575;&#1578;&#1589;&#1575;&#1604; &#1608;&#1575;&#1604;&#1605;&#1606;&#1575;&#1602;&#1588;&#1577; &#1578;&#1603;&#1601;&#1610;&#1563; &#1610;&#1585;&#1609; &#1575;&#1604;&#1605;&#1587;&#1575;&#1593;&#1583; &#1603;&#1604; &#1578;&#1591;&#1576;&#1610;&#1602;&#1575;&#1578;&#1603;).</li><li class="mb-2">&#1593;&#1605;&#1610;&#1604; MCP: Claude Code &#1571;&#1608; Claude Desktop &#1571;&#1608; Cursor &#1571;&#1608; VS Code &#1571;&#1608; &#1571;&#1610; &#1593;&#1605;&#1610;&#1604; &#1610;&#1602;&#1576;&#1604; &#1582;&#1575;&#1583;&#1605; HTTP &#1605;&#1593; &#1578;&#1585;&#1608;&#1610;&#1587;&#1577;.</li><li class="mb-2">&#1571;&#1606; &#1610;&#1589;&#1604; &#1575;&#1604;&#1605;&#1587;&#1575;&#1593;&#1583; &#1573;&#1604;&#1609; Odoo&#1548; &#1608;&#1602;&#1575;&#1593;&#1583;&#1577; &#1576;&#1610;&#1575;&#1606;&#1575;&#1578; &#1608;&#1575;&#1581;&#1583;&#1577; &#1604;&#1603;&#1604; &#1593;&#1606;&#1608;&#1575;&#1606; (dbfilter).</li></ul>
+<div class="p-3 mb-4 bg-success-subtle" style="border:1px solid #E8A33D;background:#F1EEFA;border-radius:10px;"><h5 class="mb-1" style="color:#4B3B8F;">&#1575;&#1604;&#1605;&#1587;&#1575;&#1593;&#1583;&#1575;&#1578; &#1593;&#1576;&#1585; &#1575;&#1604;&#1608;&#1610;&#1576;</h5><p class="mb-0">&#1610;&#1578;&#1589;&#1604; ChatGPT &#1608;Claude.ai &#1576;&#1578;&#1587;&#1580;&#1610;&#1604; &#1583;&#1582;&#1608;&#1604; (OAuth) &#1576;&#1583;&#1604; &#1575;&#1604;&#1605;&#1601;&#1578;&#1575;&#1581;: &#1607;&#1584;&#1575; &#1605;&#1575; &#1610;&#1590;&#1610;&#1601;&#1607; <strong>MCP Server Pro</strong>&#1548; &#1605;&#1593; &#1602;&#1608;&#1575;&#1593;&#1583; &#1604;&#1603;&#1604; &#1605;&#1587;&#1575;&#1593;&#1583; &#1608;&#1575;&#1604;&#1605;&#1608;&#1575;&#1601;&#1602;&#1577; &#1593;&#1604;&#1609; &#1575;&#1604;&#1578;&#1593;&#1583;&#1610;&#1604;&#1575;&#1578; &#1608;&#1571;&#1583;&#1608;&#1575;&#1578; &#1575;&#1604;&#1571;&#1593;&#1605;&#1575;&#1604;.</p></div>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">&#1610;&#1593;&#1605;&#1604; &#1580;&#1610;&#1583;&#1611;&#1575; &#1605;&#1593;</h3>
+<div class="row g-3">
+<div class="col-md-4"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><span class="badge mb-2 text-bg-dark" style="background:#E8A33D;">&#1605;&#1580;&#1575;&#1606;&#1610;</span><h6><a href="https://apps.odoo.com/apps/modules/20.0/innotexia_ai_fields" target="_blank" rel="noopener">AI Fields</a></h6><p class="small text-muted mb-0">&#1578;&#1608;&#1604;&#1610;&#1583; &#1575;&#1604;&#1606;&#1589;&#1608;&#1589; &#1576;&#1600; OpenAI &#1571;&#1608; Gemini &#1571;&#1608; Anthropic &#1571;&#1608; Ollama &#1601;&#1610; &#1571;&#1610; &#1581;&#1602;&#1604;.</p></div></div>
+<div class="col-md-4"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><span class="badge mb-2 text-bg-dark" style="background:#E8A33D;">&#1605;&#1580;&#1575;&#1606;&#1610;</span><h6><a href="https://apps.odoo.com/apps/modules/20.0/innotexia_approvals" target="_blank" rel="noopener">Approvals</a></h6><p class="small text-muted mb-0">&#1575;&#1604;&#1591;&#1604;&#1576; &#1608;&#1575;&#1604;&#1605;&#1608;&#1575;&#1601;&#1602;&#1577; &#1571;&#1608; &#1575;&#1604;&#1585;&#1601;&#1590;: &#1605;&#1588;&#1578;&#1585;&#1610;&#1575;&#1578;&#1548; &#1605;&#1589;&#1575;&#1585;&#1610;&#1601;&#1548; &#1573;&#1580;&#1575;&#1586;&#1575;&#1578;&#1548; &#1605;&#1587;&#1578;&#1606;&#1583;&#1575;&#1578;.</p></div></div>
+<div class="col-md-4"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><span class="badge mb-2 text-bg-dark" style="background:#E8A33D;">&#1605;&#1580;&#1575;&#1606;&#1610;</span><h6><a href="https://apps.odoo.com/apps/modules/20.0/innotexia_barcode_mobile" target="_blank" rel="noopener">Mobile Barcode</a></h6><p class="small text-muted mb-0">&#1575;&#1604;&#1575;&#1587;&#1578;&#1604;&#1575;&#1605; &#1608;&#1575;&#1604;&#1578;&#1587;&#1604;&#1610;&#1605; &#1608;&#1575;&#1604;&#1580;&#1585;&#1583; &#1576;&#1603;&#1575;&#1605;&#1610;&#1585;&#1575; &#1575;&#1604;&#1607;&#1575;&#1578;&#1601;.</p></div></div>
+</div>
+</div>
+<div class="tab-pane fade" id="imcp-ar-setup" role="tabpanel">
+<h3 class="mt-0 mb-2" style="color:#4B3B8F;font-weight:700;">&#1580;&#1575;&#1607;&#1586; &#1601;&#1610; &#1606;&#1581;&#1608; &#1582;&#1605;&#1587; &#1583;&#1602;&#1575;&#1574;&#1602;</h3>
+<p class="text-muted mb-4">&#1579;&#1604;&#1575;&#1579; &#1582;&#1591;&#1608;&#1575;&#1578;&#1548; &#1579;&#1605; &#1587;&#1572;&#1575;&#1604;&#1603; &#1575;&#1604;&#1571;&#1608;&#1604;.</p>
+<h4 class="mt-4 mb-2" style="color:#4B3B8F;font-weight:700;">1 &#183; &#1578;&#1601;&#1593;&#1610;&#1604; &#1575;&#1604;&#1582;&#1575;&#1583;&#1605;</h4>
+<p style="font-size:1.05rem;"><strong>&#1575;&#1604;&#1573;&#1593;&#1583;&#1575;&#1583;&#1575;&#1578; &#8250; MCP Server</strong>: &#1601;&#1593;&#1617;&#1604; <strong>MCP server</strong>. &#1575;&#1605;&#1606;&#1581; &#1605;&#1580;&#1605;&#1608;&#1593;&#1577; <strong>MCP Server / User</strong> &#1604;&#1604;&#1571;&#1588;&#1582;&#1575;&#1589; &#1575;&#1604;&#1605;&#1587;&#1605;&#1608;&#1581; &#1604;&#1607;&#1605; &#1576;&#1585;&#1576;&#1591; &#1605;&#1587;&#1575;&#1593;&#1583; (&#1575;&#1604;&#1605;&#1587;&#1572;&#1608;&#1604;&#1608;&#1606; &#1604;&#1583;&#1610;&#1607;&#1605; &#1584;&#1604;&#1603;).</p>
+<figure class="my-4"><img src="screenshots/s_settings.webp" alt="1 &#1575;&#1604;&#1578;&#1601;&#1593;&#1610;&#1604; &#183; 2 &#1589;&#1604;&#1575;&#1581;&#1610;&#1575;&#1578; &#1575;&#1604;&#1603;&#1578;&#1575;&#1576;&#1577; &#183; 3 &#1575;&#1604;&#1581;&#1583;&#1608;&#1583; &#1608;&#1575;&#1604;&#1587;&#1580;&#1604;" class="img-fluid shadow-sm" style="border-radius:12px;"/>
+<figcaption class="text-muted small mt-2">1 &#1575;&#1604;&#1578;&#1601;&#1593;&#1610;&#1604; &#183; 2 &#1589;&#1604;&#1575;&#1581;&#1610;&#1575;&#1578; &#1575;&#1604;&#1603;&#1578;&#1575;&#1576;&#1577; &#183; 3 &#1575;&#1604;&#1581;&#1583;&#1608;&#1583; &#1608;&#1575;&#1604;&#1587;&#1580;&#1604;</figcaption>
+</figure>
+<h4 class="mt-4 mb-2" style="color:#4B3B8F;font-weight:700;">2 &#183; &#1573;&#1606;&#1588;&#1575;&#1569; &#1605;&#1601;&#1578;&#1575;&#1581; API</h4>
+<p style="font-size:1.05rem;"><strong>MCP Server &#8250; Connect an assistant &#8250; Create my API key</strong>. &#1610;&#1591;&#1604;&#1576; Odoo &#1603;&#1604;&#1605;&#1577; &#1605;&#1585;&#1608;&#1585;&#1603; &#1579;&#1605; &#1610;&#1593;&#1585;&#1590; &#1575;&#1604;&#1605;&#1601;&#1578;&#1575;&#1581; <strong>&#1605;&#1585;&#1577; &#1608;&#1575;&#1581;&#1583;&#1577;</strong>: &#1575;&#1606;&#1587;&#1582;&#1607;.</p>
+<figure class="my-4"><img src="screenshots/s_connect.webp" alt="&#1593;&#1606;&#1608;&#1575;&#1606; &#1582;&#1575;&#1583;&#1605;&#1603; &#1608;&#1573;&#1593;&#1583;&#1575;&#1583;&#1575;&#1578; &#1580;&#1575;&#1607;&#1586;&#1577; &#1604;&#1604;&#1606;&#1587;&#1582;" class="img-fluid shadow-sm" style="border-radius:12px;"/>
+<figcaption class="text-muted small mt-2">&#1593;&#1606;&#1608;&#1575;&#1606; &#1582;&#1575;&#1583;&#1605;&#1603; &#1608;&#1573;&#1593;&#1583;&#1575;&#1583;&#1575;&#1578; &#1580;&#1575;&#1607;&#1586;&#1577; &#1604;&#1604;&#1606;&#1587;&#1582;</figcaption>
+</figure>
+<h4 class="mt-4 mb-2" style="color:#4B3B8F;font-weight:700;">3 &#183; &#1573;&#1590;&#1575;&#1601;&#1577; &#1575;&#1604;&#1582;&#1575;&#1583;&#1605; &#1573;&#1604;&#1609; &#1575;&#1604;&#1605;&#1587;&#1575;&#1593;&#1583;</h4>
+<p style="font-size:1.05rem;">Claude Code:</p>
+<pre class="p-3 my-3 bg-900" dir="ltr" style="background:#0f2622;color:#d3f9d8;border-radius:10px;text-align:left;white-space:pre-wrap;font-size:.88rem;">claude mcp add --transport http odoo https://YOUR-ODOO/mcp \
+  --header &quot;Authorization: Bearer YOUR_API_KEY&quot;</pre>
+<p style="font-size:1.05rem;">Claude Desktop &#1608;Cursor &#1608;VS Code (<code>mcp.json</code>):</p>
+<pre class="p-3 my-3 bg-900" dir="ltr" style="background:#0f2622;color:#d3f9d8;border-radius:10px;text-align:left;white-space:pre-wrap;font-size:.88rem;">{&quot;mcpServers&quot;: {&quot;odoo&quot;: {&quot;type&quot;: &quot;http&quot;, &quot;url&quot;: &quot;https://YOUR-ODOO/mcp&quot;,
+  &quot;headers&quot;: {&quot;Authorization&quot;: &quot;Bearer YOUR_API_KEY&quot;}}}}</pre>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">&#1575;&#1582;&#1578;&#1610;&#1575;&#1585;&#1610;: &#1575;&#1604;&#1587;&#1605;&#1575;&#1581; &#1604;&#1604;&#1605;&#1587;&#1575;&#1593;&#1583; &#1576;&#1575;&#1604;&#1603;&#1578;&#1575;&#1576;&#1577;</h3>
+<p style="font-size:1.05rem;"><strong>MCP Server &#8250; Configuration &#8250; Write access</strong>: &#1571;&#1590;&#1601; &#1606;&#1605;&#1608;&#1584;&#1580;&#1611;&#1575; &#1608;&#1581;&#1583;&#1583; Create &#1571;&#1608; Update &#1571;&#1608; Chatter &#1571;&#1608; Delete. &#1610;&#1578;&#1591;&#1604;&#1576; &#1575;&#1604;&#1581;&#1584;&#1601; &#1571;&#1610;&#1590;&#1611;&#1575; <strong>Allow deletion</strong> &#1601;&#1610; &#1575;&#1604;&#1573;&#1593;&#1583;&#1575;&#1583;&#1575;&#1578;. &#1608;&#1578;&#1576;&#1602;&#1609; &#1589;&#1604;&#1575;&#1581;&#1610;&#1575;&#1578; &#1575;&#1604;&#1605;&#1587;&#1578;&#1582;&#1583;&#1605; &#1587;&#1575;&#1585;&#1610;&#1577;.</p>
+<figure class="my-4"><img src="screenshots/s_model.webp" alt="&#1580;&#1607;&#1575;&#1578; &#1575;&#1604;&#1575;&#1578;&#1589;&#1575;&#1604; &#1605;&#1601;&#1578;&#1608;&#1581;&#1577; &#1604;&#1604;&#1578;&#1593;&#1583;&#1610;&#1604; &#1608;&#1575;&#1604;&#1605;&#1604;&#1575;&#1581;&#1592;&#1575;&#1578;&#1563; &#1608;&#1603;&#1604; &#1605;&#1575; &#1593;&#1583;&#1575;&#1607;&#1575; &#1604;&#1604;&#1602;&#1585;&#1575;&#1569;&#1577; &#1601;&#1602;&#1591;" class="img-fluid shadow-sm" style="border-radius:12px;"/>
+<figcaption class="text-muted small mt-2">&#1580;&#1607;&#1575;&#1578; &#1575;&#1604;&#1575;&#1578;&#1589;&#1575;&#1604; &#1605;&#1601;&#1578;&#1608;&#1581;&#1577; &#1604;&#1604;&#1578;&#1593;&#1583;&#1610;&#1604; &#1608;&#1575;&#1604;&#1605;&#1604;&#1575;&#1581;&#1592;&#1575;&#1578;&#1563; &#1608;&#1603;&#1604; &#1605;&#1575; &#1593;&#1583;&#1575;&#1607;&#1575; &#1604;&#1604;&#1602;&#1585;&#1575;&#1569;&#1577; &#1601;&#1602;&#1591;</figcaption>
+</figure>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">&#1605;&#1606; &#1610;&#1601;&#1593;&#1604; &#1605;&#1575;&#1584;&#1575;</h3>
+<div class="table-responsive my-3"><table class="table table-sm align-middle" style="border:1px solid #e9ecef;border-radius:10px;">
+<thead><tr><th class="text-bg-secondary" style="background:#4B3B8F;color:#fff;">&#1575;&#1604;&#1583;&#1608;&#1585;</th><th class="text-bg-secondary" style="background:#4B3B8F;color:#fff;">&#1610;&#1587;&#1578;&#1591;&#1610;&#1593;</th></tr></thead><tbody>
+<tr><td>MCP Server / User</td><td>&#1585;&#1576;&#1591; &#1605;&#1587;&#1575;&#1593;&#1583; &#1576;&#1605;&#1601;&#1578;&#1575;&#1581;&#1607; &#1608;&#1585;&#1572;&#1610;&#1577; &#1575;&#1587;&#1578;&#1583;&#1593;&#1575;&#1569;&#1575;&#1578;&#1607;.</td></tr>
+<tr><td>MCP Server / Manager</td><td>&#1601;&#1578;&#1581; &#1575;&#1604;&#1606;&#1605;&#1575;&#1584;&#1580; &#1604;&#1604;&#1603;&#1578;&#1575;&#1576;&#1577; &#1608;&#1585;&#1572;&#1610;&#1577; &#1603;&#1604; &#1575;&#1604;&#1575;&#1587;&#1578;&#1583;&#1593;&#1575;&#1569;&#1575;&#1578;.</td></tr>
+<tr><td>&#1605;&#1587;&#1572;&#1608;&#1604; &#1575;&#1604;&#1573;&#1593;&#1583;&#1575;&#1583;&#1575;&#1578;</td><td>&#1578;&#1601;&#1593;&#1610;&#1604; &#1575;&#1604;&#1582;&#1575;&#1583;&#1605; &#1608;&#1575;&#1604;&#1581;&#1583;&#1608;&#1583; &#1608;&#1575;&#1604;&#1581;&#1584;&#1601; &#1608;&#1575;&#1604;&#1605;&#1589;&#1575;&#1583;&#1585;.</td></tr>
+</tbody></table></div>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">&#1575;&#1604;&#1582;&#1589;&#1608;&#1589;&#1610;&#1577; &#1608;&#1575;&#1604;&#1571;&#1605;&#1575;&#1606;</h3>
+<ul style="padding-inline-start:1.2rem;"><li class="mb-2">&#1604;&#1575; &#1610;&#1578;&#1589;&#1604; Odoo &#1571;&#1576;&#1583;&#1611;&#1575; &#1576;&#1605;&#1586;&#1608;&#1583; &#1584;&#1603;&#1575;&#1569; &#1575;&#1589;&#1591;&#1606;&#1575;&#1593;&#1610;: &#1610;&#1580;&#1610;&#1576; &#1601;&#1602;&#1591; &#1593;&#1604;&#1609; &#1575;&#1604;&#1605;&#1587;&#1575;&#1593;&#1583; &#1575;&#1604;&#1584;&#1610; &#1610;&#1593;&#1605;&#1604; &#1604;&#1583;&#1610;&#1603;.</li><li class="mb-2">&#1578;&#1615;&#1606;&#1601;&#1614;&#1617;&#1584; &#1575;&#1604;&#1575;&#1587;&#1578;&#1583;&#1593;&#1575;&#1569;&#1575;&#1578; &#1576;&#1589;&#1604;&#1575;&#1581;&#1610;&#1575;&#1578; &#1589;&#1575;&#1581;&#1576; &#1575;&#1604;&#1605;&#1601;&#1578;&#1575;&#1581; &#1608;&#1602;&#1608;&#1575;&#1593;&#1583;&#1607;&#1563; &#1583;&#1608;&#1606; &#1571;&#1610; &#1575;&#1587;&#1578;&#1583;&#1593;&#1575;&#1569; &#1576;&#1589;&#1604;&#1575;&#1581;&#1610;&#1575;&#1578; &#1575;&#1604;&#1605;&#1588;&#1585;&#1601; &#1575;&#1604;&#1593;&#1575;&#1605;.</li><li class="mb-2">&#1575;&#1604;&#1606;&#1605;&#1575;&#1584;&#1580; &#1575;&#1604;&#1571;&#1605;&#1606;&#1610;&#1577; &#1608;&#1575;&#1604;&#1578;&#1602;&#1606;&#1610;&#1577; (&#1575;&#1604;&#1605;&#1587;&#1578;&#1582;&#1583;&#1605;&#1608;&#1606; &#1608;&#1575;&#1604;&#1605;&#1580;&#1605;&#1608;&#1593;&#1575;&#1578; &#1608;&#1575;&#1604;&#1573;&#1593;&#1583;&#1575;&#1583;&#1575;&#1578; &#1608;&#1605;&#1601;&#1575;&#1578;&#1610;&#1581; API &#1608;&#1575;&#1604;&#1587;&#1580;&#1604;&#1575;&#1578;) &#1604;&#1575; &#1610;&#1605;&#1603;&#1606; &#1575;&#1604;&#1608;&#1589;&#1608;&#1604; &#1573;&#1604;&#1610;&#1607;&#1575;&#1563; &#1608;&#1581;&#1602;&#1608;&#1604; &#1603;&#1604;&#1605;&#1575;&#1578; &#1575;&#1604;&#1605;&#1585;&#1608;&#1585; &#1608;&#1575;&#1604;&#1585;&#1605;&#1608;&#1586; &#1608;&#1575;&#1604;&#1571;&#1587;&#1585;&#1575;&#1585; &#1605;&#1582;&#1601;&#1610;&#1577;.</li><li class="mb-2">200 &#1587;&#1580;&#1604; &#1603;&#1581;&#1583; &#1571;&#1602;&#1589;&#1609; &#1601;&#1610; &#1603;&#1604; &#1573;&#1580;&#1575;&#1576;&#1577; (&#1602;&#1575;&#1576;&#1604; &#1604;&#1604;&#1590;&#1576;&#1591;)&#1563; &#1608;&#1610;&#1581;&#1578;&#1601;&#1592; &#1575;&#1604;&#1587;&#1580;&#1604; &#1576;&#1600; 90 &#1610;&#1608;&#1605;&#1611;&#1575; &#1575;&#1601;&#1578;&#1585;&#1575;&#1590;&#1610;&#1611;&#1575;.</li></ul>
+</div>
+<div class="tab-pane fade" id="imcp-ar-guide" role="tabpanel">
+<h3 class="mt-0 mb-2" style="color:#4B3B8F;font-weight:700;">&#1571;&#1583;&#1608;&#1575;&#1578; &#1575;&#1604;&#1605;&#1587;&#1575;&#1593;&#1583;</h3>
+<p class="text-muted mb-4">&#1571;&#1583;&#1608;&#1575;&#1578; &#1575;&#1604;&#1602;&#1585;&#1575;&#1569;&#1577; &#1605;&#1608;&#1580;&#1608;&#1583;&#1577; &#1583;&#1575;&#1574;&#1605;&#1611;&#1575;&#1563; &#1608;&#1571;&#1583;&#1608;&#1575;&#1578; &#1575;&#1604;&#1603;&#1578;&#1575;&#1576;&#1577; &#1601;&#1602;&#1591; &#1593;&#1606;&#1583; &#1601;&#1578;&#1581;&#1607;&#1575;.</p>
+<div class="table-responsive my-3"><table class="table table-sm align-middle" style="border:1px solid #e9ecef;border-radius:10px;">
+<thead><tr><th class="text-bg-secondary" style="background:#4B3B8F;color:#fff;">&#1575;&#1604;&#1571;&#1583;&#1575;&#1577;</th><th class="text-bg-secondary" style="background:#4B3B8F;color:#fff;">&#1605;&#1575; &#1578;&#1601;&#1593;&#1604;&#1607;</th></tr></thead><tbody>
+<tr><td>list_models</td><td>&#1575;&#1604;&#1606;&#1605;&#1575;&#1584;&#1580; &#1575;&#1604;&#1578;&#1610; &#1610;&#1587;&#1578;&#1591;&#1610;&#1593; &#1575;&#1604;&#1605;&#1587;&#1578;&#1582;&#1583;&#1605; &#1602;&#1585;&#1575;&#1569;&#1578;&#1607;&#1575;.</td></tr>
+<tr><td>describe_model</td><td>&#1575;&#1604;&#1581;&#1602;&#1608;&#1604; &#1608;&#1571;&#1606;&#1608;&#1575;&#1593;&#1607;&#1575; &#1608;&#1571;&#1587;&#1605;&#1575;&#1572;&#1607;&#1575; &#1608;&#1582;&#1610;&#1575;&#1585;&#1575;&#1578;&#1607;&#1575;.</td></tr>
+<tr><td>search_records</td><td>&#1575;&#1604;&#1576;&#1581;&#1579; &#1605;&#1593; &#1575;&#1604;&#1578;&#1589;&#1601;&#1610;&#1577; &#1608;&#1575;&#1604;&#1578;&#1585;&#1578;&#1610;&#1576; &#1608;&#1575;&#1604;&#1589;&#1601;&#1581;&#1575;&#1578;.</td></tr>
+<tr><td>read_records</td><td>&#1575;&#1604;&#1602;&#1585;&#1575;&#1569;&#1577; &#1576;&#1575;&#1604;&#1605;&#1593;&#1585;&#1617;&#1601;&#1548; &#1605;&#1593; &#1575;&#1604;&#1606;&#1589;&#1608;&#1589; &#1575;&#1604;&#1591;&#1608;&#1610;&#1604;&#1577;.</td></tr>
+<tr><td>count_records</td><td>&#1575;&#1604;&#1593;&#1583;.</td></tr>
+<tr><td>aggregate</td><td>&#1575;&#1604;&#1578;&#1580;&#1605;&#1610;&#1593; &#1608;&#1575;&#1604;&#1573;&#1580;&#1605;&#1575;&#1604;&#1610;&#1575;&#1578;&#1548; &#1575;&#1604;&#1571;&#1603;&#1576;&#1585; &#1571;&#1608;&#1604;&#1611;&#1575;.</td></tr>
+<tr><td>create_record / update_record</td><td>&#1601;&#1602;&#1591; &#1593;&#1604;&#1609; &#1575;&#1604;&#1606;&#1605;&#1575;&#1584;&#1580; &#1575;&#1604;&#1605;&#1601;&#1578;&#1608;&#1581;&#1577; &#1604;&#1604;&#1603;&#1578;&#1575;&#1576;&#1577;.</td></tr>
+<tr><td>delete_record</td><td>&#1601;&#1602;&#1591; &#1573;&#1584;&#1575; &#1587;&#1615;&#1605;&#1581; &#1576;&#1575;&#1604;&#1581;&#1584;&#1601;.</td></tr>
+<tr><td>post_message</td><td>&#1605;&#1604;&#1575;&#1581;&#1592;&#1577; &#1571;&#1608; &#1585;&#1587;&#1575;&#1604;&#1577; &#1601;&#1610; &#1575;&#1604;&#1587;&#1580;&#1604;&#1548; &#1605;&#1615;&#1593;&#1604;&#1614;&#1617;&#1605;&#1577; &#171;through MCP&#187;.</td></tr>
+</tbody></table></div>
+<p style="font-size:1.05rem;">&#1608;&#1571;&#1610;&#1590;&#1611;&#1575;: &#1575;&#1604;&#1605;&#1608;&#1585;&#1583; <code>odoo://context</code> (&#1575;&#1604;&#1605;&#1587;&#1578;&#1582;&#1583;&#1605; &#1608;&#1575;&#1604;&#1588;&#1585;&#1603;&#1575;&#1578; &#1608;&#1575;&#1604;&#1593;&#1605;&#1604;&#1577; &#1608;&#1575;&#1604;&#1578;&#1591;&#1576;&#1610;&#1602;&#1575;&#1578; &#1575;&#1604;&#1605;&#1579;&#1576;&#1578;&#1577;) &#1608;&#1579;&#1604;&#1575;&#1579; &#1605;&#1591;&#1575;&#1604;&#1576;&#1575;&#1578; &#1580;&#1575;&#1607;&#1586;&#1577; &#8212; &#1605;&#1576;&#1610;&#1593;&#1575;&#1578; &#1575;&#1604;&#1588;&#1607;&#1585; &#1608;&#1575;&#1604;&#1601;&#1608;&#1575;&#1578;&#1610;&#1585; &#1575;&#1604;&#1605;&#1578;&#1571;&#1582;&#1585;&#1577; &#1608;&#1575;&#1604;&#1605;&#1606;&#1578;&#1580;&#1575;&#1578; &#1575;&#1604;&#1605;&#1591;&#1604;&#1608;&#1576; &#1573;&#1593;&#1575;&#1583;&#1577; &#1591;&#1604;&#1576;&#1607;&#1575;.</p>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">&#1601;&#1610; &#1575;&#1604;&#1605;&#1587;&#1575;&#1593;&#1583;</h3>
+<figure class="my-4"><img src="screenshots/s_chat.webp" alt="&#1610;&#1587;&#1578;&#1583;&#1593;&#1610; &#1575;&#1604;&#1605;&#1587;&#1575;&#1593;&#1583; describe_model &#1579;&#1605; aggregate &#1579;&#1605; search_records &#1604;&#1610;&#1580;&#1610;&#1576;" class="img-fluid shadow-sm" style="border-radius:12px;"/>
+<figcaption class="text-muted small mt-2">&#1610;&#1587;&#1578;&#1583;&#1593;&#1610; &#1575;&#1604;&#1605;&#1587;&#1575;&#1593;&#1583; describe_model &#1579;&#1605; aggregate &#1579;&#1605; search_records &#1604;&#1610;&#1580;&#1610;&#1576;</figcaption>
+</figure>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">&#1587;&#1580;&#1604; &#1575;&#1604;&#1606;&#1588;&#1575;&#1591;</h3>
+<figure class="my-4"><img src="screenshots/s_log.webp" alt="MCP Server &#8250; Activity log: &#1593;&#1608;&#1575;&#1605;&#1604; &#1578;&#1589;&#1601;&#1610;&#1577; &#1575;&#1604;&#1578;&#1593;&#1583;&#1610;&#1604;&#1575;&#1578; &#1608;&#1575;&#1604;&#1571;&#1582;&#1591;&#1575;&#1569;&#1548; &#1608;&#1575;&#1604;&#1578;&#1580;&#1605;&#1610;&#1593; &#1581;&#1587;&#1576; &#1575;&#1604;&#1605;&#1587;&#1578;&#1582;&#1583;&#1605; &#1571;&#1608; &#1575;&#1604;&#1571;&#1583;&#1575;&#1577; &#1571;&#1608; &#1575;&#1604;&#1606;&#1605;&#1608;&#1584;&#1580;" class="img-fluid shadow-sm" style="border-radius:12px;"/>
+<figcaption class="text-muted small mt-2">MCP Server &#8250; Activity log: &#1593;&#1608;&#1575;&#1605;&#1604; &#1578;&#1589;&#1601;&#1610;&#1577; &#1575;&#1604;&#1578;&#1593;&#1583;&#1610;&#1604;&#1575;&#1578; &#1608;&#1575;&#1604;&#1571;&#1582;&#1591;&#1575;&#1569;&#1548; &#1608;&#1575;&#1604;&#1578;&#1580;&#1605;&#1610;&#1593; &#1581;&#1587;&#1576; &#1575;&#1604;&#1605;&#1587;&#1578;&#1582;&#1583;&#1605; &#1571;&#1608; &#1575;&#1604;&#1571;&#1583;&#1575;&#1577; &#1571;&#1608; &#1575;&#1604;&#1606;&#1605;&#1608;&#1584;&#1580;</figcaption>
+</figure>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">&#1581;&#1604; &#1575;&#1604;&#1605;&#1588;&#1603;&#1604;&#1575;&#1578;</h3>
+<div class="table-responsive my-3"><table class="table table-sm align-middle" style="border:1px solid #e9ecef;border-radius:10px;">
+<thead><tr><th class="text-bg-secondary" style="background:#4B3B8F;color:#fff;">&#1575;&#1604;&#1593;&#1614;&#1585;&#1614;&#1590;</th><th class="text-bg-secondary" style="background:#4B3B8F;color:#fff;">&#1575;&#1604;&#1587;&#1576;&#1576; &#1575;&#1604;&#1605;&#1581;&#1578;&#1605;&#1604;</th><th class="text-bg-secondary" style="background:#4B3B8F;color:#fff;">&#1605;&#1575; &#1575;&#1604;&#1593;&#1605;&#1604;</th></tr></thead><tbody>
+<tr><td>401 Missing or invalid API key</td><td>&#1605;&#1601;&#1578;&#1575;&#1581; &#1605;&#1606;&#1587;&#1608;&#1582; &#1582;&#1591;&#1571;&#1611; &#1571;&#1608; &#1605;&#1604;&#1594;&#1609; &#1571;&#1608; &#1605;&#1606;&#1578;&#1607;&#1613;.</td><td>&#1571;&#1606;&#1588;&#1574; &#1605;&#1601;&#1578;&#1575;&#1581;&#1611;&#1575; &#1580;&#1583;&#1610;&#1583;&#1611;&#1575; &#1608;&#1575;&#1604;&#1589;&#1602;&#1607;.</td></tr>
+<tr><td>403 not allowed to use MCP</td><td>&#1575;&#1604;&#1605;&#1587;&#1578;&#1582;&#1583;&#1605; &#1576;&#1604;&#1575; &#1605;&#1580;&#1605;&#1608;&#1593;&#1577; MCP.</td><td>&#1575;&#1605;&#1606;&#1581;&#1607; MCP Server / User.</td></tr>
+<tr><td>503 disabled</td><td>&#1575;&#1604;&#1582;&#1575;&#1583;&#1605; &#1605;&#1593;&#1591;&#1617;&#1604;.</td><td>&#1575;&#1604;&#1573;&#1593;&#1583;&#1575;&#1583;&#1575;&#1578; &#8250; MCP Server &#8250; &#1601;&#1593;&#1617;&#1604; MCP server.</td></tr>
+<tr><td>400 No database selected</td><td>&#1593;&#1583;&#1577; &#1602;&#1608;&#1575;&#1593;&#1583; &#1593;&#1604;&#1609; &#1575;&#1604;&#1593;&#1606;&#1608;&#1575;&#1606;.</td><td>&#1575;&#1590;&#1576;&#1591; dbfilter &#1604;&#1602;&#1575;&#1593;&#1583;&#1577; &#1608;&#1575;&#1581;&#1583;&#1577; &#1604;&#1603;&#1604; &#1593;&#1606;&#1608;&#1575;&#1606;.</td></tr>
+<tr><td>&#171;not allowed to update&#187;</td><td>&#1575;&#1604;&#1606;&#1605;&#1608;&#1584;&#1580; &#1594;&#1610;&#1585; &#1605;&#1601;&#1578;&#1608;&#1581; &#1604;&#1604;&#1603;&#1578;&#1575;&#1576;&#1577;.</td><td>MCP Server &#8250; Configuration &#8250; Write access.</td></tr>
+</tbody></table></div>
+</div>
+<div class="tab-pane fade" id="imcp-ar-faq" role="tabpanel">
+<h3 class="mt-0 mb-2" style="color:#4B3B8F;font-weight:700;">&#1575;&#1604;&#1571;&#1587;&#1574;&#1604;&#1577; &#1575;&#1604;&#1588;&#1575;&#1574;&#1593;&#1577;</h3>
+<p class="text-muted mb-4">&#1575;&#1606;&#1602;&#1585; &#1593;&#1604;&#1609; &#1587;&#1572;&#1575;&#1604; &#1604;&#1601;&#1578;&#1581;&#1607;.</p>
+<div class="mb-2" style="border:1px solid #e9ecef;border-radius:10px;"><a class="d-block p-3 text-decoration-none" data-bs-toggle="collapse" href="#imcp-ar-faq-0" role="button" aria-expanded="false" style="color:#4B3B8F;font-weight:600;">&#1605;&#1575; &#1575;&#1604;&#1605;&#1587;&#1575;&#1593;&#1583;&#1608;&#1606; &#1575;&#1604;&#1584;&#1610;&#1606; &#1610;&#1593;&#1605;&#1604;&#1608;&#1606;&#1567;</a><div class="collapse" id="imcp-ar-faq-0"><div class="px-3 pb-3">&#1571;&#1610; &#1593;&#1605;&#1610;&#1604; MCP &#1610;&#1587;&#1578;&#1591;&#1610;&#1593; &#1575;&#1587;&#1578;&#1583;&#1593;&#1575;&#1569; &#1582;&#1575;&#1583;&#1605; HTTP &#1605;&#1593; &#1578;&#1585;&#1608;&#1610;&#1587;&#1577; <code>Authorization</code>: Claude Code &#1608;Claude Desktop &#1608;Cursor &#1608;VS Code &#1608;Windsurf &#1608;&#1594;&#1610;&#1585;&#1607;&#1575;. &#1571;&#1605;&#1575; &#1575;&#1604;&#1605;&#1587;&#1575;&#1593;&#1583;&#1575;&#1578; &#1593;&#1576;&#1585; &#1575;&#1604;&#1608;&#1610;&#1576; &#1575;&#1604;&#1578;&#1610; &#1578;&#1591;&#1604;&#1576; &#1578;&#1587;&#1580;&#1610;&#1604; &#1575;&#1604;&#1583;&#1582;&#1608;&#1604; (ChatGPT &#1608;Claude.ai) &#1601;&#1578;&#1581;&#1578;&#1575;&#1580; MCP Server Pro.</div></div></div>
+<div class="mb-2" style="border:1px solid #e9ecef;border-radius:10px;"><a class="d-block p-3 text-decoration-none" data-bs-toggle="collapse" href="#imcp-ar-faq-1" role="button" aria-expanded="false" style="color:#4B3B8F;font-weight:600;">&#1607;&#1604; &#1610;&#1585;&#1587;&#1604; Odoo &#1576;&#1610;&#1575;&#1606;&#1575;&#1578;&#1610; &#1573;&#1604;&#1609; &#1584;&#1603;&#1575;&#1569; &#1575;&#1589;&#1591;&#1606;&#1575;&#1593;&#1610;&#1567;</a><div class="collapse" id="imcp-ar-faq-1"><div class="px-3 pb-3">&#1604;&#1575; &#1610;&#1578;&#1589;&#1604; Odoo &#1576;&#1571;&#1610; &#1584;&#1603;&#1575;&#1569; &#1575;&#1589;&#1591;&#1606;&#1575;&#1593;&#1610; &#1576;&#1606;&#1601;&#1587;&#1607;. &#1575;&#1604;&#1605;&#1587;&#1575;&#1593;&#1583; &#1575;&#1604;&#1584;&#1610; &#1578;&#1582;&#1578;&#1575;&#1585;&#1607; &#1610;&#1591;&#1604;&#1576; &#1575;&#1604;&#1576;&#1610;&#1575;&#1606;&#1575;&#1578; &#1605;&#1606; Odoo &#1608;&#1604;&#1575; &#1610;&#1578;&#1604;&#1602;&#1609; &#1573;&#1604;&#1575; &#1605;&#1575; &#1610;&#1581;&#1602; &#1604;&#1604;&#1605;&#1587;&#1578;&#1582;&#1583;&#1605; &#1575;&#1604;&#1605;&#1578;&#1589;&#1604; &#1585;&#1572;&#1610;&#1578;&#1607;.</div></div></div>
+<div class="mb-2" style="border:1px solid #e9ecef;border-radius:10px;"><a class="d-block p-3 text-decoration-none" data-bs-toggle="collapse" href="#imcp-ar-faq-2" role="button" aria-expanded="false" style="color:#4B3B8F;font-weight:600;">&#1607;&#1604; &#1610;&#1587;&#1578;&#1591;&#1610;&#1593; &#1575;&#1604;&#1605;&#1587;&#1575;&#1593;&#1583; &#1575;&#1604;&#1578;&#1593;&#1583;&#1610;&#1604; &#1571;&#1608; &#1575;&#1604;&#1581;&#1584;&#1601;&#1567;</a><div class="collapse" id="imcp-ar-faq-2"><div class="px-3 pb-3">&#1604;&#1610;&#1587; &#1575;&#1601;&#1578;&#1585;&#1575;&#1590;&#1610;&#1611;&#1575;. &#1610;&#1601;&#1578;&#1581; &#1575;&#1604;&#1605;&#1587;&#1572;&#1608;&#1604; &#1575;&#1604;&#1603;&#1578;&#1575;&#1576;&#1577; &#1606;&#1605;&#1608;&#1584;&#1580;&#1611;&#1575; &#1606;&#1605;&#1608;&#1584;&#1580;&#1611;&#1575;&#1563; &#1608;&#1610;&#1581;&#1578;&#1575;&#1580; &#1575;&#1604;&#1581;&#1584;&#1601; &#1573;&#1604;&#1609; &#1573;&#1593;&#1583;&#1575;&#1583; &#1605;&#1606;&#1601;&#1589;&#1604;. &#1575;&#1604;&#1605;&#1587;&#1578;&#1582;&#1583;&#1605;&#1608;&#1606; &#1608;&#1575;&#1604;&#1605;&#1580;&#1605;&#1608;&#1593;&#1575;&#1578; &#1608;&#1575;&#1604;&#1573;&#1593;&#1583;&#1575;&#1583;&#1575;&#1578; &#1608;&#1575;&#1604;&#1605;&#1601;&#1575;&#1578;&#1610;&#1581; &#1604;&#1575; &#1578;&#1615;&#1593;&#1583;&#1614;&#1617;&#1604; &#1571;&#1576;&#1583;&#1611;&#1575;.</div></div></div>
+<div class="mb-2" style="border:1px solid #e9ecef;border-radius:10px;"><a class="d-block p-3 text-decoration-none" data-bs-toggle="collapse" href="#imcp-ar-faq-3" role="button" aria-expanded="false" style="color:#4B3B8F;font-weight:600;">&#1607;&#1604; &#1610;&#1585;&#1609; &#1575;&#1604;&#1605;&#1587;&#1578;&#1582;&#1583;&#1605; &#1571;&#1603;&#1579;&#1585; &#1593;&#1576;&#1585; &#1575;&#1604;&#1605;&#1587;&#1575;&#1593;&#1583;&#1567;</a><div class="collapse" id="imcp-ar-faq-3"><div class="px-3 pb-3">&#1604;&#1575;. &#1603;&#1604; &#1575;&#1587;&#1578;&#1583;&#1593;&#1575;&#1569; &#1610;&#1587;&#1578;&#1582;&#1583;&#1605; &#1589;&#1604;&#1575;&#1581;&#1610;&#1575;&#1578; &#1589;&#1575;&#1581;&#1576; &#1575;&#1604;&#1605;&#1601;&#1578;&#1575;&#1581; &#1608;&#1602;&#1608;&#1575;&#1593;&#1583;&#1607;&#1548; &#1578;&#1605;&#1575;&#1605;&#1611;&#1575; &#1603;&#1605;&#1575; &#1601;&#1610; &#1588;&#1575;&#1588;&#1575;&#1578; Odoo.</div></div></div>
+<div class="mb-2" style="border:1px solid #e9ecef;border-radius:10px;"><a class="d-block p-3 text-decoration-none" data-bs-toggle="collapse" href="#imcp-ar-faq-4" role="button" aria-expanded="false" style="color:#4B3B8F;font-weight:600;">&#1603;&#1610;&#1601; &#1571;&#1602;&#1591;&#1593; &#1575;&#1604;&#1608;&#1589;&#1608;&#1604;&#1567;</a><div class="collapse" id="imcp-ar-faq-4"><div class="px-3 pb-3">&#1571;&#1604;&#1594;&#1616; &#1575;&#1604;&#1605;&#1601;&#1578;&#1575;&#1581; (&#1575;&#1604;&#1578;&#1601;&#1590;&#1610;&#1604;&#1575;&#1578; &#8250; &#1605;&#1601;&#1575;&#1578;&#1610;&#1581; API)&#1548; &#1571;&#1608; &#1575;&#1606;&#1586;&#1593; &#1605;&#1580;&#1605;&#1608;&#1593;&#1577; MCP&#1548; &#1571;&#1608; &#1593;&#1591;&#1617;&#1604; MCP server &#1601;&#1610; &#1575;&#1604;&#1573;&#1593;&#1583;&#1575;&#1583;&#1575;&#1578;.</div></div></div>
+<div class="mb-2" style="border:1px solid #e9ecef;border-radius:10px;"><a class="d-block p-3 text-decoration-none" data-bs-toggle="collapse" href="#imcp-ar-faq-5" role="button" aria-expanded="false" style="color:#4B3B8F;font-weight:600;">&#1607;&#1604; &#1607;&#1608; &#1605;&#1580;&#1575;&#1606;&#1610; &#1601;&#1593;&#1604;&#1611;&#1575;&#1567;</a><div class="collapse" id="imcp-ar-faq-5"><div class="px-3 pb-3">&#1606;&#1593;&#1605;&#1548; &#1605;&#1580;&#1575;&#1606;&#1610; &#1608;&#1605;&#1601;&#1578;&#1608;&#1581; &#1575;&#1604;&#1605;&#1589;&#1583;&#1585; (LGPL-3) &#1604;&#1600; Odoo 17 &#1608;18 &#1608;19 &#1608;20.</div></div></div>
+<div class="mb-2" style="border:1px solid #e9ecef;border-radius:10px;"><a class="d-block p-3 text-decoration-none" data-bs-toggle="collapse" href="#imcp-ar-faq-6" role="button" aria-expanded="false" style="color:#4B3B8F;font-weight:600;">&#1607;&#1604; &#1610;&#1593;&#1605;&#1604; &#1605;&#1593; Odoo Online&#1567;</a><div class="collapse" id="imcp-ar-faq-6"><div class="px-3 pb-3">&#1601;&#1602;&#1591; &#1573;&#1584;&#1575; &#1603;&#1575;&#1606;&#1578; &#1582;&#1591;&#1578;&#1603; &#1578;&#1587;&#1605;&#1581; &#1576;&#1575;&#1604;&#1608;&#1581;&#1583;&#1575;&#1578; &#1575;&#1604;&#1605;&#1582;&#1589;&#1589;&#1577; &#1608;&#1603;&#1575;&#1606; &#1575;&#1604;&#1605;&#1587;&#1575;&#1593;&#1583; &#1610;&#1589;&#1604; &#1573;&#1604;&#1609; &#1575;&#1604;&#1593;&#1606;&#1608;&#1575;&#1606;. Odoo.sh &#1608;&#1582;&#1575;&#1583;&#1605;&#1603; &#1575;&#1604;&#1582;&#1575;&#1589; &#1607;&#1605;&#1575; &#1575;&#1604;&#1581;&#1575;&#1604;&#1578;&#1575;&#1606; &#1575;&#1604;&#1605;&#1593;&#1578;&#1575;&#1583;&#1578;&#1575;&#1606;.</div></div></div>
+</div>
+<div class="tab-pane fade" id="imcp-ar-support" role="tabpanel">
+<h3 class="mt-0 mb-2" style="color:#4B3B8F;font-weight:700;">&#1575;&#1604;&#1583;&#1593;&#1605; &#1605;&#1606; Innotexia</h3>
+<p class="text-muted mb-4">&#1571;&#1587;&#1574;&#1604;&#1577; &#1571;&#1608; &#1571;&#1582;&#1591;&#1575;&#1569; &#1571;&#1608; &#1571;&#1601;&#1603;&#1575;&#1585;&#1567; &#1606;&#1580;&#1610;&#1576; &#1576;&#1575;&#1604;&#1593;&#1585;&#1576;&#1610;&#1577; &#1608;&#1575;&#1604;&#1601;&#1585;&#1606;&#1587;&#1610;&#1577; &#1608;&#1575;&#1604;&#1573;&#1606;&#1580;&#1604;&#1610;&#1586;&#1610;&#1577;.</p>
+<div class="row g-3">
+<div class="col-md-4"><div class="p-3 h-100 text-center" style="border:1px solid #e9ecef;border-radius:10px;"><h5 style="color:#4B3B8F;">&#1575;&#1604;&#1605;&#1608;&#1602;&#1593;</h5><a href="https://innotexia.com/support" target="_blank" rel="noopener">innotexia.com/support</a></div></div>
+<div class="col-md-4"><div class="p-3 h-100 text-center" style="border:1px solid #e9ecef;border-radius:10px;"><h5 style="color:#4B3B8F;">&#1575;&#1604;&#1576;&#1585;&#1610;&#1583; &#1575;&#1604;&#1573;&#1604;&#1603;&#1578;&#1585;&#1608;&#1606;&#1610;</h5><a href="mailto:support@innotexia.com" target="_blank" rel="noopener">support@innotexia.com</a></div></div>
+<div class="col-md-4"><div class="p-3 h-100 text-center" style="border:1px solid #e9ecef;border-radius:10px;"><h5 style="color:#4B3B8F;">&#1578;&#1581;&#1578;&#1575;&#1580; &#1573;&#1604;&#1609; &#1578;&#1582;&#1589;&#1610;&#1589;&#1567;</h5><a href="mailto:support@innotexia.com?subject=Customization%20request" target="_blank" rel="noopener">&#1578;&#1608;&#1575;&#1589;&#1604; &#1605;&#1593;&#1606;&#1575;</a></div></div>
+</div>
+<h3 class="mt-5 mb-2" style="color:#4B3B8F;font-weight:700;">&#1578;&#1591;&#1576;&#1610;&#1602;&#1575;&#1578; Innotexia &#1575;&#1604;&#1605;&#1580;&#1575;&#1606;&#1610;&#1577;</h3>
+<div class="row g-3">
+<div class="col-md-4"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><h6><a href="https://apps.odoo.com/apps/modules/20.0/innotexia_map_view" target="_blank" rel="noopener">Map View for Community</a></h6><p class="small text-muted mb-0">Leaflet &amp; OpenStreetMap view for any model with an address</p></div></div>
+<div class="col-md-4"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><h6><a href="https://apps.odoo.com/apps/modules/20.0/innotexia_ai_fields" target="_blank" rel="noopener">AI Fields for Community</a></h6><p class="small text-muted mb-0">Generate text with OpenAI, Gemini, Anthropic or Ollama</p></div></div>
+<div class="col-md-4"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><h6><a href="https://apps.odoo.com/apps/modules/20.0/innotexia_approvals" target="_blank" rel="noopener">Approvals for Community</a></h6><p class="small text-muted mb-0">Multi-level approval requests with kanban and activities</p></div></div>
+<div class="col-md-4"><div class="p-3 h-100" style="border:1px solid #e9ecef;border-radius:10px;"><h6><a href="https://apps.odoo.com/apps/modules/20.0/innotexia_barcode_mobile" target="_blank" rel="noopener">Mobile Barcode for Community</a></h6><p class="small text-muted mb-0">Camera barcode scanning for receipts, picking and inventory</p></div></div>
+</div>
+</div>
+</div></div>
+</div></section>

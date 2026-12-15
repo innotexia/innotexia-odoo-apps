@@ -4,12 +4,787 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo Server 18.0\n"
-"Report-Msgid-Bugs-To: support@innotexia.com\n"
-"Last-Translator: Innotexia\n"
+"Project-Id-Version: Odoo Server 20.0-20261203\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 15:44+0000\n"
+"PO-Revision-Date: 2026-12-15 15:44+0000\n"
+"Last-Translator: \n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: \n"
 
+#. module: innotexia_mcp
+#: model:ir.model.fields,help:innotexia_mcp.field_res_users_apikeys_description__scope
+msgid ""
+"\n"
+"        A token with scope 'A' can only be used for endpoints requiring a bearer token of scope 'A' and\n"
+"        can't be used for endpoints requiring any other scope than 'A'.\n"
+"        "
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_model.py:0
+msgid "%s can never be changed over MCP."
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid "%s is not a number."
+msgstr ""
+
+#. module: innotexia_mcp
+#: model_terms:ir.ui.view,arch_db:innotexia_mcp.mcp_connect_view_form
+msgid ""
+"1. Create an API key (button above) and copy it: Odoo shows it only once.<br/>\n"
+"                        2. Paste the address and the key in your assistant (examples below).<br/>\n"
+"                        3. The assistant works with <b>your</b> access rights: it sees and changes only what you may.\n"
+"                        Writing is limited to the models your administrator opened."
+msgstr ""
+
+#. module: innotexia_mcp
+#: model_terms:ir.actions.act_window,help:innotexia_mcp.action_mcp_model
+msgid "AI assistants can only read for now"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model,name:innotexia_mcp.model_res_users_apikeys_description
+msgid "API Key Description"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.actions.act_window,name:innotexia_mcp.action_mcp_log
+#: model:ir.ui.menu,name:innotexia_mcp.menu_mcp_log
+#: model_terms:ir.ui.view,arch_db:innotexia_mcp.res_config_settings_view_form
+msgid "Activity log"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model_terms:ir.actions.act_window,help:innotexia_mcp.action_mcp_model
+msgid ""
+"Add a model here to let assistants create, update, delete or post in the chatter of its records.\n"
+"               They still never go beyond the rights of the connected user."
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,field_description:innotexia_mcp.field_res_config_settings__innotexia_mcp_allow_delete
+msgid "Allow deletion"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,field_description:innotexia_mcp.field_res_config_settings__innotexia_mcp_allowed_origins
+#: model_terms:ir.ui.view,arch_db:innotexia_mcp.res_config_settings_view_form
+msgid "Allowed origins"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_log__arguments
+msgid "Arguments"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_log__client
+msgid "Assistant"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,help:innotexia_mcp.field_res_config_settings__innotexia_mcp_allowed_origins
+msgid ""
+"Browser origins allowed to call /mcp, comma-separated (e.g. "
+"https://app.example.com). Desktop assistants send no origin and are not "
+"affected."
+msgstr ""
+
+#. module: innotexia_mcp
+#: model_terms:ir.ui.view,arch_db:innotexia_mcp.res_config_settings_view_form
+msgid "Calls older than this are deleted every day (0 = keep forever)."
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid "Cannot group by %s (unknown or not stored)."
+msgstr ""
+
+#. module: innotexia_mcp
+#: model_terms:ir.ui.view,arch_db:innotexia_mcp.mcp_log_view_search
+msgid "Changes"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_model__can_post
+#: model:ir.model.fields.selection,name:innotexia_mcp.selection__innotexia_mcp_log__kind__post
+msgid "Chatter"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model_terms:ir.ui.view,arch_db:innotexia_mcp.res_config_settings_view_form
+msgid "Choose the models"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model,name:innotexia_mcp.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.ui.menu,name:innotexia_mcp.menu_mcp_config
+msgid "Configuration"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.module.module,summary:base.module_innotexia_mcp
+msgid ""
+"Connect Claude, Cursor, VS Code and other AI assistants to Odoo with MCP, "
+"read-only by default"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model,name:innotexia_mcp.model_innotexia_mcp_connect
+#: model_terms:ir.ui.view,arch_db:innotexia_mcp.mcp_connect_view_form
+msgid "Connect an AI assistant"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.actions.act_window,name:innotexia_mcp.action_mcp_connect
+#: model:ir.ui.menu,name:innotexia_mcp.menu_mcp_connect
+#: model_terms:ir.ui.view,arch_db:innotexia_mcp.res_config_settings_view_form
+msgid "Connect an assistant"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_model__can_create
+#: model:ir.model.fields.selection,name:innotexia_mcp.selection__innotexia_mcp_log__kind__create
+msgid "Create"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model_terms:ir.ui.view,arch_db:innotexia_mcp.mcp_connect_view_form
+msgid "Create my API key"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_connect__create_uid
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_log__create_uid
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_model__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid "Created by %(client)s through MCP."
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_connect__create_date
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_log__create_date
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_model__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model_terms:ir.ui.view,arch_db:innotexia_mcp.mcp_log_view_form
+#: model_terms:ir.ui.view,arch_db:innotexia_mcp.mcp_log_view_list
+msgid "Date"
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid "Date grouping must be one of: %s."
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_model__can_delete
+#: model:ir.model.fields.selection,name:innotexia_mcp.selection__innotexia_mcp_log__kind__delete
+msgid "Delete"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_connect__display_name
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_log__display_name
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_model__display_name
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_server__display_name
+#: model:ir.model.fields,field_description:innotexia_mcp.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:innotexia_mcp.field_res_users_apikeys_description__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields.selection,name:innotexia_mcp.selection__innotexia_mcp_log__state__done
+msgid "Done"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_log__duration_ms
+msgid "Duration (ms)"
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid "Each domain condition must be [field, operator, value]."
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_connect__enabled
+msgid "Enabled"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_log__error
+#: model:ir.model.fields.selection,name:innotexia_mcp.selection__innotexia_mcp_log__state__error
+msgid "Error"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model_terms:ir.ui.view,arch_db:innotexia_mcp.mcp_log_view_search
+msgid "Errors"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model_terms:ir.actions.act_window,help:innotexia_mcp.action_mcp_log
+msgid ""
+"Every question an AI assistant asks Odoo, and every change it makes, appears"
+" here."
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_connect__examples
+msgid "Examples"
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid "Field %s cannot be used over MCP."
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid ""
+"Find the storable products whose available quantity is at or below zero or "
+"below their reordering rule minimum, and propose quantities to buy, with the"
+" usual vendor."
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_connect__id
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_log__id
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_model__id
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_server__id
+#: model:ir.model.fields,field_description:innotexia_mcp.field_res_config_settings__id
+#: model:ir.model.fields,field_description:innotexia_mcp.field_res_users_apikeys_description__id
+msgid "ID"
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid "Internal error while running %s."
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid "Invalid domain item: %s"
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid ""
+"Invalid measure %s: use 'field:sum' (sum, avg, min, max, count, "
+"count_distinct)."
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid "Invalid request: %s"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,field_description:innotexia_mcp.field_res_config_settings__innotexia_mcp_log_days
+msgid "Keep the log (days)"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_log__kind
+msgid "Kind"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_connect__write_uid
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_log__write_uid
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_model__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_connect__write_date
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_log__write_date
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_model__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model_terms:ir.ui.view,arch_db:innotexia_mcp.res_config_settings_view_form
+msgid ""
+"Let AI assistants (Claude, Cursor, VS Code…) connect at /mcp with an Odoo "
+"API key. Each call uses the rights of the key's owner."
+msgstr ""
+
+#. module: innotexia_mcp
+#: model_terms:ir.ui.view,arch_db:innotexia_mcp.res_config_settings_view_form
+msgid "Limits and log"
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid ""
+"List the posted customer invoices that are overdue and not paid "
+"(account.move, move_type out_invoice, payment_state not_paid or partial, "
+"invoice_date_due before today), grouped by customer with the amount due, "
+"oldest first."
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model,name:innotexia_mcp.model_innotexia_mcp_server
+#: model:ir.module.category,name:innotexia_mcp.module_category_mcp
+#: model:ir.ui.menu,name:innotexia_mcp.menu_mcp_root
+#: model:res.groups.privilege,name:innotexia_mcp.res_groups_privilege_mcp
+#: model_terms:ir.ui.view,arch_db:innotexia_mcp.res_config_settings_view_form
+msgid "MCP Server"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.module.module,shortdesc:base.module_innotexia_mcp
+msgid "MCP Server for Community"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.actions.server,name:innotexia_mcp.cron_mcp_log_purge_ir_actions_server
+msgid "MCP Server: purge old log"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_connect__url
+msgid "MCP address"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model,name:innotexia_mcp.model_innotexia_mcp_log
+#: model_terms:ir.ui.view,arch_db:innotexia_mcp.mcp_log_view_form
+msgid "MCP call"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model_terms:ir.ui.view,arch_db:innotexia_mcp.mcp_log_view_list
+#: model_terms:ir.ui.view,arch_db:innotexia_mcp.mcp_log_view_pivot
+msgid "MCP calls"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields.selection,name:innotexia_mcp.selection__res_users_apikeys_description__scope__innotexia_mcp
+#: model_terms:ir.ui.view,arch_db:innotexia_mcp.res_config_settings_view_form
+msgid "MCP server"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,field_description:innotexia_mcp.field_res_config_settings__innotexia_mcp_enabled
+msgid "MCP server enabled"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model,name:innotexia_mcp.model_innotexia_mcp_model
+msgid "MCP write access"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:res.groups,name:innotexia_mcp.group_mcp_manager
+msgid "Manager"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model_terms:ir.ui.view,arch_db:innotexia_mcp.res_config_settings_view_form
+msgid "Maximum records an assistant gets in one answer."
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:res.groups,comment:innotexia_mcp.group_mcp_user
+msgid ""
+"May connect an AI assistant (Claude, Cursor, VS Code…) to Odoo with an API "
+"key. The assistant only gets this user's rights."
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_log__model
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_model__model_id
+#: model_terms:ir.ui.view,arch_db:innotexia_mcp.mcp_log_view_search
+msgid "Model"
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid "Model %s does not exist or is not available over MCP. Use list_models."
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid "Model %s has no chatter."
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid "Model %s is not available over MCP."
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,help:innotexia_mcp.field_innotexia_mcp_log__client
+msgid "Name sent by the AI client (Claude, Cursor, VS Code…)"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:res.groups.privilege,placeholder:innotexia_mcp.res_groups_privilege_mcp
+msgid "No"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model_terms:ir.actions.act_window,help:innotexia_mcp.action_mcp_log
+msgid "No call yet"
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid "No record found."
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_model__note
+msgid "Note"
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_connect.py:0
+msgid "OK: %(tools)s tools available to you, %(models)s models you can read."
+msgstr ""
+
+#. module: innotexia_mcp
+#: model_terms:ir.ui.view,arch_db:innotexia_mcp.res_config_settings_view_form
+msgid ""
+"Only for web pages calling /mcp from a browser. Desktop assistants are not "
+"affected."
+msgstr ""
+
+#. module: innotexia_mcp
+#: model_terms:ir.ui.view,arch_db:innotexia_mcp.res_config_settings_view_form
+msgid "Open the log"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:res.groups,comment:innotexia_mcp.group_mcp_manager
+msgid "Opens models to writing over MCP and sees every call of every user."
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid "Overdue customer invoices"
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid "Products to reorder"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields.selection,name:innotexia_mcp.selection__innotexia_mcp_log__kind__read
+msgid "Read"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model_terms:ir.ui.view,arch_db:innotexia_mcp.res_config_settings_view_form
+msgid ""
+"Read-only until you open a model: create, update, chatter or delete, model "
+"by model."
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid "Record %s not found."
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_log__record_count
+msgid "Records"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,field_description:innotexia_mcp.field_res_config_settings__innotexia_mcp_max_records
+#: model_terms:ir.ui.view,arch_db:innotexia_mcp.res_config_settings_view_form
+msgid "Records per call"
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid "Sales summary of the month"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,field_description:innotexia_mcp.field_res_users_apikeys_description__scope
+msgid "Scope"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.module.module,description:base.module_innotexia_mcp
+msgid "See static/description/index.html"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model_terms:ir.ui.view,arch_db:innotexia_mcp.res_config_settings_view_form
+msgid "Server"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.actions.act_window,name:innotexia_mcp.action_mcp_settings
+#: model:ir.ui.menu,name:innotexia_mcp.menu_mcp_settings
+msgid "Settings"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_log__state
+msgid "State"
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid ""
+"Summarize this month's confirmed sales in Odoo: total, number of orders, top"
+" 5 customers and top 5 products, compared with last month. Use aggregate on "
+"sale.order and sale.order.line."
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_model__model
+msgid "Technical name"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model_terms:ir.ui.view,arch_db:innotexia_mcp.mcp_connect_view_form
+msgid "Test"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_connect__test_result
+msgid "Test Result"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model_terms:ir.ui.view,arch_db:innotexia_mcp.mcp_connect_view_form
+msgid ""
+"The MCP server is disabled. An administrator turns it on in Settings &gt; "
+"MCP Server."
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid ""
+"The administrator has not allowed MCP to %(kind)s on %(model)s (Settings > "
+"MCP Server > Write access)."
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,help:innotexia_mcp.field_innotexia_mcp_model__can_write
+msgid "The assistant may change records of this model."
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,help:innotexia_mcp.field_innotexia_mcp_model__can_create
+msgid "The assistant may create records of this model."
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,help:innotexia_mcp.field_innotexia_mcp_model__can_delete
+msgid ""
+"The assistant may delete records. Also needs 'Allow deletion' in Settings > "
+"MCP Server."
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,help:innotexia_mcp.field_innotexia_mcp_model__can_post
+msgid "The assistant may post notes or messages on these records."
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.constraint,message:innotexia_mcp.constraint_innotexia_mcp_model_model_unique
+msgid "This model already has a line."
+msgstr ""
+
+#. module: innotexia_mcp
+#: model_terms:ir.ui.view,arch_db:innotexia_mcp.mcp_log_view_search
+msgid "Today"
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid "Too many ids (max %s)."
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_log__tool
+#: model_terms:ir.ui.view,arch_db:innotexia_mcp.mcp_log_view_search
+msgid "Tool"
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid "Unknown or hidden fields on %(model)s: %(fields)s. Use describe_model."
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid "Unknown or hidden fields: %s. Use describe_model."
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid "Unknown order field: %s"
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_model__can_write
+#: model:ir.model.fields.selection,name:innotexia_mcp.selection__innotexia_mcp_log__kind__write
+msgid "Update"
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid "Updated by %(client)s through MCP: "
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,field_description:innotexia_mcp.field_innotexia_mcp_log__user_id
+#: model:res.groups,name:innotexia_mcp.group_mcp_user
+#: model_terms:ir.ui.view,arch_db:innotexia_mcp.mcp_log_view_search
+msgid "User"
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_connect.py:0
+msgid "Web assistants need a sign-in (OAuth): use MCP Server Pro."
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.model.fields,help:innotexia_mcp.field_innotexia_mcp_model__note
+msgid "Why this access is open (for the next administrator)."
+msgstr ""
+
+#. module: innotexia_mcp
+#: model:ir.actions.act_window,name:innotexia_mcp.action_mcp_model
+#: model:ir.ui.menu,name:innotexia_mcp.menu_mcp_model
+#: model_terms:ir.ui.view,arch_db:innotexia_mcp.mcp_model_view_list
+#: model_terms:ir.ui.view,arch_db:innotexia_mcp.res_config_settings_view_form
+msgid "Write access"
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid "Written by %s through MCP."
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid "Wrong arguments for %(tool)s: %(error)s"
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid "Your Odoo user may not %(operation)s records of %(model)s."
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid "an AI assistant"
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid "body must be a non-empty text."
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid "domain must be a list, e.g. [[\"name\", \"ilike\", \"acme\"]]."
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid "fields must be a list of field names."
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid ""
+"group_by must be a list of 1 to 3 fields, e.g. ['partner_id', "
+"'date_order:month']."
+msgstr ""
+
+#. module: innotexia_mcp
+#: model_terms:ir.ui.view,arch_db:innotexia_mcp.res_config_settings_view_form
+msgid "https://app.example.com"
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid "ids must be a non-empty list of integers."
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid "order must be 'count desc', 'count asc' or one of the group_by fields."
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid "order must look like 'field desc, other_field'."
+msgstr ""
+
+#. module: innotexia_mcp
+#. odoo-python
+#: code:addons/innotexia_mcp/models/mcp_server.py:0
+msgid "values must be an object {field: value}."
+msgstr ""

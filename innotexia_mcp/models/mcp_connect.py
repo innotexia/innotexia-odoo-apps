@@ -9,16 +9,19 @@ class InnotexiaMcpConnect(models.TransientModel):
     _name = "innotexia.mcp.connect"
     _description = "Connect an AI assistant"
 
-    url = fields.Char("MCP address", compute="_compute_connect", readonly=True)
-    enabled = fields.Boolean(compute="_compute_connect")
-    examples = fields.Html(compute="_compute_connect", sanitize=False)
+    # Plain fields filled by default_get: computed fields are not evaluated on a new (unsaved) screen.
+    url = fields.Char("MCP address", readonly=True, default=lambda self: self._default_url())
+    enabled = fields.Boolean(readonly=True, default=lambda self: self.env["innotexia.mcp.server"]._mcp_param_bool("enabled"))
+    examples = fields.Html(readonly=True, sanitize=False, default=lambda self: self._default_examples())
     test_result = fields.Text(readonly=True)
 
-    @api.depends_context("uid")
-    def _compute_connect(self):
-        server = self.env["innotexia.mcp.server"]
-        base = server._mcp_param_base_url()
-        url = "%s/mcp" % (base or "").rstrip("/")
+    @api.model
+    def _default_url(self):
+        return "%s/mcp" % (self.env["innotexia.mcp.server"]._mcp_param_base_url() or "").rstrip("/")
+
+    @api.model
+    def _default_examples(self):
+        url = self._default_url()
         blocks = [
             ("Claude Code", 'claude mcp add --transport http odoo %s \\\n  --header "Authorization: Bearer YOUR_API_KEY"' % url),
             ("Claude Desktop, Cursor, VS Code (mcp.json)",
@@ -28,12 +31,9 @@ class InnotexiaMcpConnect(models.TransientModel):
         ]
         html = Markup("")
         for title, code in blocks:
-            html += Markup('<h5 class="mt-3">%s</h5><pre class="bg-light border rounded p-2" '
+            html += Markup('<h5 class="mt-3">%s</h5><pre dir="ltr" class="bg-light border rounded p-2 text-start" '
                            'style="white-space:pre-wrap">%s</pre>') % (title, escape(code))
-        for rec in self:
-            rec.url = url
-            rec.enabled = server._mcp_param_bool("enabled")
-            rec.examples = html
+        return html
 
     def action_new_api_key(self):
         return self.env.user.api_key_wizard()
