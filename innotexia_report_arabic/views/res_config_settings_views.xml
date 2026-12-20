@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.innotexia_report_arabic</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="account.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//block[@id='invoicing_settings']" position="after">
+                <block title="Arabic &amp; Bilingual Reports" id="iar_settings">
+                    <setting id="iar_enabled_setting" string="Bilingual PDF Reports"
+                             help="Print the PDF reports with the translation next to each text: Invoice / فاتورة, Quantity / الكمية.">
+                        <field name="iar_enabled"/>
+                        <div class="content-group" invisible="not iar_enabled">
+                            <div class="row mt-3">
+                                <label for="iar_lang2" class="col-lg-4 o_light_label"/>
+                                <field name="iar_lang2" class="col-lg-6" required="iar_enabled"/>
+                            </div>
+                            <div class="row">
+                                <label for="iar_style" class="col-lg-4 o_light_label"/>
+                                <field name="iar_style" class="col-lg-6"/>
+                            </div>
+                            <div class="row">
+                                <label for="iar_scope" class="col-lg-4 o_light_label"/>
+                                <field name="iar_scope" class="col-lg-6"/>
+                            </div>
+                            <div class="row" invisible="iar_scope != 'selected'">
+                                <label for="iar_report_ids" class="col-lg-4 o_light_label"/>
+                                <field name="iar_report_ids" class="col-lg-8" widget="many2many_tags"
+                                       options="{'no_create': True}"/>
+                            </div>
+                            <div class="text-muted mt-2">
+                                When the customer already speaks the second language, the language of the company is printed next to it.
+                            </div>
+                            <button name="action_iar_preview" type="object" string="Print an invoice to check"
+                                    class="btn-link mt-2" icon="oi-arrow-right"/>
+                        </div>
+                    </setting>
+                    <setting id="iar_qr_setting" string="QR Code to the Online Invoice"
+                             help="Add a QR code on customer invoices: the customer scans it to see, download and pay the invoice online.">
+                        <field name="iar_qr"/>
+                    </setting>
+                </block>
+            </xpath>
+        </field>
+    </record>
+</odoo>
