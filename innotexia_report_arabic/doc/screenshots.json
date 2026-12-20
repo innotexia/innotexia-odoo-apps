@@ -1,0 +1,98 @@
+{
+ "viewport": [
+  1440,
+  900
+ ],
+ "steps": [
+  {
+   "goto": "/odoo/apps"
+  },
+  {
+   "wait": ".o_searchview_input"
+  },
+  {
+   "click": ".o_searchview_facet .o_facet_remove"
+  },
+  {
+   "sleep": 1.5
+  },
+  {
+   "fill": [
+    ".o_searchview_input",
+    "Arabic & Bilingual Reports"
+   ]
+  },
+  {
+   "key": "Enter"
+  },
+  {
+   "sleep": 2
+  },
+  {
+   "highlight": ".o_kanban_record button[name='button_immediate_install']"
+  },
+  {
+   "shot": "install_01"
+  },
+  {
+   "click": ".o_kanban_record button[name='button_immediate_install']"
+  },
+  {
+   "sleep": 90
+  },
+  {
+   "goto": "/odoo"
+  },
+  {
+   "wait": ".o_main_navbar",
+   "timeout": 240
+  },
+  {
+   "goto": "/odoo/action-account.action_account_config"
+  },
+  {
+   "wait": "#iar_enabled_setting",
+   "timeout": 90
+  },
+  {
+   "eval": "document.querySelector('#iar_enabled_setting').scrollIntoView({block: 'start'}); window.scrollBy(0, -90)"
+  },
+  {
+   "sleep": 1.5
+  },
+  {
+   "highlight": "#iar_enabled_setting"
+  },
+  {
+   "shot": "settings_01"
+  },
+  {
+   "eval": "(async () => { const rpc = (model, method, args, kwargs={}) => fetch('/web/dataset/call_kw', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({jsonrpc: '2.0', method: 'call', params: {model, method, args, kwargs}})}).then(r => r.json()).then(r => { if (r.error) throw new Error(JSON.stringify(r.error)); return r.result; }); await rpc('res.users', 'write', [[2], {lang: 'ar_001'}]); return true; })()"
+  },
+  {
+   "eval": "fetch('/web/session/get_session_info', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({jsonrpc: '2.0', method: 'call', params: {}})}).then(r => r.json()).then(r => fetch('/web/session/authenticate', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({jsonrpc: '2.0', method: 'call', params: {db: r.result.db, login: 'admin', password: 'admin'}})})).then(r => r.json()).then(r => r.result && r.result.user_context.lang)"
+  },
+  {
+   "sleep": 1
+  },
+  {
+   "goto": "/odoo/action-account.action_account_config"
+  },
+  {
+   "wait": "#iar_enabled_setting",
+   "timeout": 90
+  },
+  {
+   "eval": "document.querySelector('#iar_enabled_setting').scrollIntoView({block: 'start'}); window.scrollBy(0, -90)"
+  },
+  {
+   "sleep": 1.5
+  },
+  {
+   "shot": "settings_ar"
+  },
+  {
+   "eval": "(async () => { const rpc = (model, method, args, kwargs={}) => fetch('/web/dataset/call_kw', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({jsonrpc: '2.0', method: 'call', params: {model, method, args, kwargs}})}).then(r => r.json()).then(r => { if (r.error) throw new Error(JSON.stringify(r.error)); return r.result; }); await rpc('res.users', 'write', [[2], {lang: 'en_US'}]); return true; })()"
+  }
+ ]
+}

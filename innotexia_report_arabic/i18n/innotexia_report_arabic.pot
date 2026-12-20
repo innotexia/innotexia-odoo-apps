@@ -1,0 +1,151 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* innotexia_report_arabic
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0-20261203\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-20 06:47+0000\n"
+"PO-Revision-Date: 2026-12-20 06:47+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: innotexia_report_arabic
+#: model_terms:ir.ui.view,arch_db:innotexia_report_arabic.res_config_settings_view_form
+msgid ""
+"Add a QR code on customer invoices: the customer scans it to see, download "
+"and pay the invoice online."
+msgstr ""
+
+#. module: innotexia_report_arabic
+#: model:ir.model.fields.selection,name:innotexia_report_arabic.selection__res_company__iar_scope__all
+msgid "All PDF reports"
+msgstr ""
+
+#. module: innotexia_report_arabic
+#: model_terms:ir.ui.view,arch_db:innotexia_report_arabic.res_config_settings_view_form
+msgid "Arabic & Bilingual Reports"
+msgstr ""
+
+#. module: innotexia_report_arabic
+#: model:ir.model.fields,field_description:innotexia_report_arabic.field_res_company__iar_enabled
+#: model:ir.model.fields,field_description:innotexia_report_arabic.field_res_config_settings__iar_enabled
+#: model_terms:ir.ui.view,arch_db:innotexia_report_arabic.res_config_settings_view_form
+msgid "Bilingual PDF Reports"
+msgstr ""
+
+#. module: innotexia_report_arabic
+#: model:ir.model.fields,field_description:innotexia_report_arabic.field_res_company__iar_report_ids
+#: model:ir.model.fields,field_description:innotexia_report_arabic.field_res_config_settings__iar_report_ids
+msgid "Bilingual Reports"
+msgstr ""
+
+#. module: innotexia_report_arabic
+#: model:ir.model,name:innotexia_report_arabic.model_res_company
+msgid "Companies"
+msgstr ""
+
+#. module: innotexia_report_arabic
+#: model:ir.model,name:innotexia_report_arabic.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: innotexia_report_arabic
+#. odoo-python
+#: code:addons/innotexia_report_arabic/models/res_config_settings.py:0
+msgid "Create a customer invoice first."
+msgstr ""
+
+#. module: innotexia_report_arabic
+#: model:ir.model,name:innotexia_report_arabic.model_res_currency
+msgid "Currency"
+msgstr ""
+
+#. module: innotexia_report_arabic
+#: model:ir.model,name:innotexia_report_arabic.model_account_move
+msgid "Journal Entry"
+msgstr ""
+
+#. module: innotexia_report_arabic
+#: model:ir.model.fields,field_description:innotexia_report_arabic.field_res_company__iar_style
+#: model:ir.model.fields,field_description:innotexia_report_arabic.field_res_config_settings__iar_style
+msgid "Layout"
+msgstr ""
+
+#. module: innotexia_report_arabic
+#: model_terms:ir.ui.view,arch_db:innotexia_report_arabic.res_config_settings_view_form
+msgid "Print an invoice to check"
+msgstr ""
+
+#. module: innotexia_report_arabic
+#: model_terms:ir.ui.view,arch_db:innotexia_report_arabic.res_config_settings_view_form
+msgid ""
+"Print the PDF reports with the translation next to each text: Invoice / "
+"فاتورة, Quantity / الكمية."
+msgstr ""
+
+#. module: innotexia_report_arabic
+#: model_terms:ir.ui.view,arch_db:innotexia_report_arabic.report_invoice_document
+msgid "QR"
+msgstr ""
+
+#. module: innotexia_report_arabic
+#: model:ir.model.fields,field_description:innotexia_report_arabic.field_res_company__iar_qr
+#: model:ir.model.fields,field_description:innotexia_report_arabic.field_res_config_settings__iar_qr
+#: model_terms:ir.ui.view,arch_db:innotexia_report_arabic.res_config_settings_view_form
+msgid "QR Code to the Online Invoice"
+msgstr ""
+
+#. module: innotexia_report_arabic
+#: model:ir.model,name:innotexia_report_arabic.model_ir_qweb
+msgid "Qweb"
+msgstr ""
+
+#. module: innotexia_report_arabic
+#: model:ir.model,name:innotexia_report_arabic.model_ir_actions_report
+msgid "Report Action"
+msgstr ""
+
+#. module: innotexia_report_arabic
+#: model:ir.model.fields,field_description:innotexia_report_arabic.field_res_company__iar_scope
+#: model:ir.model.fields,field_description:innotexia_report_arabic.field_res_config_settings__iar_scope
+msgid "Reports"
+msgstr ""
+
+#. module: innotexia_report_arabic
+#: model:ir.model.fields.selection,name:innotexia_report_arabic.selection__res_company__iar_style__inline
+msgid "Same line (Invoice / فاتورة)"
+msgstr ""
+
+#. module: innotexia_report_arabic
+#: model_terms:ir.ui.view,arch_db:innotexia_report_arabic.report_invoice_document
+msgid "Scan to see and pay this document online."
+msgstr ""
+
+#. module: innotexia_report_arabic
+#: model:ir.model.fields,field_description:innotexia_report_arabic.field_res_company__iar_lang2
+#: model:ir.model.fields,field_description:innotexia_report_arabic.field_res_config_settings__iar_lang2
+msgid "Second Language"
+msgstr ""
+
+#. module: innotexia_report_arabic
+#: model:ir.model.fields.selection,name:innotexia_report_arabic.selection__res_company__iar_scope__selected
+msgid "Selected reports only"
+msgstr ""
+
+#. module: innotexia_report_arabic
+#: model:ir.model.fields.selection,name:innotexia_report_arabic.selection__res_company__iar_style__stacked
+msgid "Under the text"
+msgstr ""
+
+#. module: innotexia_report_arabic
+#: model_terms:ir.ui.view,arch_db:innotexia_report_arabic.res_config_settings_view_form
+msgid ""
+"When the customer already speaks the second language, the language of the "
+"company is printed next to it."
+msgstr ""

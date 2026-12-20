@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="report_invoice_document" inherit_id="account.report_invoice_document">
+        <xpath expr="//span[@t-field='o.amount_total_words']" position="after">
+            <t t-set="iar_words_second" t-value="o._iar_amount_words_second()"/>
+            <t t-if="iar_words_second"><br/><span class="iar_words_second" t-out="iar_words_second"/></t>
+        </xpath>
+        <xpath expr="//div[@id='qrcode']" position="after">
+            <t t-set="iar_qr" t-value="o._iar_qr_src()"/>
+            <div t-if="iar_qr" class="iar_qr d-flex align-items-center mb-3 avoid-page-break-inside">
+                <img t-att-src="iar_qr" alt="QR" style="width:22mm;height:22mm;"/>
+                <div class="ms-3 small text-muted lh-sm">Scan to see and pay this document online.</div>
+            </div>
+        </xpath>
+    </template>
+</odoo>
