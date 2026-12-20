@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Main company: French invoices with Arabic next to each text (screenshots). -->
+    <function model="res.company" name="_iar_demo_setup"/>
+</odoo>

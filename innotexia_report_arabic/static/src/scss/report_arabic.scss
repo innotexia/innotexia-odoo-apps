@@ -1,0 +1,12 @@
+// Second language next to the report texts (innotexia_report_arabic)
+.iar_l2 {
+    unicode-bidi: embed;  // isolate is not known by wkhtmltopdf
+}
+.iar_l2[dir="rtl"], .iar_words_second {
+    font-family: "Noto Naskh Arabic", "Noto Sans Arabic", "DejaVu Sans", "Geeza Pro", sans-serif;
+}
+.iar_stacked {
+    display: block;
+    font-size: 0.85em;
+    opacity: 0.85;
+}
