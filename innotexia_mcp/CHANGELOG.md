@@ -2,6 +2,11 @@
 
 All notable changes to this module are documented here.
 
+## [18.0.1.0.1] - 2026-12-20
+
+### Changed
+- Store page: the list of free Innotexia apps now includes Appointments and Arabic & Bilingual Reports.
+
 ## [18.0.1.0.0] - 2026-12-15
 
 ### Added
