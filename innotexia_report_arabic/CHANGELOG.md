@@ -1,0 +1,11 @@
+# Changelog
+
+## [19.0.1.0.0] - 2026-12-20
+
+### Added
+- Bilingual PDF reports: the translation next to each text of every PDF report (invoices, quotations, orders, delivery slips...).
+- Second language per company (Arabic by default), automatic switch for customers who speak it.
+- Same-line or under-the-text layout; all reports or a chosen list.
+- Amount in words in both languages with correct Arabic currency forms (khoums for the ouguiya).
+- QR code to the online invoice.
+- English, French and Arabic interface.
