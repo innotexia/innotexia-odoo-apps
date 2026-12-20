@@ -2,6 +2,10 @@
 
 All notable changes to this module are documented here.
 
+## 17.0.1.0.3 — 2026-12-20
+
+- Store page: the list of free Innotexia apps now includes Appointments and Arabic & Bilingual Reports.
+
 ## 17.0.1.0.2 — 2026-12-10
 - Arabic translation (100 %), store page in English, French and Arabic, Arabic screenshot.
 
