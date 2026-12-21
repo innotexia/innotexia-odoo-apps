@@ -1,0 +1,380 @@
+{
+ "viewport": [
+  1440,
+  900
+ ],
+ "steps": [
+  {
+   "goto": "/odoo/apps"
+  },
+  {
+   "wait": ".o_searchview_input"
+  },
+  {
+   "click": ".o_searchview_facet .o_facet_remove"
+  },
+  {
+   "sleep": 1.5
+  },
+  {
+   "fill": [
+    ".o_searchview_input",
+    "E-Signature for Community"
+   ]
+  },
+  {
+   "key": "Enter"
+  },
+  {
+   "sleep": 2
+  },
+  {
+   "highlight": ".o_kanban_record button[name='button_immediate_install']"
+  },
+  {
+   "shot": "install_01"
+  },
+  {
+   "click": ".o_kanban_record button[name='button_immediate_install']"
+  },
+  {
+   "wait": ".o_main_navbar",
+   "timeout": 240
+  },
+  {
+   "sleep": 4
+  },
+  {
+   "sleep": 6
+  },
+  {
+   "goto": "/odoo"
+  },
+  {
+   "wait": ".o_main_navbar",
+   "timeout": 60
+  },
+  {
+   "eval": "(async()=>{const rpc=async(model,method,args,kwargs={})=>{const r=await fetch('/web/dataset/call_kw',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({jsonrpc:'2.0',method:'call',params:{model,method,args,kwargs}})});const j=await r.json();if(j.error)throw new Error(JSON.stringify(j.error));return j.result;};const l=await rpc('res.lang','search',[[['code','=','ar_001'],['active','in',[true,false]]]]);const w=await rpc('base.language.install','create',[{lang_ids:[[6,0,l]]}]);await rpc('base.language.install','lang_install',[[w]]);return true;})()"
+  },
+  {
+   "goto": "/odoo/action-innotexia_sign.action_sign_request"
+  },
+  {
+   "wait": ".o_list_view, .o_kanban_view",
+   "timeout": 30
+  },
+  {
+   "sleep": 2
+  },
+  {
+   "shot": "requests_01"
+  },
+  {
+   "eval": "(async()=>{const rpc=async(model,method,args,kwargs={})=>{const r=await fetch('/web/dataset/call_kw',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({jsonrpc:'2.0',method:'call',params:{model,method,args,kwargs}})});const j=await r.json();if(j.error)throw new Error(JSON.stringify(j.error));return j.result;};const t=await rpc('innotexia.sign.template','search_read',[[]],{fields:['id'],limit:1});location.href='/sign/editor/template/'+t[0].id;})()"
+  },
+  {
+   "sleep": 3
+  },
+  {
+   "wait": ".o_isg_editor .o_isg_page canvas, .o_isg_editor canvas",
+   "timeout": 30
+  },
+  {
+   "sleep": 2
+  },
+  {
+   "eval": "document.querySelectorAll('.o_isg_page')[1].scrollIntoView({block:'start'})"
+  },
+  {
+   "sleep": 1
+  },
+  {
+   "eval": "document.querySelectorAll('.o_isg_list_item')[1].click()"
+  },
+  {
+   "sleep": 1
+  },
+  {
+   "shot": "editor_01"
+  },
+  {
+   "eval": "(async()=>{const rpc=async(model,method,args,kwargs={})=>{const r=await fetch('/web/dataset/call_kw',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({jsonrpc:'2.0',method:'call',params:{model,method,args,kwargs}})});const j=await r.json();if(j.error)throw new Error(JSON.stringify(j.error));return j.result;};const s=await rpc('innotexia.sign.signer','search_read',[[[\"state\", \"=\", \"to_sign\"]]],{fields:['access_token'],limit:1});location.href='/sign/'+s[0].id+'/'+s[0].access_token;})()"
+  },
+  {
+   "sleep": 3
+  },
+  {
+   "wait": ".o_isg_mine",
+   "timeout": 30
+  },
+  {
+   "sleep": 2
+  },
+  {
+   "shot": "sign_desktop_01"
+  },
+  {
+   "viewport": [
+    390,
+    844,
+    true
+   ]
+  },
+  {
+   "eval": "location.href=location.pathname+'?lang=ar_001'"
+  },
+  {
+   "sleep": 3
+  },
+  {
+   "wait": ".o_isg_mine",
+   "timeout": 30
+  },
+  {
+   "sleep": 2
+  },
+  {
+   "shot": "sign_mobile_ar_01"
+  },
+  {
+   "eval": "location.href=location.pathname+'?lang=en_US'"
+  },
+  {
+   "sleep": 3
+  },
+  {
+   "wait": ".o_isg_mine",
+   "timeout": 30
+  },
+  {
+   "eval": "location.reload()"
+  },
+  {
+   "sleep": 3
+  },
+  {
+   "wait": ".o_isg_mine",
+   "timeout": 30
+  },
+  {
+   "sleep": 2
+  },
+  {
+   "shot": "sign_mobile_01"
+  },
+  {
+   "click": ".o_isg_mine.o_isg_initials"
+  },
+  {
+   "wait": ".o_isg_pad"
+  },
+  {
+   "eval": "(()=>{const c=document.querySelector('.o_isg_pad');const r=c.getBoundingClientRect();const ev=(t,x,y)=>c.dispatchEvent(new PointerEvent(t,{pointerId:1,clientX:r.left+x*r.width,clientY:r.top+y*r.height,bubbles:true}));const pts=[];for(let i=0;i<=80;i++){const t=i/80;pts.push([0.08+0.84*t,0.55-0.22*Math.sin(t*14)*(1-0.6*t)-0.1*t]);}ev('pointerdown',...pts[0]);pts.forEach(p=>ev('pointermove',...p));ev('pointerup',...pts[pts.length-1]);const q=[[0.2,0.75],[0.5,0.72],[0.85,0.7]];ev('pointerdown',...q[0]);q.forEach(p=>ev('pointermove',...p));ev('pointerup',...q[2]);})()"
+  },
+  {
+   "sleep": 1
+  },
+  {
+   "shot": "sign_pad_01"
+  },
+  {
+   "click": ".o_isg_modal .btn-primary"
+  },
+  {
+   "sleep": 1
+  },
+  {
+   "eval": "document.querySelector('.o_isg_mine.o_isg_signature').scrollIntoView({block:'center'})"
+  },
+  {
+   "sleep": 1
+  },
+  {
+   "click": ".o_isg_mine.o_isg_signature"
+  },
+  {
+   "wait": ".o_isg_pad"
+  },
+  {
+   "eval": "(()=>{const c=document.querySelector('.o_isg_pad');const r=c.getBoundingClientRect();const ev=(t,x,y)=>c.dispatchEvent(new PointerEvent(t,{pointerId:1,clientX:r.left+x*r.width,clientY:r.top+y*r.height,bubbles:true}));const pts=[];for(let i=0;i<=80;i++){const t=i/80;pts.push([0.08+0.84*t,0.55-0.22*Math.sin(t*14)*(1-0.6*t)-0.1*t]);}ev('pointerdown',...pts[0]);pts.forEach(p=>ev('pointermove',...p));ev('pointerup',...pts[pts.length-1]);const q=[[0.2,0.75],[0.5,0.72],[0.85,0.7]];ev('pointerdown',...q[0]);q.forEach(p=>ev('pointermove',...p));ev('pointerup',...q[2]);})()"
+  },
+  {
+   "sleep": 0.5
+  },
+  {
+   "click": ".o_isg_modal .btn-primary"
+  },
+  {
+   "sleep": 1
+  },
+  {
+   "click": ".o_isg_mine.o_isg_checkbox"
+  },
+  {
+   "sleep": 1
+  },
+  {
+   "shot": "sign_mobile_02"
+  },
+  {
+   "click": ".o_isg_finish_btn"
+  },
+  {
+   "sleep": 5
+  },
+  {
+   "shot": "sign_done_01"
+  },
+  {
+   "viewport": [
+    1440,
+    900,
+    false
+   ]
+  },
+  {
+   "eval": "(async()=>{const rpc=async(model,method,args,kwargs={})=>{const r=await fetch('/web/dataset/call_kw',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({jsonrpc:'2.0',method:'call',params:{model,method,args,kwargs}})});const j=await r.json();if(j.error)throw new Error(JSON.stringify(j.error));return j.result;};const s=await rpc('innotexia.sign.signer','search_read',[[[\"state\", \"=\", \"to_sign\"]]],{fields:['access_token'],limit:1});location.href='/sign/'+s[0].id+'/'+s[0].access_token;})()"
+  },
+  {
+   "sleep": 3
+  },
+  {
+   "wait": ".o_isg_mine",
+   "timeout": 30
+  },
+  {
+   "sleep": 1
+  },
+  {
+   "eval": "document.querySelector('.o_isg_mine.o_isg_signature').scrollIntoView({block:'center'})"
+  },
+  {
+   "sleep": 1
+  },
+  {
+   "click": ".o_isg_mine.o_isg_signature"
+  },
+  {
+   "wait": ".o_isg_pad"
+  },
+  {
+   "eval": "(()=>{const c=document.querySelector('.o_isg_pad');const r=c.getBoundingClientRect();const ev=(t,x,y)=>c.dispatchEvent(new PointerEvent(t,{pointerId:1,clientX:r.left+x*r.width,clientY:r.top+y*r.height,bubbles:true}));const pts=[];for(let i=0;i<=80;i++){const t=i/80;pts.push([0.08+0.84*t,0.55-0.22*Math.sin(t*14)*(1-0.6*t)-0.1*t]);}ev('pointerdown',...pts[0]);pts.forEach(p=>ev('pointermove',...p));ev('pointerup',...pts[pts.length-1]);const q=[[0.2,0.75],[0.5,0.72],[0.85,0.7]];ev('pointerdown',...q[0]);q.forEach(p=>ev('pointermove',...p));ev('pointerup',...q[2]);})()"
+  },
+  {
+   "sleep": 0.5
+  },
+  {
+   "click": ".o_isg_modal .btn-primary"
+  },
+  {
+   "sleep": 1
+  },
+  {
+   "click": ".o_isg_finish_btn"
+  },
+  {
+   "sleep": 8
+  },
+  {
+   "eval": "(async()=>{const rpc=async(model,method,args,kwargs={})=>{const r=await fetch('/web/dataset/call_kw',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({jsonrpc:'2.0',method:'call',params:{model,method,args,kwargs}})});const j=await r.json();if(j.error)throw new Error(JSON.stringify(j.error));return j.result;};const r=await rpc('innotexia.sign.request','search_read',[[['state','=','signed']]],{fields:['id'],limit:1});location.href='/odoo/action-innotexia_sign.action_sign_request/'+r[0].id;})()"
+  },
+  {
+   "sleep": 3
+  },
+  {
+   "wait": ".o_form_view",
+   "timeout": 30
+  },
+  {
+   "sleep": 2
+  },
+  {
+   "shot": "request_signed_01"
+  },
+  {
+   "goto": "/sign/verify"
+  },
+  {
+   "sleep": 2
+  },
+  {
+   "eval": "(async()=>{const rpc=async(model,method,args,kwargs={})=>{const r=await fetch('/web/dataset/call_kw',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({jsonrpc:'2.0',method:'call',params:{model,method,args,kwargs}})});const j=await r.json();if(j.error)throw new Error(JSON.stringify(j.error));return j.result;};const s=await rpc('innotexia.sign.signer','search_read',[[['state','=','signed']]],{fields:['access_token'],limit:1});const pdf=await (await fetch('/sign/'+s[0].id+'/'+s[0].access_token+'/signed')).blob();const page=await (await fetch('/sign/verify')).text();const csrf=page.match(/name=\"csrf_token\" value=\"([^\"]+)\"/)[1];const fd=new FormData();fd.append('csrf_token',csrf);fd.append('document',new File([pdf],'service_contract_signed.pdf',{type:'application/pdf'}));const html=await (await fetch('/sign/verify',{method:'POST',body:fd})).text();document.open();document.write(html);document.close();return true;})()"
+  },
+  {
+   "sleep": 3
+  },
+  {
+   "shot": "verify_01"
+  },
+  {
+   "goto": "/odoo"
+  },
+  {
+   "wait": ".o_main_navbar"
+  },
+  {
+   "eval": "(async()=>{const rpc=async(model,method,args,kwargs={})=>{const r=await fetch('/web/dataset/call_kw',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({jsonrpc:'2.0',method:'call',params:{model,method,args,kwargs}})});const j=await r.json();if(j.error)throw new Error(JSON.stringify(j.error));return j.result;};const m=await rpc('ir.module.module','search',[[['name','=','account']]]);await rpc('ir.module.module','button_immediate_install',[m]);return true;})()"
+  },
+  {
+   "goto": "/odoo"
+  },
+  {
+   "wait": ".o_main_navbar",
+   "timeout": 120
+  },
+  {
+   "eval": "(async()=>{const rpc=async(model,method,args,kwargs={})=>{const r=await fetch('/web/dataset/call_kw',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({jsonrpc:'2.0',method:'call',params:{model,method,args,kwargs}})});const j=await r.json();if(j.error)throw new Error(JSON.stringify(j.error));return j.result;};const m=await rpc('account.move','search',[[['move_type','=','out_invoice'],['state','=','posted']]],{limit:1,order:'id desc'});location.href='/odoo/action-account.action_move_out_invoice_type/'+m[0];})()"
+  },
+  {
+   "sleep": 3
+  },
+  {
+   "wait": ".o_form_view",
+   "timeout": 30
+  },
+  {
+   "sleep": 2
+  },
+  {
+   "click": ".o_cp_action_menus button"
+  },
+  {
+   "sleep": 1
+  },
+  {
+   "eval": "document.querySelectorAll('.o-dropdown--menu .o-dropdown-item, .o-dropdown--menu .dropdown-item').forEach(e=>{e.style.outline='';if(/Send for Signature/.test(e.textContent)){e.style.outline='3px solid #e53935';e.style.outlineOffset='-3px';}})"
+  },
+  {
+   "shot": "invoice_action_01"
+  },
+  {
+   "click_text": [
+    ".o-dropdown--menu .o-dropdown-item, .o-dropdown--menu .dropdown-item",
+    "Send for Signature"
+   ]
+  },
+  {
+   "wait": ".modal .o_form_view",
+   "timeout": 30
+  },
+  {
+   "sleep": 2
+  },
+  {
+   "shot": "invoice_wizard_01"
+  },
+  {
+   "click": ".modal button[name='action_create'].btn-primary:not(.d-none)"
+  },
+  {
+   "eval": "new Promise((ok,ko)=>{const t0=Date.now();const t=setInterval(()=>{if(!document.querySelector('.modal')&&/SIGN\\//.test(document.body.innerText)){clearInterval(t);ok(true);}else if(Date.now()-t0>120000){clearInterval(t);ko(new Error('request form not shown'));}},500);})"
+  },
+  {
+   "sleep": 3
+  },
+  {
+   "shot": "invoice_request_01"
+  }
+ ]
+}

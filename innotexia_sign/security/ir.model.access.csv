@@ -1,0 +1,14 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_sign_role_user,sign.role.user,model_innotexia_sign_role,group_sign_user,1,0,0,0
+access_sign_role_manager,sign.role.manager,model_innotexia_sign_role,group_sign_manager,1,1,1,1
+access_sign_template_user,sign.template.user,model_innotexia_sign_template,group_sign_user,1,1,1,0
+access_sign_template_manager,sign.template.manager,model_innotexia_sign_template,group_sign_manager,1,1,1,1
+access_sign_field_user,sign.field.user,model_innotexia_sign_field,group_sign_user,1,1,1,1
+access_sign_request_user,sign.request.user,model_innotexia_sign_request,group_sign_user,1,1,1,1
+access_sign_signer_user,sign.signer.user,model_innotexia_sign_signer,group_sign_user,1,1,1,1
+access_sign_value_user,sign.value.user,model_innotexia_sign_value,group_sign_user,1,0,0,0
+access_sign_value_manager,sign.value.manager,model_innotexia_sign_value,group_sign_manager,1,1,1,1
+access_sign_source_user,sign.source.user,model_innotexia_sign_source,group_sign_user,1,0,0,0
+access_sign_source_manager,sign.source.manager,model_innotexia_sign_source,group_sign_manager,1,1,1,1
+access_sign_send_wizard_user,sign.send.wizard.user,model_innotexia_sign_send_wizard,group_sign_user,1,1,1,1
+access_sign_send_wizard_line_user,sign.send.wizard.line.user,model_innotexia_sign_send_wizard_line,group_sign_user,1,1,1,1

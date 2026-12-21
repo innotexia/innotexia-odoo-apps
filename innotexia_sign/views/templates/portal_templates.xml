@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="portal_my_home_signatures" name="E-Signature: portal entry" inherit_id="portal.portal_my_home" priority="40">
+        <xpath expr="//div[hasclass('o_portal_docs')]" position="inside">
+            <t t-call="portal.portal_docs_entry">
+                <t t-set="title">Documents to Sign</t>
+                <t t-set="url" t-value="'/my/signatures'"/>
+                <t t-set="placeholder_count" t-value="'isg_count'"/>
+            </t>
+        </xpath>
+    </template>
+
+    <template id="portal_my_signatures" name="E-Signature: my documents">
+        <t t-call="portal.portal_layout">
+            <t t-set="breadcrumbs_searchbar" t-value="True"/>
+            <t t-call="portal.portal_searchbar">
+                <t t-set="title">Documents to Sign</t>
+            </t>
+            <t t-if="not signers">
+                <p class="mt-3">You have no document to sign.</p>
+            </t>
+            <t t-if="signers" t-call="portal.portal_table">
+                <thead>
+                    <tr>
+                        <th>Document</th>
+                        <th>From</th>
+                        <th>Status</th>
+                        <th/>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr t-foreach="signers" t-as="s">
+                        <td><span t-out="s.request_id.name"/><div class="small text-muted" t-out="s.request_id.reference"/></td>
+                        <td><span t-out="s.request_id.company_id.name"/></td>
+                        <td>
+                            <span t-if="s.state == 'to_sign'" class="badge text-bg-info">To sign</span>
+                            <span t-elif="s.request_id.state == 'signed'" class="badge text-bg-success">Signed</span>
+                            <span t-else="" class="badge text-bg-secondary">Signed, waiting for others</span>
+                        </td>
+                        <td class="text-end">
+                            <a t-if="s.state == 'to_sign'" class="btn btn-sm btn-primary" t-att-href="s._sign_path()">Sign</a>
+                            <a t-elif="s.request_id.state == 'signed'" class="btn btn-sm btn-light" t-att-href="s._sign_path() + '/signed'">Download</a>
+                        </td>
+                    </tr>
+                </tbody>
+            </t>
+        </t>
+    </template>
+</odoo>
