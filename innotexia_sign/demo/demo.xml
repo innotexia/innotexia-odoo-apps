@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <function model="innotexia.sign.template" name="_isg_demo_setup"/>
+</odoo>

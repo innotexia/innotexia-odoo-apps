@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="paperformat_sign_audit" model="report.paperformat">
+        <field name="name">E-Signature certificate (A4)</field>
+        <field name="format">A4</field>
+        <field name="orientation">Portrait</field>
+        <field name="margin_top">15</field>
+        <field name="margin_bottom">15</field>
+        <field name="margin_left">15</field>
+        <field name="margin_right">15</field>
+        <field name="header_line" eval="False"/>
+        <field name="header_spacing">0</field>
+        <field name="dpi">90</field>
+    </record>
+
+    <record id="action_report_sign_audit" model="ir.actions.report">
+        <field name="name">Signature Certificate</field>
+        <field name="model">innotexia.sign.request</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">innotexia_sign.report_sign_audit</field>
+        <field name="paperformat_id" ref="paperformat_sign_audit"/>
+        <field name="binding_type">report</field>
+    </record>
+
+    <template id="report_sign_audit">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="doc">
+              <t t-call="web.basic_layout">
+                <div class="page" style="font-family: 'Noto Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 12px; color: #1f2933;">
+                    <h2 style="font-size: 20px; margin: 0 0 4px 0;">Signature certificate</h2>
+                    <p style="color: #6b7280; margin: 0 0 16px 0;">
+                        <span t-out="doc.company_id.name"/> · <span t-out="doc.reference"/>
+                    </p>
+                    <table style="width: 100%; border-collapse: collapse; margin-bottom: 16px;">
+                        <tr><td style="width: 32%; padding: 4px 0; color: #6b7280;">Document</td><td><span t-out="doc.name"/></td></tr>
+                        <tr><td style="padding: 4px 0; color: #6b7280;">Sent by</td><td><span t-out="doc.user_id.name"/></td></tr>
+                        <tr><td style="padding: 4px 0; color: #6b7280;">Completed on</td><td><span t-out="doc.signed_on" t-options="{'widget': 'datetime'}"/></td></tr>
+                        <tr><td style="padding: 4px 0; color: #6b7280;">SHA-256 of the original</td><td style="font-family: monospace; font-size: 10px; word-break: break-all;"><span t-out="doc.original_hash"/></td></tr>
+                    </table>
+                    <h3 style="font-size: 15px; margin: 0 0 8px 0;">Signers</h3>
+                    <table style="width: 100%; border-collapse: collapse;">
+                        <thead>
+                            <tr style="background: #f4f5f7;">
+                                <th style="text-align: start; padding: 6px;">Signer</th>
+                                <th style="text-align: start; padding: 6px;">Role</th>
+                                <th style="text-align: start; padding: 6px;">Signed on</th>
+                                <th style="text-align: start; padding: 6px;">IP address</th>
+                                <th style="text-align: start; padding: 6px;">Signature</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr t-foreach="doc.signer_ids.sorted('sequence')" t-as="signer" style="border-bottom: 1px solid #e5e7eb;">
+                                <td style="padding: 6px; vertical-align: top;">
+                                    <strong t-out="signer.partner_id.name"/><br/>
+                                    <span style="color: #6b7280;" t-out="signer.partner_id.email"/>
+                                </td>
+                                <td style="padding: 6px; vertical-align: top;"><span t-out="signer.role_id.name or ''"/></td>
+                                <td style="padding: 6px; vertical-align: top;"><span t-out="signer.signed_on" t-options="{'widget': 'datetime'}"/></td>
+                                <td style="padding: 6px; vertical-align: top;"><span t-out="signer.ip or ''"/></td>
+                                <td style="padding: 6px; vertical-align: top;">
+                                    <t t-set="sig" t-value="signer.value_ids.filtered(lambda v: v.field_id.field_type == 'signature' and v.image)[:1]"/>
+                                    <img t-if="sig" t-att-src="doc.isg_png_uri(sig[:1].image)" style="max-height: 40px; max-width: 140px;"/>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p style="margin-top: 14px; font-size: 10px; color: #6b7280;" t-foreach="doc.signer_ids.sorted('sequence')" t-as="signer">
+                        <span t-out="signer.partner_id.name"/>: <span t-out="signer.user_agent or ''"/>
+                    </p>
+                    <p style="margin-top: 18px; font-size: 11px; color: #6b7280;">
+                        Electronic signatures collected through personal links sent by e-mail. To check that a copy of this document is authentic, upload it on
+                        <span t-out="doc.get_base_url()"/>/sign/verify.
+                    </p>
+                </div>
+              </t>
+            </t>
+        </t>
+    </template>
+</odoo>

@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="layout" name="E-Signature: layout">
+        <t t-call="web.frontend_layout">
+            <t t-set="no_header" t-value="True"/>
+            <t t-set="no_footer" t-value="True"/>
+            <t t-set="body_classname" t-value="'bg-100'"/>
+            <t t-set="title" t-value="page_title or (company and company.name) or 'E-Signature'"/>
+            <div class="o_isg">
+                <div class="o_isg_topbar d-flex align-items-center gap-3 px-3 py-2 bg-white border-bottom">
+                    <img t-if="company" t-attf-src="/web/binary/company_logo?company={{ company.id }}" alt="Logo" class="o_isg_logo"/>
+                    <div class="flex-grow-1 text-truncate">
+                        <div class="fw-bold text-truncate" t-out="topbar_title or (company and company.name) or ''"/>
+                        <div t-if="topbar_sub" class="small text-muted text-truncate" t-out="topbar_sub"/>
+                    </div>
+                    <div t-if="langs and len(langs) &gt; 1 and page_url" class="o_isg_langs small">
+                        <t t-foreach="langs" t-as="l">
+                            <a t-attf-href="{{ page_url }}?lang={{ l['code'] }}" t-att-class="'fw-bold' if l['code'] == lang else 'text-muted'" t-out="l['name']"/>
+                        </t>
+                    </div>
+                </div>
+                <t t-out="0"/>
+            </div>
+        </t>
+    </template>
+
+    <!-- Labels used by the signing and editor scripts (translated server side). -->
+    <template id="js_labels" name="E-Signature: labels">
+        <div id="isg_labels" class="d-none">
+            <span data-k="loading">Loading the document…</span>
+            <span data-k="sign">Sign</span>
+            <span data-k="initials">Initials</span>
+            <span data-k="name">Name</span>
+            <span data-k="date">Date</span>
+            <span data-k="text">Text</span>
+            <span data-k="checkbox">Checkbox</span>
+            <span data-k="signature">Signature</span>
+            <span data-k="draw">Draw</span>
+            <span data-k="type">Type</span>
+            <span data-k="upload">Upload</span>
+            <span data-k="clear">Clear</span>
+            <span data-k="adopt">Adopt and sign</span>
+            <span data-k="cancel">Cancel</span>
+            <span data-k="next">Next field</span>
+            <span data-k="finish">Finish</span>
+            <span data-k="left">%s field(s) left</span>
+            <span data-k="all_done">All fields are filled</span>
+            <span data-k="required">Fill in every required field.</span>
+            <span data-k="error">Something went wrong. Try again.</span>
+            <span data-k="type_here">Type here</span>
+            <span data-k="draw_here">Draw your signature here</span>
+            <span data-k="your_name">Your name</span>
+            <span data-k="optional">optional</span>
+            <span data-k="otp_title">A code is needed to sign</span>
+            <span data-k="otp_send">Send me the code</span>
+            <span data-k="otp_sent">Code sent to %s</span>
+            <span data-k="otp_label">Code received by e-mail</span>
+            <span data-k="refuse">Refuse to sign</span>
+            <span data-k="refuse_reason">Why do you refuse? (sent to the sender)</span>
+            <span data-k="refuse_confirm">Refuse</span>
+            <span data-k="save">Save</span>
+            <span data-k="saved">Saved</span>
+            <span data-k="back">Back to Odoo</span>
+            <span data-k="delete">Delete</span>
+            <span data-k="role">Role</span>
+            <span data-k="first_signer">First signer</span>
+            <span data-k="label">Label</span>
+            <span data-k="mandatory">Required</span>
+            <span data-k="fields">Fields</span>
+            <span data-k="add_hint">Click a field type, then click on the page.</span>
+            <span data-k="no_field">No field yet.</span>
+            <span data-k="page">Page</span>
+            <span data-k="unsaved">You have unsaved changes.</span>
+        </div>
+    </template>
+
+    <template id="sign_page" name="E-Signature: signing page">
+        <t t-call="innotexia_sign.layout">
+            <t t-set="page_title" t-value="req.name"/>
+            <t t-set="topbar_title" t-value="req.name"/>
+            <t t-set="topbar_sub" t-value="company.name"/>
+            <t t-if="payload">
+                <div t-if="req.message" class="container py-2" style="max-width: 900px;">
+                    <div class="alert alert-light border mb-0 o_isg_message" t-out="req.message"/>
+                </div>
+                <div id="isg_sign_app" t-att-data-payload="payload" t-att-data-csrf="request.csrf_token()" t-att-dir="'rtl' if lang in ('ar_001', 'ar_SY', 'fa_IR', 'he_IL') else None">
+                    <div class="o_isg_pages container py-3" style="max-width: 900px;"/>
+                    <div class="o_isg_bar bg-white border-top">
+                        <div class="container d-flex align-items-center gap-2 py-2" style="max-width: 900px;">
+                            <div class="o_isg_progress small text-muted flex-grow-1"/>
+                            <button type="button" class="btn btn-link text-danger o_isg_refuse_btn">Refuse to sign</button>
+                            <button type="button" class="btn btn-secondary o_isg_next_btn">Next field</button>
+                            <button type="button" class="btn btn-primary o_isg_finish_btn" disabled="disabled">Finish</button>
+                        </div>
+                    </div>
+                </div>
+                <t t-call="innotexia_sign.js_labels"/>
+            </t>
+            <t t-else="">
+                <div class="container py-5 text-center" style="max-width: 640px;">
+                    <t t-if="req.state == 'signed'">
+                        <div class="display-6 mb-3 text-success"><i class="fa fa-check-circle"/></div>
+                        <h2 class="h4">The document is signed by everyone</h2>
+                        <p class="text-muted">A copy has been sent to you by e-mail.</p>
+                        <a class="btn btn-primary" t-attf-href="{{ page_url }}/signed">Download the signed document</a>
+                    </t>
+                    <t t-elif="signer.state == 'signed'">
+                        <div class="display-6 mb-3 text-success"><i class="fa fa-check-circle"/></div>
+                        <h2 class="h4">Thank you, you have signed</h2>
+                        <p class="text-muted">You will receive the signed document by e-mail once everyone has signed.</p>
+                    </t>
+                    <t t-elif="signer.state == 'refused' or req.state == 'refused'">
+                        <div class="display-6 mb-3 text-danger"><i class="fa fa-times-circle"/></div>
+                        <h2 class="h4">This document was refused</h2>
+                        <p class="text-muted">The sender has been informed.</p>
+                    </t>
+                    <t t-elif="req.state == 'sent' and signer.state == 'waiting'">
+                        <div class="display-6 mb-3 text-muted"><i class="fa fa-hourglass-half"/></div>
+                        <h2 class="h4">It is not your turn yet</h2>
+                        <p class="text-muted">You will receive an e-mail when the previous signers have signed.</p>
+                    </t>
+                    <t t-else="">
+                        <div class="display-6 mb-3 text-muted"><i class="fa fa-ban"/></div>
+                        <h2 class="h4">This document can no longer be signed</h2>
+                        <p class="text-muted">It was canceled or has expired. Contact the sender if needed.</p>
+                    </t>
+                </div>
+            </t>
+        </t>
+    </template>
+
+    <template id="editor_page" name="E-Signature: field editor">
+        <t t-call="innotexia_sign.layout">
+            <t t-set="page_title" t-value="record.name"/>
+            <t t-set="topbar_title" t-value="record.name"/>
+            <t t-set="topbar_sub" t-value="'E-Signature'"/>
+            <div id="isg_editor_app" t-att-data-payload="payload" t-att-data-csrf="request.csrf_token()">
+                <div class="o_isg_editor d-flex">
+                    <aside class="o_isg_side bg-white border-end p-3">
+                        <div class="d-flex gap-2 mb-3">
+                            <a class="btn btn-light flex-grow-1 o_isg_back_btn" href="#">Back to Odoo</a>
+                            <button type="button" class="btn btn-primary flex-grow-1 o_isg_save_btn">Save</button>
+                        </div>
+                        <div class="small text-muted mb-2">Click a field type, then click on the page.</div>
+                        <div class="o_isg_palette d-grid gap-2 mb-3"/>
+                        <div class="o_isg_props mb-3"/>
+                        <div class="fw-bold small mb-1">Fields</div>
+                        <div class="o_isg_list small"/>
+                    </aside>
+                    <div class="o_isg_pages flex-grow-1 p-3"/>
+                </div>
+            </div>
+            <t t-call="innotexia_sign.js_labels"/>
+        </t>
+    </template>
+
+    <template id="verify_page" name="E-Signature: verification">
+        <t t-call="innotexia_sign.layout">
+            <t t-set="company" t-value="request.env.company"/>
+            <t t-set="page_title">Verify a signed document</t>
+            <t t-set="topbar_title">Verify a signed document</t>
+            <div class="container py-4" style="max-width: 720px;">
+                <p class="text-muted">Upload a PDF signed with our e-signature. We compare its SHA-256 fingerprint with our records: the file is not kept.</p>
+                <form method="post" enctype="multipart/form-data" class="d-flex gap-2 mb-4">
+                    <input type="hidden" name="csrf_token" t-att-value="request.csrf_token()"/>
+                    <input type="file" name="document" accept="application/pdf" class="form-control" required="required"/>
+                    <button type="submit" class="btn btn-primary">Verify</button>
+                </form>
+                <t t-if="result">
+                    <div t-if="result['status'] == 'signed'" class="alert alert-success">
+                        <h2 class="h5"><i class="fa fa-check-circle"/> Authentic signed document</h2>
+                        <p class="mb-1"><strong t-out="result['req'].name"/> · <span t-out="result['req'].reference"/> · <span t-out="result['req'].company_id.name"/></p>
+                        <p class="mb-1">Signed on <span t-out="result['req'].signed_on" t-options="{'widget': 'datetime'}"/> by:</p>
+                        <ul class="mb-0">
+                            <li t-foreach="result['req'].signer_ids.sorted('sequence')" t-as="s"><span t-out="s.partner_id.name"/> (<span t-out="s.signed_on" t-options="{'widget': 'datetime'}"/>)</li>
+                        </ul>
+                    </div>
+                    <div t-elif="result['status'] == 'original'" class="alert alert-info">
+                        <h2 class="h5"><i class="fa fa-info-circle"/> Original document, before signature</h2>
+                        <p class="mb-0">This file was sent for signature (<span t-out="result['req'].reference"/>), but it is not the signed version.</p>
+                    </div>
+                    <div t-elif="result['status'] == 'unknown'" class="alert alert-danger">
+                        <h2 class="h5"><i class="fa fa-times-circle"/> Not recognised</h2>
+                        <p class="mb-0">This file does not match any document signed here. It may have been modified after signature.</p>
+                    </div>
+                    <div t-elif="result['status'] == 'too_big'" class="alert alert-warning">The file is too big.</div>
+                    <div t-else="" class="alert alert-warning">Choose a PDF file.</div>
+                    <p t-if="result.get('hash')" class="small text-muted text-break">SHA-256: <span t-out="result['hash']"/></p>
+                </t>
+            </div>
+        </t>
+    </template>
+</odoo>

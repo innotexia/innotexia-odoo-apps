@@ -1,0 +1,18 @@
+id,name,model_id,group_id/id,operation,domain
+access_sign_role_user,Roles: users read,innotexia.sign.role,group_sign_user,r,
+access_sign_role_manager,Roles: managers,innotexia.sign.role,group_sign_manager,crud,
+access_sign_template_user,Templates: users,innotexia.sign.template,group_sign_user,cru,
+access_sign_template_manager,Templates: managers,innotexia.sign.template,group_sign_manager,crud,
+access_sign_field_user,Fields: users,innotexia.sign.field,group_sign_user,crud,
+access_sign_request_user,Requests: own,innotexia.sign.request,group_sign_user,crud,"['|', ('user_id', '=', user.id), ('create_uid', '=', user.id)]"
+access_sign_request_manager,Requests: managers,innotexia.sign.request,group_sign_manager,crud,
+access_sign_signer_user,Signers: of own requests,innotexia.sign.signer,group_sign_user,crud,"['|', ('request_id.user_id', '=', user.id), ('request_id.create_uid', '=', user.id)]"
+access_sign_signer_manager,Signers: managers,innotexia.sign.signer,group_sign_manager,crud,
+access_sign_value_user,Values: users read,innotexia.sign.value,group_sign_user,r,
+access_sign_value_manager,Values: managers,innotexia.sign.value,group_sign_manager,crud,
+access_sign_source_user,Documents to sign: users read,innotexia.sign.source,group_sign_user,r,
+access_sign_source_manager,Documents to sign: managers,innotexia.sign.source,group_sign_manager,crud,
+access_sign_send_wizard_user,Send wizard: users,innotexia.sign.send.wizard,group_sign_user,crud,
+access_sign_send_wizard_line_user,Send wizard lines: users,innotexia.sign.send.wizard.line,group_sign_user,crud,
+restrict_sign_request_company,Requests: multi-company,innotexia.sign.request,,crud,"[('company_id', 'in', company_ids)]"
+restrict_sign_template_company,Templates: multi-company,innotexia.sign.template,,crud,"['|', ('company_id', '=', False), ('company_id', 'in', company_ids)]"

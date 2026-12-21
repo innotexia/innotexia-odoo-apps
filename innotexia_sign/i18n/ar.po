@@ -1,0 +1,1743 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0-20261203\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-20 21:40+0000\n"
+"PO-Revision-Date: 2026-12-20 21:40+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/models/sign_source.py:0
+msgid "%s has no PDF report."
+msgstr "%s ليس له تقرير PDF."
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/models/sign_request.py:0
+msgid "%s has no field to fill."
+msgstr "%s ليس فيه أي حقل للتعبئة."
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.verify_page
+msgid "), but it is not the signed version."
+msgstr ")، لكنه ليس النسخة الموقّعة."
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.report_sign_audit
+msgid "/sign/verify."
+msgstr "/sign/verify."
+
+#. module: innotexia_sign
+#: model:mail.template,body_html:innotexia_sign.mail_template_sign_invitation
+msgid ""
+"<div style=\"font-family: Arial, sans-serif; font-size: 14px; color: #1f2933; max-width: 600px;\">\n"
+"    <p>Hello <t t-out=\"object.partner_id.name or ''\">Mariem</t>,</p>\n"
+"    <p t-if=\"ctx.get('isg_reminder')\">This is a reminder: the document below is still waiting for your signature.</p>\n"
+"    <p><t t-out=\"object.request_id.user_id.name or object.request_id.company_id.name or ''\">Ahmed</t> asks you to sign <strong t-out=\"object.request_id.name or ''\">S00042</strong>.</p>\n"
+"    <p t-if=\"object.request_id.message\" style=\"padding: 10px 14px; background: #f4f5f7; border-radius: 6px; white-space: pre-line;\" t-out=\"object.request_id.message\"/>\n"
+"    <p style=\"margin: 24px 0;\">\n"
+"        <a t-att-href=\"object.sign_url\" style=\"background: #714B67; color: #ffffff; padding: 11px 22px; border-radius: 6px; text-decoration: none; font-weight: bold;\">Review and sign</a>\n"
+"    </p>\n"
+"    <p t-if=\"object.request_id.deadline\" style=\"color: #6b7280;\">Please sign before <t t-out=\"format_date(object.request_id.deadline)\">31/12/2026</t>.</p>\n"
+"    <p style=\"color: #6b7280; font-size: 12px;\">This link is personal: do not forward it.</p>\n"
+"</div>\n"
+"            "
+msgstr ""
+"<div style=\"font-family: Arial, sans-serif; font-size: 14px; color: "
+"#1f2933; max-width: 600px;\"> <p>مرحبًا <t t-out=\"object.partner_id.name or"
+" ''\">مريم</t>،</p> <p t-if=\"ctx.get('isg_reminder')\">تذكير: المستند أدناه"
+" لا يزال في انتظار توقيعك.</p> <p>يطلب منك <t "
+"t-out=\"object.request_id.user_id.name or object.request_id.company_id.name "
+"or ''\">أحمد</t> توقيع <strong t-out=\"object.request_id.name or "
+"''\">S00042</strong>.</p> <p t-if=\"object.request_id.message\" "
+"style=\"padding: 10px 14px; background: #f4f5f7; border-radius: 6px; white-"
+"space: pre-line;\" t-out=\"object.request_id.message\"/> <p style=\"margin: "
+"24px 0;\"> <a t-att-href=\"object.sign_url\" style=\"background: #714B67; "
+"color: #ffffff; padding: 11px 22px; border-radius: 6px; text-decoration: "
+"none; font-weight: bold;\">الاطلاع والتوقيع</a> </p> <p "
+"t-if=\"object.request_id.deadline\" style=\"color: #6b7280;\">يرجى التوقيع "
+"قبل <t t-out=\"format_date(object.request_id.deadline)\">31/12/2026</t>.</p>"
+" <p style=\"color: #6b7280; font-size: 12px;\">هذا الرابط شخصي: لا تُعِد "
+"إرساله.</p> </div>"
+
+#. module: innotexia_sign
+#: model:mail.template,body_html:innotexia_sign.mail_template_sign_completed
+msgid ""
+"<div style=\"font-family: Arial, sans-serif; font-size: 14px; color: #1f2933; max-width: 600px;\">\n"
+"    <p>Hello,</p>\n"
+"    <p>Everyone has signed <strong t-out=\"object.request_id.name or ''\">S00042</strong>. The signed document is attached, with its signature certificate on the last page.</p>\n"
+"    <p style=\"color: #6b7280; font-size: 12px;\">To check that a copy is authentic, upload it on <a t-att-href=\"object.get_base_url() + '/sign/verify'\" t-out=\"object.get_base_url() + '/sign/verify'\">/sign/verify</a>.</p>\n"
+"</div>\n"
+"            "
+msgstr ""
+"<div style=\"font-family: Arial, sans-serif; font-size: 14px; color: "
+"#1f2933; max-width: 600px;\"> <p>مرحبًا،</p> <p>وقّع الجميع على <strong "
+"t-out=\"object.request_id.name or ''\">S00042</strong>. المستند الموقّع "
+"مرفق، وشهادة التوقيع في الصفحة الأخيرة.</p> <p style=\"color: #6b7280; font-"
+"size: 12px;\">للتحقق من أصالة نسخة، ارفعها على <a t-att-"
+"href=\"object.get_base_url() + '/sign/verify'\" "
+"t-out=\"object.get_base_url() + '/sign/verify'\">/sign/verify</a>.</p> "
+"</div>"
+
+#. module: innotexia_sign
+#: model:mail.template,body_html:innotexia_sign.mail_template_sign_otp
+msgid ""
+"<div style=\"font-family: Arial, sans-serif; font-size: 14px; color: #1f2933;\">\n"
+"    <p>Your code to sign <strong t-out=\"object.request_id.name or ''\">S00042</strong>:</p>\n"
+"    <p style=\"font-size: 28px; font-weight: bold; letter-spacing: 6px;\" t-out=\"ctx.get('isg_otp_code') or ''\">123456</p>\n"
+"    <p style=\"color: #6b7280;\">It is valid for 10 minutes. If you did not ask for it, ignore this e-mail.</p>\n"
+"</div>\n"
+"            "
+msgstr ""
+"<div style=\"font-family: Arial, sans-serif; font-size: 14px; color: "
+"#1f2933;\"> <p>رمزك لتوقيع <strong t-out=\"object.request_id.name or "
+"''\">S00042</strong>:</p> <p style=\"font-size: 28px; font-weight: bold; "
+"letter-spacing: 6px;\" t-out=\"ctx.get('isg_otp_code') or ''\">123456</p> <p"
+" style=\"color: #6b7280;\">صالح لمدة 10 دقائق. إن لم تطلبه، تجاهل هذه "
+"الرسالة.</p> </div>"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.verify_page
+msgid "<i class=\"fa fa-check-circle\"/> Authentic signed document"
+msgstr "<i class=\"fa fa-check-circle\"/> مستند موقّع أصلي"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.verify_page
+msgid "<i class=\"fa fa-info-circle\"/> Original document, before signature"
+msgstr "<i class=\"fa fa-info-circle\"/> المستند الأصلي، قبل التوقيع"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.verify_page
+msgid "<i class=\"fa fa-times-circle\"/> Not recognised"
+msgstr "<i class=\"fa fa-times-circle\"/> غير معروف"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.js_labels
+msgid ""
+"<span data-k=\"loading\">Loading the document…</span>\n"
+"            <span data-k=\"sign\">Sign</span>\n"
+"            <span data-k=\"initials\">Initials</span>\n"
+"            <span data-k=\"name\">Name</span>\n"
+"            <span data-k=\"date\">Date</span>\n"
+"            <span data-k=\"text\">Text</span>\n"
+"            <span data-k=\"checkbox\">Checkbox</span>\n"
+"            <span data-k=\"signature\">Signature</span>\n"
+"            <span data-k=\"draw\">Draw</span>\n"
+"            <span data-k=\"type\">Type</span>\n"
+"            <span data-k=\"upload\">Upload</span>\n"
+"            <span data-k=\"clear\">Clear</span>\n"
+"            <span data-k=\"adopt\">Adopt and sign</span>\n"
+"            <span data-k=\"cancel\">Cancel</span>\n"
+"            <span data-k=\"next\">Next field</span>\n"
+"            <span data-k=\"finish\">Finish</span>\n"
+"            <span data-k=\"left\">%s field(s) left</span>\n"
+"            <span data-k=\"all_done\">All fields are filled</span>\n"
+"            <span data-k=\"required\">Fill in every required field.</span>\n"
+"            <span data-k=\"error\">Something went wrong. Try again.</span>\n"
+"            <span data-k=\"type_here\">Type here</span>\n"
+"            <span data-k=\"draw_here\">Draw your signature here</span>\n"
+"            <span data-k=\"your_name\">Your name</span>\n"
+"            <span data-k=\"optional\">optional</span>\n"
+"            <span data-k=\"otp_title\">A code is needed to sign</span>\n"
+"            <span data-k=\"otp_send\">Send me the code</span>\n"
+"            <span data-k=\"otp_sent\">Code sent to %s</span>\n"
+"            <span data-k=\"otp_label\">Code received by e-mail</span>\n"
+"            <span data-k=\"refuse\">Refuse to sign</span>\n"
+"            <span data-k=\"refuse_reason\">Why do you refuse? (sent to the sender)</span>\n"
+"            <span data-k=\"refuse_confirm\">Refuse</span>\n"
+"            <span data-k=\"save\">Save</span>\n"
+"            <span data-k=\"saved\">Saved</span>\n"
+"            <span data-k=\"back\">Back to Odoo</span>\n"
+"            <span data-k=\"delete\">Delete</span>\n"
+"            <span data-k=\"role\">Role</span>\n"
+"            <span data-k=\"first_signer\">First signer</span>\n"
+"            <span data-k=\"label\">Label</span>\n"
+"            <span data-k=\"mandatory\">Required</span>\n"
+"            <span data-k=\"fields\">Fields</span>\n"
+"            <span data-k=\"add_hint\">Click a field type, then click on the page.</span>\n"
+"            <span data-k=\"no_field\">No field yet.</span>\n"
+"            <span data-k=\"page\">Page</span>\n"
+"            <span data-k=\"unsaved\">You have unsaved changes.</span>"
+msgstr ""
+"<span data-k=\"loading\">جارٍ تحميل المستند…</span> <span "
+"data-k=\"sign\">توقيع</span> <span data-k=\"initials\">الأحرف الأولى</span> "
+"<span data-k=\"name\">الاسم</span> <span data-k=\"date\">التاريخ</span> "
+"<span data-k=\"text\">نص</span> <span data-k=\"checkbox\">مربع اختيار</span>"
+" <span data-k=\"signature\">التوقيع</span> <span data-k=\"draw\">رسم</span> "
+"<span data-k=\"type\">كتابة</span> <span data-k=\"upload\">رفع</span> <span "
+"data-k=\"clear\">مسح</span> <span data-k=\"adopt\">اعتماد والتوقيع</span> "
+"<span data-k=\"cancel\">إلغاء</span> <span data-k=\"next\">الحقل "
+"التالي</span> <span data-k=\"finish\">إنهاء</span> <span "
+"data-k=\"left\">متبقٍ %s حقل</span> <span data-k=\"all_done\">تمت تعبئة كل "
+"الحقول</span> <span data-k=\"required\">املأ كل الحقول الإلزامية.</span> "
+"<span data-k=\"error\">حدث خطأ. حاول مرة أخرى.</span> <span "
+"data-k=\"type_here\">اكتب هنا</span> <span data-k=\"draw_here\">ارسم توقيعك "
+"هنا</span> <span data-k=\"your_name\">اسمك</span> <span "
+"data-k=\"optional\">اختياري</span> <span data-k=\"otp_title\">يلزم رمز "
+"للتوقيع</span> <span data-k=\"otp_send\">أرسل لي الرمز</span> <span "
+"data-k=\"otp_sent\">أُرسل الرمز إلى %s</span> <span "
+"data-k=\"otp_label\">الرمز المستلم بالبريد الإلكتروني</span> <span "
+"data-k=\"refuse\">رفض التوقيع</span> <span data-k=\"refuse_reason\">لماذا "
+"ترفض؟ (يُرسل إلى المرسل)</span> <span data-k=\"refuse_confirm\">رفض</span> "
+"<span data-k=\"save\">حفظ</span> <span data-k=\"saved\">تم الحفظ</span> "
+"<span data-k=\"back\">العودة إلى أودو</span> <span "
+"data-k=\"delete\">حذف</span> <span data-k=\"role\">الدور</span> <span "
+"data-k=\"first_signer\">الموقّع الأول</span> <span "
+"data-k=\"label\">التسمية</span> <span data-k=\"mandatory\">إلزامي</span> "
+"<span data-k=\"fields\">الحقول</span> <span data-k=\"add_hint\">انقر على نوع"
+" حقل، ثم انقر على الصفحة.</span> <span data-k=\"no_field\">لا توجد حقول "
+"بعد.</span> <span data-k=\"page\">الصفحة</span> <span "
+"data-k=\"unsaved\">لديك تغييرات غير محفوظة.</span>"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.sign_page
+msgid "A copy has been sent to you by e-mail."
+msgstr "أُرسلت إليك نسخة بالبريد الإلكتروني."
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/models/sign_request.py:0
+msgid "A field is on a page that the PDF does not have."
+msgstr "يوجد حقل في صفحة غير موجودة في ملف PDF."
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/models/sign_field.py:0
+msgid "A field must have a page and a size."
+msgstr "يجب أن يكون للحقل صفحة وحجم."
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/models/sign_field.py:0
+msgid "A field must stay inside its page."
+msgstr "يجب أن يبقى الحقل داخل صفحته."
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_signer__access_token
+msgid "Access Token"
+msgstr "رمز الوصول"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_source__action_id
+msgid "Action"
+msgstr "إجراء"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__message_needaction
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_template__message_needaction
+msgid "Action Needed"
+msgstr "إجراء مطلوب"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_role__active
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_template__active
+msgid "Active"
+msgstr "نشط"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__activity_ids
+msgid "Activities"
+msgstr "الأنشطة"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "زخرفة النشاط الاستثنائي"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__activity_state
+msgid "Activity State"
+msgstr "حالة النشاط"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "أيقونة نوع النشاط"
+
+#. module: innotexia_sign
+#: model:ir.model.fields.selection,name:innotexia_sign.selection__innotexia_sign_send_wizard__placement__page
+msgid "Add a signature page"
+msgstr "إضافة صفحة توقيع"
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/models/sign_request.py:0
+#: code:addons/innotexia_sign/wizard/send_wizard.py:0
+msgid "Add at least one signer."
+msgstr "أضف موقّعًا واحدًا على الأقل."
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/models/sign_request.py:0
+msgid "Add the PDF to sign."
+msgstr "أضف ملف PDF المراد توقيعه."
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_template_form
+msgid "Archived"
+msgstr "مؤرشف"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__message_attachment_count
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_template__message_attachment_count
+msgid "Attachment Count"
+msgstr "عدد المرفقات"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_request_form
+msgid "Back to Draft"
+msgstr "إرجاع إلى مسودة"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.editor_page
+msgid "Back to Odoo"
+msgstr "العودة إلى أودو"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_signer__user_agent
+msgid "Browser"
+msgstr "المتصفح"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_request_form
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_send_wizard_form
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_request_form
+msgid "Cancel this request? The signing links will stop working."
+msgstr "إلغاء هذا الطلب؟ ستتوقف روابط التوقيع عن العمل."
+
+#. module: innotexia_sign
+#: model:ir.model.fields.selection,name:innotexia_sign.selection__innotexia_sign_request__state__canceled
+msgid "Canceled"
+msgstr "ملغى"
+
+#. module: innotexia_sign
+#: model:ir.model.fields.selection,name:innotexia_sign.selection__innotexia_sign_field__field_type__checkbox
+msgid "Checkbox"
+msgstr "مربع اختيار"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.verify_page
+msgid "Choose a PDF file."
+msgstr "اختر ملف PDF."
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/wizard/send_wizard.py:0
+msgid "Choose a template."
+msgstr "اختر قالبًا."
+
+#. module: innotexia_sign
+#: model_terms:ir.actions.act_window,help:innotexia_sign.action_sign_source
+msgid "Choose the documents that can be sent for signature"
+msgstr "اختر المستندات التي يمكن إرسالها للتوقيع"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.editor_page
+msgid "Click a field type, then click on the page."
+msgstr "انقر على نوع حقل، ثم انقر على الصفحة."
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__otp_required
+msgid "Code by E-mail"
+msgstr "رمز بالبريد الإلكتروني"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_role__color
+msgid "Color"
+msgstr "اللون"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,help:innotexia_sign.field_innotexia_sign_role__color
+msgid "Colour of the fields of this role in the editor."
+msgstr "لون حقول هذا الدور في المحرر."
+
+#. module: innotexia_sign
+#: model:innotexia.sign.role,name:innotexia_sign.role_company
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__company_id
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_signer__company_id
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_template__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.report_sign_audit
+msgid "Completed on"
+msgstr "اكتمل في"
+
+#. module: innotexia_sign
+#: model:ir.ui.menu,name:innotexia_sign.menu_sign_config
+msgid "Configuration"
+msgstr "الإعدادات"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_send_wizard_line__partner_id
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_signer__partner_id
+msgid "Contact"
+msgstr "جهة الاتصال"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__cc_partner_ids
+msgid "Copy To"
+msgstr "نسخة إلى"
+
+#. module: innotexia_sign
+#: model_terms:ir.actions.act_window,help:innotexia_sign.action_sign_template
+msgid "Create a reusable template"
+msgstr "إنشاء قالب قابل لإعادة الاستخدام"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_field__create_uid
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__create_uid
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_role__create_uid
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_send_wizard__create_uid
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_send_wizard_line__create_uid
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_signer__create_uid
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_source__create_uid
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_template__create_uid
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_value__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_field__create_date
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__create_date
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_role__create_date
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_send_wizard__create_date
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_send_wizard_line__create_date
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_signer__create_date
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_source__create_date
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_template__create_date
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_value__create_date
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_request_list
+msgid "Created on"
+msgstr "أنشئ في"
+
+#. module: innotexia_sign
+#: model:innotexia.sign.role,name:innotexia_sign.role_customer
+msgid "Customer"
+msgstr "العميل"
+
+#. module: innotexia_sign
+#: model:ir.model.fields.selection,name:innotexia_sign.selection__innotexia_sign_field__field_type__date
+msgid "Date"
+msgstr "التاريخ"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__deadline
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_send_wizard__deadline
+msgid "Deadline"
+msgstr "الموعد النهائي"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_template_form
+msgid "Default message to signers"
+msgstr "الرسالة الافتراضية للموقّعين"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_field__display_name
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__display_name
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_role__display_name
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_send_wizard__display_name
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_send_wizard_line__display_name
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_signer__display_name
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_source__display_name
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_template__display_name
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_value__display_name
+msgid "Display Name"
+msgstr "الاسم المعروض"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__name
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.portal_my_signatures
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.report_sign_audit
+msgid "Document"
+msgstr "المستند"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_source__model_id
+msgid "Document Type"
+msgstr "نوع المستند"
+
+#. module: innotexia_sign
+#: model:ir.model,name:innotexia_sign.model_innotexia_sign_source
+msgid "Document Type to Sign"
+msgstr "نوع المستند المراد توقيعه"
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/models/sign_request.py:0
+msgid "Document:"
+msgstr "المستند:"
+
+#. module: innotexia_sign
+#: model:ir.actions.act_window,name:innotexia_sign.action_sign_source
+#: model:ir.ui.menu,name:innotexia_sign.menu_sign_sources
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.portal_my_home_signatures
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.portal_my_signatures
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_source_list
+msgid "Documents to Sign"
+msgstr "المستندات القابلة للتوقيع"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.portal_my_signatures
+msgid "Download"
+msgstr "تنزيل"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_request_form
+msgid "Download Signed PDF"
+msgstr "تنزيل PDF الموقّع"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.sign_page
+msgid "Download the signed document"
+msgstr "تنزيل المستند الموقّع"
+
+#. module: innotexia_sign
+#: model:ir.model.fields.selection,name:innotexia_sign.selection__innotexia_sign_request__state__draft
+msgid "Draft"
+msgstr "مسودة"
+
+#. module: innotexia_sign
+#: model:ir.module.category,name:innotexia_sign.module_category_sign
+#: model:ir.ui.menu,name:innotexia_sign.menu_sign_root
+msgid "E-Signature"
+msgstr "التوقيع الإلكتروني"
+
+#. module: innotexia_sign
+#: model:mail.template,name:innotexia_sign.mail_template_sign_completed
+msgid "E-Signature: document signed"
+msgstr "التوقيع الإلكتروني: مستند موقّع"
+
+#. module: innotexia_sign
+#: model:mail.template,name:innotexia_sign.mail_template_sign_invitation
+msgid "E-Signature: invitation to sign"
+msgstr "التوقيع الإلكتروني: دعوة للتوقيع"
+
+#. module: innotexia_sign
+#: model:ir.actions.server,name:innotexia_sign.ir_cron_sign_reminders_ir_actions_server
+msgid "E-Signature: reminders and deadlines"
+msgstr "التوقيع الإلكتروني: التذكيرات والمواعيد النهائية"
+
+#. module: innotexia_sign
+#: model:mail.template,name:innotexia_sign.mail_template_sign_otp
+msgid "E-Signature: signing code"
+msgstr "التوقيع الإلكتروني: رمز التوقيع"
+
+#. module: innotexia_sign
+#: model_terms:ir.actions.act_window,help:innotexia_sign.action_sign_source
+msgid "Each one gets \"Send for Signature\" in its Action menu."
+msgstr "يحصل كل منها على «إرسال للتوقيع» في قائمة الإجراء."
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/models/sign_request.py:0
+msgid "Each signer needs a contact with an e-mail address."
+msgstr "يجب أن يكون لكل موقّع جهة اتصال ببريد إلكتروني."
+
+#. module: innotexia_sign
+#: model:ir.model.fields,help:innotexia_sign.field_innotexia_sign_request__sequential
+msgid "Each signer receives the link after the previous one has signed."
+msgstr "يتلقى كل موقّع الرابط بعد توقيع من قبله."
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_request_form
+msgid "Edit Fields"
+msgstr "وضع الحقول"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.report_sign_audit
+msgid ""
+"Electronic signatures collected through personal links sent by e-mail. To "
+"check that a copy of this document is authentic, upload it on"
+msgstr ""
+"توقيعات إلكترونية جُمعت عبر روابط شخصية أُرسلت بالبريد الإلكتروني. للتحقق من"
+" أصالة نسخة من هذا المستند، ارفعها على"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_signer__email
+msgid "Email"
+msgstr "البريد الإلكتروني"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,help:innotexia_sign.field_innotexia_sign_source__report_id
+msgid "Empty: the first PDF report of the document."
+msgstr "فارغ: أول تقرير PDF للمستند."
+
+#. module: innotexia_sign
+#: model:ir.model.fields.selection,name:innotexia_sign.selection__innotexia_sign_request__state__expired
+msgid "Expired"
+msgstr "منتهي الصلاحية"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_value__field_id
+msgid "Field"
+msgstr "الحقل"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__field_count
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_template__field_count
+msgid "Field Count"
+msgstr "عدد الحقول"
+
+#. module: innotexia_sign
+#: model:ir.model,name:innotexia_sign.model_innotexia_sign_field
+msgid "Field to Fill on a Document"
+msgstr "حقل للتعبئة في مستند"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__field_ids
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_template__field_ids
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.editor_page
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_request_form
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_template_form
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_template_list
+msgid "Fields"
+msgstr "الحقول"
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/controllers/main.py:0
+#: code:addons/innotexia_sign/models/sign_request.py:0
+msgid "Fields can only be changed before sending."
+msgstr "لا يمكن تعديل الحقول إلا قبل الإرسال."
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__pdf_name
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_template__pdf_name
+msgid "File Name"
+msgstr "اسم الملف"
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/models/sign_signer.py:0
+msgid "Fill in every required field."
+msgstr "املأ كل الحقول الإلزامية."
+
+#. module: innotexia_sign
+#: model:ir.model,name:innotexia_sign.model_innotexia_sign_value
+msgid "Filled Field"
+msgstr "حقل مُعبّأ"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.sign_page
+msgid "Finish"
+msgstr "إنهاء"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__message_follower_ids
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_template__message_follower_ids
+msgid "Followers"
+msgstr "المتابعون"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__message_partner_ids
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_template__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "المتابعون (الشركاء)"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,help:innotexia_sign.field_innotexia_sign_request__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "أيقونة Font Awesome، مثل fa-tasks"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.portal_my_signatures
+msgid "From"
+msgstr "من"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__has_message
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_template__has_message
+msgid "Has Message"
+msgstr "لديه رسالة"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_field__height
+msgid "Height"
+msgstr "الارتفاع"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_field__id
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__id
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_role__id
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_send_wizard__id
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_send_wizard_line__id
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_signer__id
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_source__id
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_template__id
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_value__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_signer__ip
+msgid "IP Address"
+msgstr "عنوان IP"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.report_sign_audit
+msgid "IP address"
+msgstr "عنوان IP"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__activity_exception_icon
+msgid "Icon"
+msgstr "الأيقونة"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,help:innotexia_sign.field_innotexia_sign_request__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "أيقونة تدل على نشاط استثنائي."
+
+#. module: innotexia_sign
+#: model:ir.model.fields,help:innotexia_sign.field_innotexia_sign_request__message_needaction
+#: model:ir.model.fields,help:innotexia_sign.field_innotexia_sign_template__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "إذا كان محددًا، فهناك رسائل جديدة تحتاج انتباهك."
+
+#. module: innotexia_sign
+#: model:ir.model.fields,help:innotexia_sign.field_innotexia_sign_request__message_has_error
+#: model:ir.model.fields,help:innotexia_sign.field_innotexia_sign_request__message_has_sms_error
+#: model:ir.model.fields,help:innotexia_sign.field_innotexia_sign_template__message_has_error
+#: model:ir.model.fields,help:innotexia_sign.field_innotexia_sign_template__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "إذا كان محددًا، فبعض الرسائل بها خطأ في الإرسال."
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_value__image
+msgid "Image"
+msgstr "الصورة"
+
+#. module: innotexia_sign
+#: model:ir.model.fields.selection,name:innotexia_sign.selection__innotexia_sign_field__field_type__initials
+msgid "Initials"
+msgstr "الأحرف الأولى"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__message_is_follower
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_template__message_is_follower
+msgid "Is Follower"
+msgstr "متابع"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.sign_page
+msgid "It is not your turn yet"
+msgstr "لم يحن دورك بعد"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.sign_page
+msgid "It was canceled or has expired. Contact the sender if needed."
+msgstr "أُلغي أو انتهت صلاحيته. تواصل مع المرسل عند الحاجة."
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_field__label
+msgid "Label"
+msgstr "التسمية"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_signer__last_sent
+msgid "Last E-mail"
+msgstr "آخر بريد"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_field__write_uid
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__write_uid
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_role__write_uid
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_send_wizard__write_uid
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_send_wizard_line__write_uid
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_signer__write_uid
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_source__write_uid
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_template__write_uid
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_value__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_field__write_date
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__write_date
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_role__write_date
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_send_wizard__write_date
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_send_wizard_line__write_date
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_signer__write_date
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_source__write_date
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_template__write_date
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_value__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,help:innotexia_sign.field_innotexia_sign_field__x
+msgid "Left edge, as a fraction of the page width."
+msgstr "الحافة اليسرى، كنسبة من عرض الصفحة."
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.layout
+msgid "Logo"
+msgstr "الشعار"
+
+#. module: innotexia_sign
+#: model:res.groups,name:innotexia_sign.group_sign_manager
+msgid "Manager: all requests and settings"
+msgstr "مدير: كل الطلبات والإعدادات"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_request_form
+msgid "Message"
+msgstr "الرسالة"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__message_has_error
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_template__message_has_error
+msgid "Message Delivery error"
+msgstr "خطأ في إرسال الرسالة"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__message
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_send_wizard__message
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_template__message
+msgid "Message to Signers"
+msgstr "رسالة إلى الموقّعين"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_send_wizard_form
+msgid "Message to signers (optional)"
+msgstr "رسالة إلى الموقّعين (اختيارية)"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__message_ids
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_template__message_ids
+msgid "Messages"
+msgstr "الرسائل"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_source__model
+msgid "Model"
+msgstr "النموذج"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "موعد نشاطي النهائي"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_request_search
+msgid "My Requests"
+msgstr "طلباتي"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_role__name
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_template__name
+#: model:ir.model.fields.selection,name:innotexia_sign.selection__innotexia_sign_field__field_type__name
+msgid "Name"
+msgstr "الاسم"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_template_form
+msgid "New Request"
+msgstr "طلب جديد"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "موعد النشاط التالي"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__activity_summary
+msgid "Next Activity Summary"
+msgstr "ملخص النشاط التالي"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__activity_type_id
+msgid "Next Activity Type"
+msgstr "نوع النشاط التالي"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.sign_page
+msgid "Next field"
+msgstr "الحقل التالي"
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/models/sign_request.py:0
+msgid "Nobody has to sign right now."
+msgstr "لا أحد عليه التوقيع الآن."
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__message_needaction_counter
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_template__message_needaction_counter
+msgid "Number of Actions"
+msgstr "عدد الإجراءات"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__message_has_error_counter
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_template__message_has_error_counter
+msgid "Number of errors"
+msgstr "عدد الأخطاء"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,help:innotexia_sign.field_innotexia_sign_request__message_needaction_counter
+#: model:ir.model.fields,help:innotexia_sign.field_innotexia_sign_template__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "عدد الرسائل التي تتطلب إجراءً"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,help:innotexia_sign.field_innotexia_sign_request__message_has_error_counter
+#: model:ir.model.fields,help:innotexia_sign.field_innotexia_sign_template__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "عدد الرسائل التي بها خطأ في الإرسال"
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/models/sign_request.py:0
+msgid "Only a canceled, refused or expired request can go back to draft."
+msgstr ""
+"لا يمكن إرجاع طلب إلى مسودة إلا إذا كان ملغى أو مرفوضًا أو منتهي الصلاحية."
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/models/sign_request.py:0
+msgid "Only a draft request can be sent."
+msgstr "لا يمكن إرسال طلب إلا إذا كان مسودة."
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_request_form
+msgid "Open Signing Page"
+msgstr "فتح صفحة التوقيع"
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/models/sign_request.py:0
+msgid "Original SHA-256:"
+msgstr "SHA-256 للأصل:"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_signer__otp_attempts
+msgid "Otp Attempts"
+msgstr "محاولات الرمز"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_signer__otp_expiration
+msgid "Otp Expiration"
+msgstr "انتهاء صلاحية الرمز"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_signer__otp_hash
+msgid "Otp Hash"
+msgstr "بصمة الرمز"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_template__pdf
+msgid "PDF"
+msgstr "PDF"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_send_wizard__report_id
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_source__report_id
+msgid "PDF Report"
+msgstr "تقرير PDF"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__pdf
+msgid "PDF to Sign"
+msgstr "PDF للتوقيع"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_field__page
+msgid "Page"
+msgstr "الصفحة"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__page_count
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_template__page_count
+msgid "Page Count"
+msgstr "عدد الصفحات"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_request_form
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_template_form
+msgid "Place Fields"
+msgstr "وضع الحقول"
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/models/sign_request.py:0
+msgid "Place at least one field on the document."
+msgstr "ضع حقلًا واحدًا على الأقل في المستند."
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_send_wizard_form
+msgid "Place the Fields"
+msgstr "وضع الحقول"
+
+#. module: innotexia_sign
+#: model:ir.model.fields.selection,name:innotexia_sign.selection__innotexia_sign_send_wizard__placement__manual
+msgid "Place the fields myself"
+msgstr "سأضع الحقول بنفسي"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_send_wizard__placement
+msgid "Placement"
+msgstr "الموضع"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__progress
+msgid "Progress"
+msgstr "التقدم"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,help:innotexia_sign.field_innotexia_sign_request__cc_partner_ids
+msgid "Receive the signed document, without signing."
+msgstr "يتلقى المستند الموقّع دون أن يوقّع."
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__reference
+msgid "Reference"
+msgstr "المرجع"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_signer__refuse_reason
+msgid "Refuse Reason"
+msgstr "سبب الرفض"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.sign_page
+msgid "Refuse to sign"
+msgstr "رفض التوقيع"
+
+#. module: innotexia_sign
+#: model:ir.model.fields.selection,name:innotexia_sign.selection__innotexia_sign_request__state__refused
+#: model:ir.model.fields.selection,name:innotexia_sign.selection__innotexia_sign_signer__state__refused
+msgid "Refused"
+msgstr "مرفوض"
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/models/sign_request.py:0
+msgid "Refused by %(name)s: %(reason)s"
+msgstr "رفضه %(name)s: %(reason)s"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_request_search
+msgid "Refused or Expired"
+msgstr "مرفوضة أو منتهية"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__reminder_days
+msgid "Remind Every (Days)"
+msgstr "التذكير كل (أيام)"
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/models/sign_signer.py:0
+msgid "Reminder sent to %s."
+msgstr "أُرسل تذكير إلى %s."
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_field__request_id
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_signer__request_id
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_template__request_ids
+msgid "Request"
+msgstr "الطلب"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_template__request_count
+msgid "Request Count"
+msgstr "عدد الطلبات"
+
+#. module: innotexia_sign
+#: model:ir.ui.menu,name:innotexia_sign.menu_sign_requests
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_template_form
+msgid "Requests"
+msgstr "الطلبات"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_field__required
+msgid "Required"
+msgstr "إلزامي"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_send_wizard__res_id
+msgid "Res"
+msgstr "المعرف المرجعي"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_send_wizard__res_model
+msgid "Res Model"
+msgstr "نموذج السجل"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__user_id
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_request_search
+msgid "Responsible"
+msgstr "المسؤول"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__activity_user_id
+msgid "Responsible User"
+msgstr "المستخدم المسؤول"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_field__role_id
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_send_wizard_line__role_id
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_signer__role_id
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.report_sign_audit
+msgid "Role"
+msgstr "الدور"
+
+#. module: innotexia_sign
+#: model:ir.actions.act_window,name:innotexia_sign.action_sign_role
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_template__role_ids
+#: model:ir.ui.menu,name:innotexia_sign.menu_sign_roles
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_role_list
+msgid "Roles"
+msgstr "الأدوار"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__original_hash
+msgid "SHA-256 of the Original"
+msgstr "SHA-256 للأصل"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__signed_hash
+msgid "SHA-256 of the Signed PDF"
+msgstr "SHA-256 لملف PDF الموقّع"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.report_sign_audit
+msgid "SHA-256 of the original"
+msgstr "SHA-256 للأصل"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.verify_page
+msgid "SHA-256:"
+msgstr "SHA-256:"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__message_has_sms_error
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_template__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "خطأ في إرسال الرسائل القصيرة"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.editor_page
+msgid "Save"
+msgstr "حفظ"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_request_form
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_send_wizard_form
+msgid "Send"
+msgstr "إرسال"
+
+#. module: innotexia_sign
+#: model:ir.model,name:innotexia_sign.model_innotexia_sign_send_wizard
+msgid "Send a Document for Signature"
+msgstr "إرسال مستند للتوقيع"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_request_form
+msgid "Send a Reminder"
+msgstr "إرسال تذكير"
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/models/sign_source.py:0
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_send_wizard_form
+msgid "Send for Signature"
+msgstr "إرسال للتوقيع"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,help:innotexia_sign.field_innotexia_sign_request__reminder_days
+msgid "Send the link again to signers who have not signed yet. 0: never."
+msgstr "إعادة إرسال الرابط إلى الموقّعين الذين لم يوقّعوا بعد. 0: أبدًا."
+
+#. module: innotexia_sign
+#: model_terms:ir.actions.act_window,help:innotexia_sign.action_sign_request
+msgid "Send your first document for signature"
+msgstr "أرسل أول مستند للتوقيع"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.report_sign_audit
+msgid "Sent by"
+msgstr "أرسله"
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/models/sign_request.py:0
+msgid "Sent for signature to %s."
+msgstr "أُرسل للتوقيع إلى %s."
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/models/sign_request.py:0
+msgid "Sent for signature: %s."
+msgstr "أُرسل للتوقيع: %s."
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_role__sequence
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_signer__sequence
+msgid "Sequence"
+msgstr "التسلسل"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_request_form
+msgid "Shown in the e-mail and on the signing page."
+msgstr "يظهر في البريد الإلكتروني وفي صفحة التوقيع."
+
+#. module: innotexia_sign
+#: model:ir.model.fields,help:innotexia_sign.field_innotexia_sign_field__label
+msgid "Shown to the signer, for example 'Accepted for the company'."
+msgstr "يظهر للموقّع، مثل «موافق عليه عن الشركة»."
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.portal_my_signatures
+msgid "Sign"
+msgstr "توقيع"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_signer__sign_url
+msgid "Sign Url"
+msgstr "رابط التوقيع"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__sequential
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_send_wizard__sequential
+msgid "Sign in Order"
+msgstr "التوقيع بالترتيب"
+
+#. module: innotexia_sign
+#: model:ir.model.fields.selection,name:innotexia_sign.selection__innotexia_sign_field__field_type__signature
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.report_sign_audit
+msgid "Signature"
+msgstr "التوقيع"
+
+#. module: innotexia_sign
+#: model:ir.actions.report,name:innotexia_sign.action_report_sign_audit
+msgid "Signature Certificate"
+msgstr "شهادة التوقيع"
+
+#. module: innotexia_sign
+#: model:ir.model,name:innotexia_sign.model_innotexia_sign_request
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_request_form
+msgid "Signature Request"
+msgstr "طلب توقيع"
+
+#. module: innotexia_sign
+#: model:ir.actions.act_window,name:innotexia_sign.action_sign_request
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_request_list
+msgid "Signature Requests"
+msgstr "طلبات التوقيع"
+
+#. module: innotexia_sign
+#: model:ir.model,name:innotexia_sign.model_innotexia_sign_template
+msgid "Signature Template"
+msgstr "قالب توقيع"
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/models/sign_request.py:0
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.report_sign_audit
+msgid "Signature certificate"
+msgstr "شهادة التوقيع"
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/models/sign_request.py:0
+msgid "Signature refused"
+msgstr "رُفض التوقيع"
+
+#. module: innotexia_sign
+#: model:ir.model.fields.selection,name:innotexia_sign.selection__innotexia_sign_request__state__signed
+#: model:ir.model.fields.selection,name:innotexia_sign.selection__innotexia_sign_signer__state__signed
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.portal_my_signatures
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_request_list
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_request_search
+msgid "Signed"
+msgstr "موقّع"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__signed_count
+msgid "Signed Count"
+msgstr "عدد التوقيعات"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_request_form
+msgid "Signed Document"
+msgstr "المستند الموقّع"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__signed_on
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_signer__signed_on
+msgid "Signed On"
+msgstr "وُقّع في"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__signed_pdf
+msgid "Signed PDF"
+msgstr "PDF الموقّع"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__signed_pdf_name
+msgid "Signed Pdf Name"
+msgstr "اسم PDF الموقّع"
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/models/sign_request.py:0
+msgid "Signed by %s."
+msgstr "وقّعه %s."
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/models/sign_request.py:0
+msgid "Signed by everyone. The signed document is attached."
+msgstr "وقّع الجميع. المستند الموقّع مرفق."
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/models/sign_request.py:0
+msgid "Signed document: %s."
+msgstr "المستند الموقّع: %s."
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/models/sign_request.py:0
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.report_sign_audit
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.verify_page
+msgid "Signed on"
+msgstr "وُقّع في"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.portal_my_signatures
+msgid "Signed, waiting for others"
+msgstr "تم التوقيع، في انتظار الآخرين"
+
+#. module: innotexia_sign
+#: model:mail.template,subject:innotexia_sign.mail_template_sign_completed
+msgid "Signed: {{ object.request_id.name }}"
+msgstr "موقّع: {{ object.request_id.name }}"
+
+#. module: innotexia_sign
+#: model:ir.model,name:innotexia_sign.model_innotexia_sign_signer
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_value__signer_id
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.report_sign_audit
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_request_search
+msgid "Signer"
+msgstr "الموقّع"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__signer_count
+msgid "Signer Count"
+msgstr "عدد الموقّعين"
+
+#. module: innotexia_sign
+#: model:ir.model,name:innotexia_sign.model_innotexia_sign_role
+msgid "Signer Role"
+msgstr "دور الموقّع"
+
+#. module: innotexia_sign
+#: model:ir.model,name:innotexia_sign.model_innotexia_sign_send_wizard_line
+msgid "Signer to Invite"
+msgstr "موقّع للدعوة"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__signer_ids
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_send_wizard__line_ids
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.report_sign_audit
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_request_form
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_request_list
+msgid "Signers"
+msgstr "الموقّعون"
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/models/sign_request.py:0
+msgid "Some fields belong to a role without a signer: %s."
+msgstr "بعض الحقول تابعة لدور بلا موقّع: %s."
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_request_form
+msgid "Source Document"
+msgstr "المستند المصدر"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__res_model
+msgid "Source Model"
+msgstr "النموذج المصدر"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__source_name
+msgid "Source Name"
+msgstr "اسم المصدر"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__res_id
+msgid "Source Record"
+msgstr "السجل المصدر"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__state
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_signer__state
+msgid "State"
+msgstr "الحالة"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.portal_my_signatures
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_request_search
+msgid "Status"
+msgstr "الحالة"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,help:innotexia_sign.field_innotexia_sign_request__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"الحالة حسب الأنشطة متأخرة: تجاوز الموعد النهائي اليوم: النشاط اليوم مخطط: "
+"أنشطة مستقبلية."
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_field__template_id
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__template_id
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_send_wizard__template_id
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_template_form
+msgid "Template"
+msgstr "القالب"
+
+#. module: innotexia_sign
+#: model:ir.actions.act_window,name:innotexia_sign.action_sign_template
+#: model:ir.ui.menu,name:innotexia_sign.menu_sign_templates
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_template_list
+msgid "Templates"
+msgstr "القوالب"
+
+#. module: innotexia_sign
+#: model:ir.model.fields.selection,name:innotexia_sign.selection__innotexia_sign_field__field_type__text
+msgid "Text"
+msgstr "نص"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.sign_page
+msgid "Thank you, you have signed"
+msgstr "شكرًا، لقد وقّعت"
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/wizard/send_wizard.py:0
+msgid "The PDF of the document could not be generated."
+msgstr "تعذّر إنشاء ملف PDF للمستند."
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/models/sign_signer.py:0
+msgid "The code has expired. Ask for a new one."
+msgstr "انتهت صلاحية الرمز. اطلب رمزًا جديدًا."
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/models/sign_request.py:0
+msgid "The deadline has passed: the request has expired."
+msgstr "انقضى الموعد النهائي: انتهت صلاحية الطلب."
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.sign_page
+msgid "The document is signed by everyone"
+msgstr "وقّع الجميع على المستند"
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/wizard/send_wizard.py:0
+msgid "The document no longer exists."
+msgstr "لم يعد المستند موجودًا."
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/models/sign_signer.py:0
+msgid "The drawing of a field could not be read."
+msgstr "تعذّرت قراءة رسم أحد الحقول."
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/controllers/main.py:0
+msgid "The fields could not be read."
+msgstr "تعذّرت قراءة الحقول."
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/models/sign_template.py:0
+msgid "The file is not a readable PDF."
+msgstr "الملف ليس PDF قابلًا للقراءة."
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.verify_page
+msgid "The file is too big."
+msgstr "الملف كبير جدًا."
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/controllers/main.py:0
+msgid "The form could not be read."
+msgstr "تعذّرت قراءة النموذج."
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.sign_page
+msgid "The sender has been informed."
+msgstr "تم إبلاغ المرسل."
+
+#. module: innotexia_sign
+#: model:ir.model.fields,help:innotexia_sign.field_innotexia_sign_request__otp_required
+msgid "The signer must type a code received by e-mail before signing."
+msgstr "يجب على الموقّع إدخال رمز يصله بالبريد الإلكتروني قبل التوقيع."
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/wizard/send_wizard.py:0
+msgid "The template has fields on pages that this document does not have."
+msgstr "في القالب حقول على صفحات غير موجودة في هذا المستند."
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.sign_page
+msgid "This document can no longer be signed"
+msgstr "لم يعد من الممكن توقيع هذا المستند"
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/models/sign_signer.py:0
+msgid "This document cannot be signed anymore."
+msgstr "لم يعد من الممكن توقيع هذا المستند."
+
+#. module: innotexia_sign
+#: model:ir.model.constraint,message:innotexia_sign.constraint_innotexia_sign_source_model_unique
+msgid "This document type is already in the list."
+msgstr "نوع المستند هذا موجود في القائمة."
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.sign_page
+msgid "This document was refused"
+msgstr "رُفض هذا المستند"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.verify_page
+msgid ""
+"This file does not match any document signed here. It may have been modified"
+" after signature."
+msgstr "هذا الملف لا يطابق أي مستند وُقّع هنا. ربما عُدّل بعد التوقيع."
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.verify_page
+msgid "This file was sent for signature ("
+msgstr "أُرسل هذا الملف للتوقيع ("
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/models/sign_role.py:0
+msgid "This role is used by templates or requests. Archive it instead."
+msgstr "هذا الدور مستخدم في قوالب أو طلبات. أرشفه بدلًا من حذفه."
+
+#. module: innotexia_sign
+#: model:ir.model.fields.selection,name:innotexia_sign.selection__innotexia_sign_signer__state__to_sign
+msgid "To Sign"
+msgstr "للتوقيع"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.portal_my_signatures
+msgid "To sign"
+msgstr "للتوقيع"
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/models/sign_signer.py:0
+msgid "Too many wrong codes. Ask for a new one."
+msgstr "رموز خاطئة كثيرة. اطلب رمزًا جديدًا."
+
+#. module: innotexia_sign
+#: model:ir.model.fields,help:innotexia_sign.field_innotexia_sign_field__y
+msgid "Top edge, as a fraction of the page height."
+msgstr "الحافة العليا، كنسبة من ارتفاع الصفحة."
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_field__field_type
+msgid "Type"
+msgstr "النوع"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,help:innotexia_sign.field_innotexia_sign_request__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "نوع النشاط الاستثنائي في السجل."
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.verify_page
+msgid ""
+"Upload a PDF signed with our e-signature. We compare its SHA-256 fingerprint"
+" with our records: the file is not kept."
+msgstr ""
+"ارفع ملف PDF موقّعًا بتوقيعنا الإلكتروني. نقارن بصمته SHA-256 بسجلاتنا: لا "
+"يُحتفظ بالملف."
+
+#. module: innotexia_sign
+#: model_terms:ir.actions.act_window,help:innotexia_sign.action_sign_request
+msgid ""
+"Upload a PDF, place the fields and send the link. You can also use \"Send "
+"for Signature\" in the Action menu of a quotation, an invoice or a purchase "
+"order."
+msgstr ""
+"ارفع ملف PDF، وضع الحقول، وأرسل الرابط. يمكنك أيضًا استخدام «إرسال للتوقيع» "
+"في قائمة الإجراء لعرض سعر أو فاتورة أو أمر شراء."
+
+#. module: innotexia_sign
+#: model_terms:ir.actions.act_window,help:innotexia_sign.action_sign_template
+msgid ""
+"Upload a contract once, place its fields, and send it again in two clicks."
+msgstr "ارفع العقد مرة واحدة، وضع حقوله، وأعد إرساله بنقرتين."
+
+#. module: innotexia_sign
+#: model:ir.model.fields.selection,name:innotexia_sign.selection__innotexia_sign_send_wizard__placement__template
+msgid "Use a template"
+msgstr "استخدام قالب"
+
+#. module: innotexia_sign
+#: model:res.groups,name:innotexia_sign.group_sign_user
+msgid "User: own requests"
+msgstr "مستخدم: طلباته فقط"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_signer__value_ids
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_value__value
+msgid "Value"
+msgstr "القيمة"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.verify_page
+msgid "Verify"
+msgstr "تحقق"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.verify_page
+msgid "Verify a signed document"
+msgstr "التحقق من مستند موقّع"
+
+#. module: innotexia_sign
+#: model:ir.model.fields.selection,name:innotexia_sign.selection__innotexia_sign_signer__state__waiting
+msgid "Waiting"
+msgstr "في الانتظار"
+
+#. module: innotexia_sign
+#: model:ir.model.fields.selection,name:innotexia_sign.selection__innotexia_sign_request__state__sent
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_request_search
+msgid "Waiting for Signatures"
+msgstr "في انتظار التوقيعات"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_request__website_message_ids
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_template__website_message_ids
+msgid "Website Messages"
+msgstr "رسائل الموقع"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,help:innotexia_sign.field_innotexia_sign_request__website_message_ids
+#: model:ir.model.fields,help:innotexia_sign.field_innotexia_sign_template__website_message_ids
+msgid "Website communication history"
+msgstr "سجل التواصل عبر الموقع"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,help:innotexia_sign.field_innotexia_sign_field__role_id
+msgid "Who fills the field. Empty: the first signer."
+msgstr "من يملأ الحقل. فارغ: أول موقّع."
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_field__width
+msgid "Width"
+msgstr "العرض"
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/models/sign_request.py:0
+#: code:addons/innotexia_sign/wizard/send_wizard.py:0
+msgid "With several signers, give each one a different role."
+msgstr "مع عدة موقّعين، أعطِ كل واحد دورًا مختلفًا."
+
+#. module: innotexia_sign
+#: model:innotexia.sign.role,name:innotexia_sign.role_witness
+msgid "Witness"
+msgstr "شاهد"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_send_wizard_line__wizard_id
+msgid "Wizard"
+msgstr "معالج"
+
+#. module: innotexia_sign
+#. odoo-python
+#: code:addons/innotexia_sign/models/sign_signer.py:0
+msgid "Wrong code."
+msgstr "رمز خاطئ."
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_field__x
+msgid "X"
+msgstr "X"
+
+#. module: innotexia_sign
+#: model:ir.model.fields,field_description:innotexia_sign.field_innotexia_sign_field__y
+msgid "Y"
+msgstr "Y"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.portal_my_signatures
+msgid "You have no document to sign."
+msgstr "ليس لديك أي مستند للتوقيع."
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.sign_page
+msgid "You will receive an e-mail when the previous signers have signed."
+msgstr "سيصلك بريد إلكتروني عندما يوقّع الموقّعون السابقون."
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.sign_page
+msgid ""
+"You will receive the signed document by e-mail once everyone has signed."
+msgstr "سيصلك المستند الموقّع بالبريد الإلكتروني عندما يوقّع الجميع."
+
+#. module: innotexia_sign
+#: model:mail.template,subject:innotexia_sign.mail_template_sign_otp
+msgid "Your code to sign {{ object.request_id.name }}"
+msgstr "رمزك لتوقيع {{ object.request_id.name }}"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.verify_page
+msgid "by:"
+msgstr "بواسطة:"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_template_form
+msgid "e.g. Employment contract"
+msgstr "مثال: عقد عمل"
+
+#. module: innotexia_sign
+#: model_terms:ir.ui.view,arch_db:innotexia_sign.view_sign_request_form
+msgid "e.g. Service contract"
+msgstr "مثال: عقد خدمات"
+
+#. module: innotexia_sign
+#: model:mail.template,subject:innotexia_sign.mail_template_sign_invitation
+msgid ""
+"{{ object.request_id.company_id.name }} asks you to sign {{ "
+"object.request_id.name }}"
+msgstr ""
+"{{ object.request_id.company_id.name }} تطلب منك توقيع {{ "
+"object.request_id.name }}"
