@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_sign_root" name="E-Signature" web_icon="innotexia_sign,static/description/icon.png" sequence="60" groups="group_sign_user"/>
+    <menuitem id="menu_sign_requests" name="Requests" parent="menu_sign_root" action="action_sign_request" sequence="10"/>
+    <menuitem id="menu_sign_templates" name="Templates" parent="menu_sign_root" action="action_sign_template" sequence="20"/>
+    <menuitem id="menu_sign_config" name="Configuration" parent="menu_sign_root" sequence="90" groups="group_sign_manager"/>
+    <menuitem id="menu_sign_sources" name="Documents to Sign" parent="menu_sign_config" action="action_sign_source" sequence="10"/>
+    <menuitem id="menu_sign_roles" name="Roles" parent="menu_sign_config" action="action_sign_role" sequence="20"/>
+</odoo>

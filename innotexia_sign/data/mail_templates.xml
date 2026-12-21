@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="mail_template_sign_invitation" model="mail.template">
+            <field name="name">E-Signature: invitation to sign</field>
+            <field name="model_id" ref="model_innotexia_sign_signer"/>
+            <field name="subject">{{ object.request_id.company_id.name }} asks you to sign {{ object.request_id.name }}</field>
+            <field name="email_from">{{ (object.request_id.user_id.email_formatted or object.request_id.company_id.email_formatted or user.email_formatted) }}</field>
+            <field name="partner_to">{{ object.partner_id.id }}</field>
+            <field name="lang">{{ object.partner_id.lang }}</field>
+            <field name="auto_delete" eval="True"/>
+            <field name="body_html" type="html">
+<div style="font-family: Arial, sans-serif; font-size: 14px; color: #1f2933; max-width: 600px;">
+    <p>Hello <t t-out="object.partner_id.name or ''">Mariem</t>,</p>
+    <p t-if="ctx.get('isg_reminder')">This is a reminder: the document below is still waiting for your signature.</p>
+    <p><t t-out="object.request_id.user_id.name or object.request_id.company_id.name or ''">Ahmed</t> asks you to sign <strong t-out="object.request_id.name or ''">S00042</strong>.</p>
+    <p t-if="object.request_id.message" style="padding: 10px 14px; background: #f4f5f7; border-radius: 6px; white-space: pre-line;" t-out="object.request_id.message"/>
+    <p style="margin: 24px 0;">
+        <a t-att-href="object.sign_url" style="background: #714B67; color: #ffffff; padding: 11px 22px; border-radius: 6px; text-decoration: none; font-weight: bold;">Review and sign</a>
+    </p>
+    <p t-if="object.request_id.deadline" style="color: #6b7280;">Please sign before <t t-out="format_date(object.request_id.deadline)">31/12/2026</t>.</p>
+    <p style="color: #6b7280; font-size: 12px;">This link is personal: do not forward it.</p>
+</div>
+            </field>
+        </record>
+
+        <record id="mail_template_sign_otp" model="mail.template">
+            <field name="name">E-Signature: signing code</field>
+            <field name="model_id" ref="model_innotexia_sign_signer"/>
+            <field name="subject">Your code to sign {{ object.request_id.name }}</field>
+            <field name="email_from">{{ (object.request_id.company_id.email_formatted or user.email_formatted) }}</field>
+            <field name="partner_to">{{ object.partner_id.id }}</field>
+            <field name="lang">{{ object.partner_id.lang }}</field>
+            <field name="auto_delete" eval="True"/>
+            <field name="body_html" type="html">
+<div style="font-family: Arial, sans-serif; font-size: 14px; color: #1f2933;">
+    <p>Your code to sign <strong t-out="object.request_id.name or ''">S00042</strong>:</p>
+    <p style="font-size: 28px; font-weight: bold; letter-spacing: 6px;" t-out="ctx.get('isg_otp_code') or ''">123456</p>
+    <p style="color: #6b7280;">It is valid for 10 minutes. If you did not ask for it, ignore this e-mail.</p>
+</div>
+            </field>
+        </record>
+
+        <record id="mail_template_sign_completed" model="mail.template">
+            <field name="name">E-Signature: document signed</field>
+            <field name="model_id" ref="model_innotexia_sign_signer"/>
+            <field name="subject">Signed: {{ object.request_id.name }}</field>
+            <field name="email_from">{{ (object.request_id.user_id.email_formatted or object.request_id.company_id.email_formatted or user.email_formatted) }}</field>
+            <field name="partner_to">{{ object.partner_id.id }}</field>
+            <field name="lang">{{ object.partner_id.lang }}</field>
+            <field name="auto_delete" eval="True"/>
+            <field name="body_html" type="html">
+<div style="font-family: Arial, sans-serif; font-size: 14px; color: #1f2933; max-width: 600px;">
+    <p>Hello,</p>
+    <p>Everyone has signed <strong t-out="object.request_id.name or ''">S00042</strong>. The signed document is attached, with its signature certificate on the last page.</p>
+    <p style="color: #6b7280; font-size: 12px;">To check that a copy is authentic, upload it on <a t-att-href="object.get_base_url() + '/sign/verify'" t-out="object.get_base_url() + '/sign/verify'">/sign/verify</a>.</p>
+</div>
+            </field>
+        </record>
+    </data>
+</odoo>

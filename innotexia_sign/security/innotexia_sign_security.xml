@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="module_category_sign" model="ir.module.category">
+        <field name="name">E-Signature</field>
+        <field name="sequence">50</field>
+    </record>
+
+    <record id="group_sign_user" model="res.groups">
+        <field name="name">User: own requests</field>
+        <field name="category_id" ref="module_category_sign"/>
+    </record>
+
+    <record id="group_sign_manager" model="res.groups">
+        <field name="name">Manager: all requests and settings</field>
+        <field name="category_id" ref="module_category_sign"/>
+        <field name="implied_ids" eval="[(4, ref('group_sign_user'))]"/>
+        <field name="users" eval="[(4, ref('base.user_root')), (4, ref('base.user_admin'))]"/>
+    </record>
+
+    <!-- Every internal user can send documents for signature (own requests only). -->
+    <record id="base.group_user" model="res.groups">
+        <field name="implied_ids" eval="[(4, ref('group_sign_user'))]"/>
+    </record>
+
+    <record id="rule_sign_request_own" model="ir.rule">
+        <field name="name">Signature requests: own</field>
+        <field name="model_id" ref="model_innotexia_sign_request"/>
+        <field name="domain_force">['|', ('user_id', '=', user.id), ('create_uid', '=', user.id)]</field>
+        <field name="groups" eval="[(4, ref('group_sign_user'))]"/>
+    </record>
+    <record id="rule_sign_request_all" model="ir.rule">
+        <field name="name">Signature requests: all</field>
+        <field name="model_id" ref="model_innotexia_sign_request"/>
+        <field name="domain_force">[(1, '=', 1)]</field>
+        <field name="groups" eval="[(4, ref('group_sign_manager'))]"/>
+    </record>
+    <record id="rule_sign_signer_own" model="ir.rule">
+        <field name="name">Signers: own requests</field>
+        <field name="model_id" ref="model_innotexia_sign_signer"/>
+        <field name="domain_force">['|', ('request_id.user_id', '=', user.id), ('request_id.create_uid', '=', user.id)]</field>
+        <field name="groups" eval="[(4, ref('group_sign_user'))]"/>
+    </record>
+    <record id="rule_sign_signer_all" model="ir.rule">
+        <field name="name">Signers: all</field>
+        <field name="model_id" ref="model_innotexia_sign_signer"/>
+        <field name="domain_force">[(1, '=', 1)]</field>
+        <field name="groups" eval="[(4, ref('group_sign_manager'))]"/>
+    </record>
+
+    <record id="rule_sign_request_company" model="ir.rule">
+        <field name="name">Signature requests: multi-company</field>
+        <field name="model_id" ref="model_innotexia_sign_request"/>
+        <field name="global" eval="True"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+    <record id="rule_sign_template_company" model="ir.rule">
+        <field name="name">Signature templates: multi-company</field>
+        <field name="model_id" ref="model_innotexia_sign_template"/>
+        <field name="global" eval="True"/>
+        <field name="domain_force">['|', ('company_id', '=', False), ('company_id', 'in', company_ids)]</field>
+    </record>
+</odoo>
