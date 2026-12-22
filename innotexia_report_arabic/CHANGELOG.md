@@ -1,5 +1,10 @@
 # Changelog
 
+## [17.0.1.0.2] - 2026-12-22
+
+### Changed
+- Store page: the related apps now include E-Signature for Community.
+
 ## [17.0.1.0.1] - 2026-12-20
 
 ### Changed
