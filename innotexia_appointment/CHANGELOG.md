@@ -2,6 +2,11 @@
 
 All notable changes to this module are documented here.
 
+## [18.0.1.0.4] - 2026-12-22
+
+### Changed
+- Store page: the related apps now include E-Signature for Community.
+
 ## [18.0.1.0.3] - 2026-12-20
 
 ### Changed
