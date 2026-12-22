@@ -2,6 +2,10 @@
 
 All notable changes to this module are documented here.
 
+## 19.0.1.0.4 — 2026-12-22
+
+- Store page: the list of free Innotexia apps now includes E-Signature for Community.
+
 ## 19.0.1.0.3 — 2026-12-20
 
 - Store page: the list of free Innotexia apps now includes Appointments and Arabic & Bilingual Reports.
