@@ -1,7 +1,7 @@
 {
-    "name": "Arabic & Bilingual Reports for Community",
-    "version": "19.0.1.0.2",
-    "summary": "Bilingual Arabic PDF reports: invoices, quotes, orders, delivery slips, amount in words",
+    "name": "Arabic Bilingual Reports",
+    "version": "19.0.1.0.3",
+    "summary": "Arabic and English PDF reports: invoices, quotes, orders, delivery slips, amount in words",
     "description": "See static/description/index.html",
     "author": "Innotexia",
     "website": "https://innotexia.com/support",

@@ -2,6 +2,12 @@
 
 All notable changes to this module are documented here.
 
+## [19.0.1.0.5] - 2026-12-26
+
+### Changed
+- Shorter name: Appointment Booking (the store allows 25 characters).
+- Store page: updated names, prices and related apps.
+
 ## [19.0.1.0.4] - 2026-12-22
 
 ### Changed

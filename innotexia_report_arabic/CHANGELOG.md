@@ -1,5 +1,11 @@
 # Changelog
 
+## [19.0.1.0.3] - 2026-12-26
+
+### Changed
+- Shorter name: Arabic Bilingual Reports (the store allows 25 characters).
+- Store page: updated names, prices and related apps.
+
 ## [19.0.1.0.2] - 2026-12-22
 
 ### Changed
