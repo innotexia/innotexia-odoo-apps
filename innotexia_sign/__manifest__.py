@@ -1,7 +1,7 @@
 {
-    "name": "E-Signature for Community",
-    "version": "17.0.1.0.0",
-    "summary": "Sign PDFs and Odoo documents online: fields, signing order, mobile page, audit trail",
+    "name": "E-Signature",
+    "version": "17.0.1.0.1",
+    "summary": "Electronic signature: sign PDFs and Odoo documents online, signing order, mobile, audit trail",
     "description": "See static/description/index.html",
     "author": "Innotexia",
     "website": "https://innotexia.com/support",

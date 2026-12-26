@@ -1,5 +1,5 @@
 ==========================
-Approvals for Community
+Approval Requests
 ==========================
 
 **Approval requests with multi-level approvers, kanban, activities and full history.**
@@ -25,7 +25,7 @@ Installation
 ============
 
 #. Copy ``innotexia_approvals`` into your addons path (depends on ``mail``).
-#. Restart Odoo, update the Apps list, install *Approvals for Community*.
+#. Restart Odoo, update the Apps list, install *Approval Requests*.
 
 Configuration
 =============

@@ -1,5 +1,5 @@
 =========================================
-Arabic & Bilingual Reports for Community
+Arabic Bilingual Reports
 =========================================
 
 Print your Odoo PDF reports in two languages: each text of the report gets its
