@@ -1,5 +1,5 @@
 ==========================
-E-Signature for Community
+E-Signature
 ==========================
 
 Have PDFs and Odoo documents signed online: place the fields on the pages,

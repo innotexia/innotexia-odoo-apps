@@ -1,5 +1,5 @@
 ============================
-Mobile Barcode for Community
+Mobile Barcode Scanner
 ============================
 
 **Scan with the phone camera: receipts, deliveries, inventory counts and product lookup**
@@ -26,7 +26,7 @@ Installation
 
 #. Copy the ``innotexia_barcode_mobile`` folder into your addons path.
 #. Restart Odoo and update the Apps list.
-#. Search for "Mobile Barcode for Community" and click *Activate*.
+#. Search for "Mobile Barcode Scanner" and click *Activate*.
 
 Configuration
 =============

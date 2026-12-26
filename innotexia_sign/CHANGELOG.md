@@ -1,5 +1,11 @@
 # Changelog
 
+## [20.0.1.0.1] - 2026-12-26
+
+### Changed
+- Shorter name: E-Signature (the store allows 25 characters).
+- Store page: updated names, prices and related apps.
+
 ## [20.0.1.0.0] - 2026-12-20
 
 ### Added

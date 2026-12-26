@@ -1,5 +1,5 @@
 =========================
-AI Fields for Community
+AI Fields
 =========================
 
 **Generate texts with OpenAI, Gemini, Anthropic or Ollama on any text or HTML field.**
