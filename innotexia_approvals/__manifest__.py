@@ -1,7 +1,7 @@
 {
-    "name": "Approvals for Community",
-    "version": "18.0.1.0.4",
-    "summary": "Approval requests with multi-level approvers, kanban, activities and full history",
+    "name": "Approval Requests",
+    "version": "18.0.1.0.5",
+    "summary": "Approval workflow: requests with multi-level approvers, kanban, activities and full history",
     "description": "See static/description/index.html",
     "author": "Innotexia",
     "website": "https://innotexia.com/support",

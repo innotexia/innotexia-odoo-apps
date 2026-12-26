@@ -1,5 +1,5 @@
 ==========================
-Appointments for Community
+Appointment Booking
 ==========================
 
 **Online booking for Community: free slots, staff and rooms, no double booking, reminders**
@@ -22,7 +22,7 @@ Installation
 
 #. Copy the ``innotexia_appointment`` folder into your addons path.
 #. Restart Odoo and update the Apps list.
-#. Search for "Appointments for Community" and click *Activate*. The Calendar app is installed with it.
+#. Search for "Appointment Booking" and click *Activate*. The Calendar app is installed with it.
 #. Set an outgoing mail server for the confirmation and reminder e-mails.
 
 Configuration
@@ -64,7 +64,7 @@ License: LGPL-3
 WhatsApp option
 ===============
 
-The paid add-on *WhatsApp Appointment Reminders* (``innotexia_appointment_whatsapp``, 10 USD) also sends
+The free add-on *WhatsApp Appointments* (``innotexia_appointment_whatsapp``) also sends
 the confirmation, the reminder and the cancellation on WhatsApp, in the customer's language, with the
 link to move or cancel. No Meta account: the company's phone is linked by QR code.
 

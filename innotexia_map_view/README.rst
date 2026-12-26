@@ -1,5 +1,5 @@
 =======================
-Map View for Community
+Map View
 =======================
 
 **OpenStreetMap view for contacts and any model with an address or coordinates.**

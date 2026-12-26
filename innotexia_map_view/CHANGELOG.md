@@ -2,6 +2,13 @@
 
 All notable changes to this module are documented here.
 
+## 18.0.1.0.5 - 2026-12-26
+
+### Changed
+- Shorter name: Map View (the store allows 25 characters).
+- Store page: updated names, prices and related apps.
+- Arabic screenshots now shown right-to-left.
+
 ## 18.0.1.0.4 — 2026-12-22
 
 - Store page: the list of free Innotexia apps now includes E-Signature for Community.

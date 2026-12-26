@@ -1,5 +1,5 @@
 ========================
-MCP Server for Community
+MCP Server for Claude
 ========================
 
 **Connect Claude, Cursor, VS Code and other AI assistants to Odoo with MCP, read-only by default**
@@ -30,7 +30,7 @@ Installation
 
 #. Copy the ``innotexia_mcp`` folder into your addons path.
 #. Restart Odoo and update the Apps list.
-#. Search for "MCP Server for Community" and click *Activate*.
+#. Search for "MCP Server for Claude" and click *Activate*.
 
 The address must serve a single database (``dbfilter``) and be reachable by the assistant (HTTPS
 recommended on the Internet).

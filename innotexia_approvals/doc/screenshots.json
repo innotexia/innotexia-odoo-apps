@@ -13,7 +13,7 @@
     {
       "fill": [
         ".o_searchview_input",
-        "Approvals for Community"
+        "Approval Requests"
       ]
     },
     {
@@ -176,6 +176,36 @@
     },
     {
       "shot": "mobile_01"
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "eval": "(async () => { const rpc = (model, method, args, kwargs={}) => fetch('/web/dataset/call_kw', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({jsonrpc: '2.0', method: 'call', params: {model, method, args, kwargs}})}).then(r => r.json()).then(r => { if (r.error) throw new Error(JSON.stringify(r.error)); return r.result; }); const langs = await rpc('res.lang', 'search', [[['code', '=', 'ar_001'], ['active', 'in', [true, false]]]]); const wiz = await rpc('base.language.install', 'create', [{lang_ids: [[6, 0, langs]]}]); await rpc('base.language.install', 'lang_install', [[wiz]]); await rpc('res.users', 'write', [[2], {lang: 'ar_001'}]); const db = (await fetch('/web/session/get_session_info', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: '{\"jsonrpc\": \"2.0\", \"params\": {}}'}).then(r => r.json())).result.db; await fetch('/web/session/authenticate', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({jsonrpc: '2.0', params: {db, login: 'admin', password: 'admin'}})}); return true; })()"
+    },
+    {
+      "goto": "/odoo/action-innotexia_approvals.action_approval_request_all"
+    },
+    {
+      "wait": ".o_kanban_record"
+    },
+    {
+      "sleep": 1
+    },
+    {
+      "click": ".o_kanban_record"
+    },
+    {
+      "wait": ".o_form_view .o_notebook"
+    },
+    {
+      "sleep": 2
+    },
+    {
+      "shot": "usage_ar"
     }
   ]
 }
