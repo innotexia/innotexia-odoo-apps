@@ -1,6 +1,6 @@
 {
     "name": "E-Signature",
-    "version": "20.0.1.0.1",
+    "version": "20.0.1.0.2",
     "summary": "Electronic signature: sign PDFs and Odoo documents online, signing order, mobile, audit trail",
     "description": "See static/description/index.html",
     "author": "Innotexia",

@@ -1,6 +1,6 @@
 {
     "name": "Map View",
-    "version": "20.0.1.0.5",
+    "version": "20.0.1.0.6",
     "summary": "Map view with OpenStreetMap for contacts, customers and any model with an address",
     "description": "See static/description/index.html",
     "author": "Innotexia",

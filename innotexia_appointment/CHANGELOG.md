@@ -2,6 +2,10 @@
 
 All notable changes to this module are documented here.
 
+## [20.0.1.0.6] - 2026-12-28
+
+- Support is now on WhatsApp: +222 22 10 47 43.
+
 ## [20.0.1.0.5] - 2026-12-26
 
 ### Changed

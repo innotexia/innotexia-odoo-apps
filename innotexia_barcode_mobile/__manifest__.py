@@ -1,6 +1,6 @@
 {
     "name": "Mobile Barcode Scanner",
-    "version": "20.0.1.0.3",
+    "version": "20.0.1.0.4",
     "summary": "Barcode scanner with the phone camera: receipts, deliveries, inventory counts, product lookup",
     "description": "See static/description/index.html",
     "author": "Innotexia",

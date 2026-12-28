@@ -8,4 +8,4 @@ Free, LGPL-3 modules that bring advanced features to Odoo Community.
 | [innotexia_ai_fields](innotexia_ai_fields) | AI Fields — generate any text/HTML field with OpenAI, Gemini, Anthropic or Ollama |
 | [innotexia_map_view](innotexia_map_view) | Map View — OpenStreetMap view for contacts and any model |
 
-Support: https://innotexia.com/support — support@innotexia.com
+Support: https://innotexia.com/support — WhatsApp +222 22 10 47 43
