@@ -1,6 +1,6 @@
 {
     "name": "AI Fields",
-    "version": "18.0.1.0.5",
+    "version": "18.0.1.0.6",
     "summary": "AI text generator for any field: ChatGPT (OpenAI), Claude, Gemini, Ollama; prompts and quota",
     "description": "See static/description/index.html",
     "author": "Innotexia",

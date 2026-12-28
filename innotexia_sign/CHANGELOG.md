@@ -1,5 +1,9 @@
 # Changelog
 
+## [18.0.1.0.2] - 2026-12-28
+
+- Support is now on WhatsApp: +222 22 10 47 43.
+
 ## [18.0.1.0.1] - 2026-12-26
 
 ### Changed

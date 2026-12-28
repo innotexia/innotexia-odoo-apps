@@ -59,4 +59,4 @@ Technical notes
 Support
 =======
 
-Innotexia - https://innotexia.com/support - support@innotexia.com
+Innotexia - https://innotexia.com/support - WhatsApp +222 22 10 47 43
