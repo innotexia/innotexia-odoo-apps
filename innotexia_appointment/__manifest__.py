@@ -1,6 +1,6 @@
 {
     "name": "Appointment Booking",
-    "version": "17.0.1.0.5",
+    "version": "17.0.1.0.6",
     "summary": "Online appointment booking: free slots, staff and rooms, no double booking, e-mail reminders",
     "description": "See static/description/index.html",
     "author": "Innotexia",

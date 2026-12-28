@@ -58,5 +58,5 @@ Support
 =======
 
 * Website: https://innotexia.com/support
-* E-mail: support@innotexia.com
+* WhatsApp: +222 22 10 47 43
 * Source: https://github.com/innotexia/innotexia-odoo-apps
