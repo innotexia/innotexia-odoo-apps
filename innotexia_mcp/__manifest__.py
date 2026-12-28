@@ -1,6 +1,6 @@
 {
     "name": "MCP Server for Claude",
-    "version": "19.0.1.0.3",
+    "version": "19.0.1.0.4",
     "summary": "MCP server: connect Claude, Cursor, VS Code and other AI assistants to Odoo, read-only by default",
     "description": "See static/description/index.html",
     "author": "Innotexia",
